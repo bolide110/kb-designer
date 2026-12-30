@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="kb-designer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#356A5C"/>
+      <stop offset="1" stop-color="#234A40"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBFCF8"/>
+      <stop offset="1" stop-color="#ECEFE6"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#bg)"/>
+  <rect x="16" y="16" width="224" height="224" rx="46" fill="none" stroke="#F8F9F5" stroke-opacity=".16"/>
+
+  <!-- faint ink arc, borrowed from the paper-and-bamboo workspace motif -->
+  <path d="M40 206 C74 176 132 170 178 190 C202 200 220 210 232 218" fill="none" stroke="#F8F9F5" stroke-opacity=".28" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- four-tile layout, the smallest unit of a dashboard -->
+  <rect x="56" y="56" width="66" height="66" rx="16" fill="url(#paper)"/>
+  <rect x="134" y="56" width="66" height="66" rx="16" fill="none" stroke="#F8F9F5" stroke-width="5" stroke-opacity=".92"/>
+  <rect x="56" y="134" width="66" height="66" rx="16" fill="none" stroke="#F8F9F5" stroke-width="5" stroke-opacity=".92"/>
+  <rect x="134" y="134" width="66" height="66" rx="16" fill="#D4714E"/>
+
+  <!-- top-line metric inside the accent tile -->
+  <rect x="150" y="162" width="34" height="6" rx="3" fill="#FFF7F0" fill-opacity=".95"/>
+  <rect x="150" y="176" width="22" height="6" rx="3" fill="#FFF7F0" fill-opacity=".6"/>
+</svg>
