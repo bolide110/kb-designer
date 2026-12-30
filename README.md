@@ -23,12 +23,12 @@
 
 | Light | Dark |
 | --- | --- |
-| ![Light preview](docs/preview-light.png) | ![Dark preview](docs/preview-dark.png) |
+| ![Light preview](docs/preview-light-v1518.png) | ![Dark preview](docs/preview-dark.png) |
 
 Demo dashboard with fictional data. Work areas are named by function (知识管理 / 投资理财 / 副业经营 / 资料调研 / 工具研究 / 行业观察 / 生活记录), and both themes keep identical layout geometry.
 
 --- | --- |
-| ![Light preview](docs/preview-light.png) | ![Dark preview](docs/preview-dark.png) |
+| ![Light preview](docs/preview-light-v1518.png) | ![Dark preview](docs/preview-dark.png) |
 
 Demo dashboard with fictional data. Work areas are named by function (知识管理 / 投资理财 / 副业经营 / 资料调研 / 工具研究 / 行业观察 / 生活记录), and both themes keep identical layout geometry.
 
@@ -100,7 +100,7 @@ Demo dashboard with fictional data. Work areas are named by function (知识管�
 | `references/` | 11 份参考件：方向手册、口令词表、项目设计规则、12 类页面起手式、图标系统、Token 系统、母题分层、专业交付十二关、交付清单、证据模板、参考库 |
 | `scripts/` | 15 个 Node / Python 检查脚本（见下） |
 | `demo/index.html` | 脱敏演示工作台：虚构数据、七个职能域、浅色/深色共布局 |
-| `docs/preview-light.png` · `docs/preview-dark.png` | 上图两张演示截图（1440×900） |
+| `docs/preview-light-v1518.png` · `docs/preview-dark.png` | 上图两张演示截图（1440×900） |
 
 **Scripts**
 
