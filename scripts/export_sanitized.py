@@ -25,7 +25,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-DOMAINS = ["产品", "设计", "运营", "市场", "财务"]
+DOMAINS = ["知识管理", "投资理财", "副业经营", "资料调研", "工具研究", "行业观察", "生活记录"]
 
 
 def demo_payload() -> dict:
@@ -89,7 +89,7 @@ def demo_payload() -> dict:
             {
                 "id": "demo-1",
                 "created": "2025-12-10 09:00",
-                "dom": "产品",
+                "dom": "知识管理",
                 "text": "示例任务：整理本周会议纪要",
                 "state": "done",
                 "note": "",
@@ -104,7 +104,7 @@ def demo_payload() -> dict:
             {
                 "id": "demo-2",
                 "created": "2025-12-17 11:00",
-                "dom": "运营",
+                "dom": "副业经营",
                 "text": "示例任务：核对月度账单模板",
                 "state": "doing",
                 "note": "",
@@ -119,7 +119,7 @@ def demo_payload() -> dict:
             {
                 "id": "demo-3",
                 "created": "2025-12-24 08:40",
-                "dom": "深研",
+                "dom": "工具研究",
                 "text": "示例任务：补充竞品资料清单",
                 "state": "done",
                 "note": "",
@@ -134,7 +134,7 @@ def demo_payload() -> dict:
             {
                 "id": "demo-4",
                 "created": "2025-12-31 14:20",
-                "dom": "即答",
+                "dom": "资料调研",
                 "text": "示例任务：整理常见问题答复口径",
                 "state": "done",
                 "note": "",
