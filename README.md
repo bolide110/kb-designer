@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/logo.svg" width="104" height="104" alt="kb-designer logo">
+  <img src="docs/logo.svg" width="104" height="104" alt="KB-Designer logo">
 </p>
 
-<h1 align="center">kb-designer</h1>
+<h1 align="center">KB-Designer</h1>
 
 <p align="center">
   <b>A design skill for knowledge-base dashboards and workbenches — turning "does this look good?" into a process you can measure, repeat and review.</b><br>
@@ -23,11 +23,6 @@
 
 | Light | Dark |
 | --- | --- |
-| ![Light preview](docs/preview-light-v1518.jpg) | ![Dark preview](docs/preview-dark.png) |
-
-Demo dashboard with fictional data. Work areas are named by function (知识管理 / 投资理财 / 副业经营 / 资料调研 / 工具研究 / 行业观察 / 生活记录), and both themes keep identical layout geometry.
-
---- | --- |
 | ![Light preview](docs/preview-light-v1518.jpg) | ![Dark preview](docs/preview-dark.png) |
 
 Demo dashboard with fictional data. Work areas are named by function (知识管理 / 投资理财 / 副业经营 / 资料调研 / 工具研究 / 行业观察 / 生活记录), and both themes keep identical layout geometry.
