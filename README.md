@@ -1,17 +1,29 @@
-# kb-designer
+<p align="center">
+  <img src="docs/logo.svg" width="104" height="104" alt="kb-designer logo">
+</p>
 
-**A design skill for knowledge-base dashboards and workbenches — turning "does this look good?" into a process you can measure, repeat and review.**
+<h1 align="center">kb-designer</h1>
 
-**把“好不好看”变成一条能测量、能复现、能复核的设计流程。**
+<p align="center">
+  <b>A design skill for knowledge-base dashboards and workbenches — turning "does this look good?" into a process you can measure, repeat and review.</b><br>
+  把“好不好看”变成一条能测量、能复现、能复核的设计流程。
+</p>
 
-<p>
-  <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-2E5D50">
+<p align="center">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-2E5D50"></a>
   <img alt="Checks: 15" src="https://img.shields.io/badge/checks-15-2C6E8F">
   <img alt="Status: v1.3.20-public" src="https://img.shields.io/badge/status-v1.3.20--public-6B5CA5">
+  <a href="https://github.com/bolide110/kb-designer/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/bolide110/kb-designer?color=A66A22"></a>
+  <a href="https://github.com/bolide110/kb-designer/forks"><img alt="Forks" src="https://img.shields.io/github/forks/bolide110/kb-designer?color=6E6A2F"></a>
 </p>
 
 | Light | Dark |
 | --- | --- |
+| ![Light preview](docs/preview-light.png) | ![Dark preview](docs/preview-dark.png) |
+
+Demo dashboard with fictional data. Work areas are named by function (知识管理 / 投资理财 / 副业经营 / 资料调研 / 工具研究 / 行业观察 / 生活记录), and both themes keep identical layout geometry.
+
+--- | --- |
 | ![Light preview](docs/preview-light.png) | ![Dark preview](docs/preview-dark.png) |
 
 Demo dashboard with fictional data. Work areas are named by function (知识管理 / 投资理财 / 副业经营 / 资料调研 / 工具研究 / 行业观察 / 生活记录), and both themes keep identical layout geometry.
@@ -134,6 +146,22 @@ python3 scripts/privacy_scan.py ./demo-public.html
 The method borrows principles, not pixels, from Dieter Rams' ten principles, Apple's Human Interface Guidelines (clarity, deference, depth), WCAG 2.x contrast and target-size guidance, *Refactoring UI* on hierarchy and spacing, and public teardowns of Linear, Raycast and Stripe Dashboard as tool-interface benchmarks.
 
 方法借鉴的是原则，不是皮相：Dieter Rams 的十条原则、Apple HIG 的清晰/退让/纵深、WCAG 的对比度与触控尺寸要求、*Refactoring UI* 的层级与留白，以及 Linear、Raycast、Stripe Dashboard 作为工具型界面的公开拆解。
+
+
+## 作者 · Author
+
+<table>
+  <tr>
+    <td width="72" valign="middle">
+      <img src="https://github.com/bolide110.png" width="56" height="56" alt="bolide110 avatar">
+    </td>
+    <td valign="middle">
+      <b>bolide110</b><br>
+      Builder of a personal knowledge-base system · 个人知识库系统搭建者<br>
+      <a href="https://github.com/bolide110">github.com/bolide110</a>
+    </td>
+  </tr>
+</table>
 
 ## License
 
