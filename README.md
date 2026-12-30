@@ -5,8 +5,8 @@
 <h1 align="center">KB-Designer</h1>
 
 <p align="center">
-  <b>A design skill for knowledge-base dashboards and workbenches — turning "does this look good?" into a process you can measure, repeat and review.</b><br>
-  把“好不好看”变成一条能测量、能复现、能复核的设计流程。
+  <b>给 AI 用的知识库看板设计技能：有方法，有门槛，能验收。</b><br>
+  A design skill for knowledge-base dashboards and workbenches: a method, measurable gates, and a verifiable handoff.
 </p>
 
 <p align="center">
