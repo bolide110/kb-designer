@@ -17,6 +17,10 @@
   <a href="https://github.com/bolide110/kb-designer/forks"><img alt="Forks" src="https://img.shields.io/github/forks/bolide110/kb-designer?color=6E6A2F"></a>
 </p>
 
+<p align="center">
+  <a href="https://bolide110.github.io/kb-designer/"><b>▶ 在线演示 · Live demo</b></a>
+</p>
+
 | Light | Dark |
 | --- | --- |
 | ![Light preview](docs/preview-light.png) | ![Dark preview](docs/preview-dark.png) |
