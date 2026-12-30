@@ -20,58 +20,59 @@ Demo dashboard with fictional data. Work areas are named by function (知识管�
 
 ## Why this exists · 为什么做这个
 
-**English.** Most "design skills" for AI agents stop at color swatches, font pairs and inspiration boards. Real dashboard work is harder than picking a palette: it is about making design decisions *legible* — translating a user's vague feeling ("too flat", "too busy", "not premium") into concrete switches, keeping one system coherent across light and dark, and refusing to call a screen "done" without evidence.
+**English.** Most design skills written for AI agents stop at color swatches, font pairings and inspiration boards. That is the easy half of design. The hard half is making decisions legible: translating a vague reaction ("too flat", "too busy", "not premium") into a small set of concrete variables, keeping one visual system coherent across light and dark themes, and refusing to call a screen finished without evidence.
 
-`kb-designer` treats design as a **gated process**, not a mood board. It is written for people who build personal knowledge bases, internal tools and data workbenches — where information architecture is already dense and every pixel of hierarchy has to earn its place.
+`kb-designer` is built around that hard half. It encodes a working method for high-density personal knowledge bases, internal tools and data workbenches — products where information architecture is already dense and every pixel of hierarchy has to earn its place. The method is simple to state: research before code, directions before pixels, gates before taste, measurement before sign-off.
 
-**中文。** 常见的设计类技能大多停在配色、字体和灵感板。真正做知识库看板、工作台这类高密度界面，难的不是选颜色，而是把设计决策说清楚：用户一句“太素了 / 太花了 / 不够高级”，到底该动哪几个变量；浅色和深色怎么做到只换色不换布局；凭什么说这一版可以交付。
+**中文。** 市面上给 AI 用的设计技能，大多停在配色表、字体搭配和灵感板。这些只是设计里容易的那一半。难的那一半是把设计决策说清楚：用户一句“太素了 / 太花了 / 不够高级”，到底该动哪几个变量；浅色和深色主题怎样只换颜色、不换布局；以及凭什么说这一版可以交付。
 
-这套技能把设计当成一条有闸门的流程，而不是一块灵感板。它是为个人知识库、内部工具和数据工作台写的——在这些场景里，信息本身已经很密，每一个层级都要有存在的理由。
+`kb-designer` 就是围绕这难的一半做的。它把高密度个人知识库、内部工具和数据工作台的设计方法写成了一套可执行的流程——这类产品的信息本来就很密，每一个视觉层级都得有存在的理由。方法说起来只有四句话：先调研再动手，先方向再像素，先门槛再口味，先实测再放行。
 
 ---
 
 ## 设计思路 · Design philosophy
 
-### 1. 固定层与变量层分开 · Separate the fixed layer from the variable layer
+### 01 · Separate the fixed from the variable · 固定层与变量层分离
 
-跨项目不变的是**固定层**：信息层级、首屏预算、4px 栅格、对比度、最小字号、触控尺寸、响应式、无障碍、性能预算、验收与诚实交付。
+**English.** Every design task carries two kinds of decisions, and mixing them is why dashboards ship wearing the previous project's skin. The **fixed layer** does not change between projects: information hierarchy, first-screen budget, 4px grid, contrast, minimum type size, touch targets, responsive behavior, accessibility, performance budgets, and honest delivery. The **variable layer** is re-chosen for every brief: palette and theme, type voice, material and texture, motif and ornament, density, radius and elevation, motion vocabulary, chart style. Decide which is which before touching anything; a style from one project is a data point, never a template.
 
-每个需求重新选的是**变量层**：配色与明暗主题、字体气质、材质与纹理、母题与装饰、密度、圆角与阴影、动效语言、图表风格。
+**中文。** 每个设计需求里都有两类决定，把它们混在一起，看板就会穿上上一个项目的皮。**固定层**跨项目不变：信息层级、首屏预算、4px 栅格、对比度、最小字号、触控尺寸、响应式、无障碍、性能预算和诚实交付。**变量层**每个需求重新选：配色与明暗主题、字体气质、材质与纹理、母题与装饰、密度、圆角与阴影、动效语言、图表风格。动手前先分清哪些不能动、哪些每次重选；上一个项目的风格只是一次取值，永远不是模板。
 
-先分清哪些不能动、哪些每次重选，才不会把上一个项目的审美当成通用模板。看板里的新中式、宣纸、祥云只是一次需求的变量取值，不是能力本身。
+### 02 · Turn feeling into switches · 把感觉词翻译成开关
 
-### 2. 把感觉词翻译成开关 · Feelings become switches
+**English.** Users do not speak in design tokens, and they should not have to. A built-in command vocabulary maps everyday reactions — "too flat", "too busy", "slightly pink", "tiring to read", "looks like a student project" — to a bounded set of switches: shift the base hue, add a material layer, tighten the type scale, remove ornament, cut the accent area. The agent restates what it heard ("you mean…, I'll adjust…"), flips one to three switches, and reports exactly what moved. Professional jargon is translated into plain language, never handed back as a question.
 
-用户不说专业词，所以技能内置一份口令词表：听到“再高级点 / 太素了 / 太花了 / 颜色有点粉 / 看起来累 / 像学生作业”，直接映射到具体动作——换主底色相、加一层材质、收紧字阶、删装饰、降强调色面积。一次只拧 1–3 个开关，先复述“你是说……我来调……”，不把术语题丢回给用户。
+**中文。** 用户不说设计术语，也不该被迫说。技能内置一份口令词表，把日常评价——“太素了”“太花了”“颜色有点粉”“看着累”“像学生作业”——映射到有限的几个开关：换主底色相、加一层材质、收紧字阶、删装饰、压小强调色面积。改之前先复述“你是说……我来调……”，一次最多拧 1–3 个开关，改完报清动了哪几处。专业术语由 AI 翻译成人话，不把选择题丢回给用户。
 
-### 3. AI 自选审美方向 · The Art Direction Loop
+### 03 · The Art Direction Loop · AI 自选审美方向
 
-用户不需要懂设计。AI 负责走完六步：
+**English.** Good taste is not delegated to the user; it is decomposed into six repeatable moves. (1) **Reference teardown** — at least three benchmarks, three executable traits each; borrow method, not skin. (2) **Intent card** — core task, single visual protagonist, how secondary information recedes, density, surface layering, color roles, motion policy, explicit prohibitions. (3) **Three directions, sketches before code** — distinct options shown as key-screen visuals, never patched onto old CSS. (4) **Blind review** — the person who writes the code does not score it; candidates are rated on hierarchy, readability, restraint, consistency, anti-template character and domain fit, with ties broken by fit and readability rather than flash. (5) **Freeze, then implement** — design tokens and a key screen first, then code, then two rounds of screenshot-versus-reference critique. (6) **Honest record** — what was chosen, what was rejected, which metrics passed, what is still missing.
 
-1. **读参考**：至少 3 个标杆，每个只提炼 3 条可执行特征，借方法不抄皮。
-2. **写意图卡**：核心任务、视觉主角、次要信息如何退后、密度、表面层次、色彩角色、动效策略、禁止项。
-3. **三方向先图后码**：差异明确的 2–3 套方案先给关键屏视觉稿，不在旧 CSS 上打补丁。
-4. **独立盲评**：写代码的人不自评；按层级、可读性、克制、一致性、反模板识别度、业务适配打分，接近时按业务适配和可读性选。
-5. **冻结再实现**：先定设计 token 与关键屏示例，再改代码，至少两轮“真实截图 vs 参考产品”找茬。
-6. **诚实口径**：写清选了什么、淘汰了什么、哪些指标过了、离目标还差什么。
+**中文。** 好品味不该甩给用户，而该拆成六个能重复的动作。① **读参考**：至少找三个标杆，每个只提炼三条可执行特征，借方法不抄皮。② **写意图卡**：核心任务、唯一的视觉主角、次要信息如何退后、密度、表面层次、色彩角色、动效策略、明确禁止项。③ **先图后码出三方向**：差异清楚的方案先给关键屏视觉稿，不在旧 CSS 上打补丁。④ **独立盲评**：写代码的人不自评；按层级、可读性、克制、一致性、反模板识别度、业务适配六项打分，分数接近时按业务适配和可读性选，不按花哨程度选。⑤ **冻结再实现**：先定设计 token 和关键屏示例，再改代码，至少做两轮“真实截图 vs 参考产品”的找茬。⑥ **诚实记录**：选了哪个、淘汰了哪两个、哪些指标过了、离目标还差什么，都写清楚。
 
-### 4. 先定门槛，先量再改 · Gates before taste
+### 04 · Gates before taste · 先定门槛，先量再改
 
-每条设计判断尽量落成可核对的数字：对比度 ≥4.5:1、可见文字最小 10px、圆角角色不超过 5 种、浅深主题几何差为 0、同排面板顶底共线、可点控件高度、LCP/CLS 预算、横向溢出为 0。硬门不过就打回，不靠“我觉得好一点了”。
+**English.** A design claim that cannot be checked is an opinion. We turn as many decisions as possible into numbers: contrast ≥ 4.5:1, 10px minimum visible type, no more than five radius roles, zero geometry drift between themes, shared baselines across panels in a row, minimum control heights, LCP and CLS budgets, zero horizontal overflow. When a hard gate fails, the build goes back — it is not waved through with "this looks better now". Fifteen local scripts cover visual audit, theme parity, grid alignment, motif consistency, accessibility with axe-core, performance probing, privacy scanning, PDF checks, static frontend review, sanitized export and visual regression.
 
-技能自带 15 个本地脚本，覆盖视觉量测、主题一致性、栅格对齐、母题一致性、无障碍、性能、隐私扫描、PDF 检查、静态前端审查、脱敏导出与视觉回归。
+**中文。** 一条没法核对的“设计判断”就只是个人意见。能落成数字的坚决落成数字：对比度 ≥4.5:1、可见文字最小 10px、圆角角色不超过 5 种、浅深主题几何差为 0、同排面板顶底共线、控件最小高度、LCP/CLS 预算、横向溢出为 0。硬门没过就打回，不拿“我觉得顺眼多了”放行。15 个本地脚本覆盖视觉量测、主题一致性、栅格对齐、母题一致性、无障碍（axe-core）、性能探测、隐私扫描、PDF 检查、静态前端审查、脱敏导出和视觉回归。
 
-### 5. 母题同源，反模板反水印 · Motifs from the same root
+### 05 · Motifs from one root · 母题同源，反模板反水印
 
-主题不是贴图。先声明母题与动效语汇，背景与装饰至少 3 个同源资产；纹路分层（材质 / 空间 / 点题 / 场景 / 边饰），材质层保持干净，点题层每屏只出现一处且不压内容。禁止用通用点阵、极光扫光、满屏水印冒充主题。
+**English.** A theme is not a texture pack. Declare the motif and motion vocabulary first; keep at least three decorative assets from the same source; layer ornament by role — material, space, accent, scene, edge — with a clean material layer, a single accent motif per screen, and nothing covering content. Generic dot grids, aurora sweeps and full-page watermark patterns are rejected as foreign to the theme. The same discipline applies to charts: non-zero bars take theme semantic colors with visible progression, never neutral gray; height must stay proportional at every viewport.
 
-### 6. 执行者不自评 · The builder does not certify the build
+**中文。** 主题不是贴图。先声明母题与动效语汇，背景和装饰至少三个资产同源；纹路按职责分层——材质、空间、点题、场景、边饰——材质层保持干净，点题层每屏只出现一处，且不压在内容上。通用点阵、极光扫光和满屏水印式纹样一律打回。图表同理：非零柱子用主题语义色并体现深浅递进，不用无彩灰色；任何视口下柱高都要与数值成比例。
 
-写代码/改页面的人不能给自己发“达标”证。要有独立评审批次、多宽度实测数字、真实截图对照。交付里必须写实测值和未做项：自动检查不等于真实读屏器，不等于低端真机，也不等于真实用户测试。达到自定门槛，不等于 Apple 级或大师级。
+### 06 · The builder does not certify the build · 执行者不自评
 
-### 7. 项目设计记忆 · Per-project design memory
+**English.** Separation of duties applies to design. The person who writes the CSS cannot sign off on it. Sign-off requires an independent review pass, measured numbers at multiple viewport widths, and real screenshots next to the reference. A delivery must state what was measured and what was not: automated checks are not a screen reader, not a low-end device, not user testing. And clearing self-defined gates is not the same as Apple-level craft — this skill never claims otherwise.
 
-风格一旦被拍板，就写进项目的《设计规则_项目名.md》：锁定色板、字体、材质母题、动效、禁止项、用户原话与取舍记录。之后每次开工先读它，和它冲突先问用户；风格要换，先改文件再改页面。
+**中文。** 分工原则同样适用于设计：写 CSS 的人不能给自己签“达标”。放行要同时有独立评审批次、多宽度实测数字、以及和参考产品的真实截图对照。交付必须写清哪些测了、哪些没测：自动检查不等于真实读屏器，不等于低端真机，也不等于真实用户测试。还有一句必须说在前面：过了自定门槛，不等于 Apple 级或顶级大师级，这套技能从不这么说。
+
+### 07 · Per-project design memory · 项目设计记忆
+
+**English.** A chosen style should become a file, not a habit. Once the user signs off, the palette, type voice, material, motif, motion, prohibitions and the reasoning behind each trade-off are frozen in a project design-rules document. Every later session reads it before starting; if a new request conflicts with it, the conflict is raised before any code changes. To change the style, change the file first, then the page — so the system survives handoffs, new chats and new contributors.
+
+**中文。** 定下来的风格该变成一份文件，而不是靠记性。用户一确认，就把色板、字体气质、材质母题、动效、禁止项以及每次取舍的理由写进项目的《设计规则》文件。之后每次开工先读它；新需求跟它冲突，先问用户再动。风格要换，先改文件再改页面，这样系统才能扛得住交接、新会话和新的人接手。
 
 ---
 
@@ -79,7 +80,7 @@ Demo dashboard with fictional data. Work areas are named by function (知识管�
 
 | 内容 | 说明 |
 | --- | --- |
-| `SKILL.md` | 主技能：开工前调研、风格选项、Art Direction Loop、工作流程、硬门摘要、页面类型边界 |
+| `SKILL.md` | 主技能：需求调研卡、风格选项、Art Direction Loop、工作流程、硬门摘要、页面类型边界 |
 | `references/` | 11 份参考件：方向手册、口令词表、项目设计规则、12 类页面起手式、图标系统、Token 系统、母题分层、专业交付十二关、交付清单、证据模板、参考库 |
 | `scripts/` | 15 个 Node / Python 检查脚本（见下） |
 | `demo/index.html` | 脱敏演示工作台：虚构数据、七个职能域、浅色/深色共布局 |
@@ -121,9 +122,18 @@ python3 scripts/privacy_scan.py ./demo-public.html
 
 ## 边界与诚实说明 · Scope & honesty
 
+- This skill supplies a process and its gates, not a guarantee that every screen will look good — and it never describes clearing its own gates as Apple-level or master-level work.
 - 这套技能提供的是流程和闸门，不保证任何屏幕都“好看”，也不把“过了自定门槛”说成 Apple 级或顶级大师级。
+- Scripts measure only machine-checkable subsets. Aesthetic judgement, real screen-reader testing, low-end device testing and real user testing remain human work; if they were not done, the delivery notes must say so.
 - 脚本只量机器可测的子项；美观判断、真实读屏器、低端真机、真实用户测试仍要人做，没做就必须在交付说明里写明。
-- 演示页使用虚构数据；`demo/index.html` 可直接在浏览器打开，不需要服务器。
+- The demo uses fictional data and opens directly in any browser; no server is required.
+- 演示页使用虚构数据，`demo/index.html` 用浏览器直接打开即可，不需要服务器。
+
+## Method references · 方法参考
+
+The method borrows principles, not pixels, from Dieter Rams' ten principles, Apple's Human Interface Guidelines (clarity, deference, depth), WCAG 2.x contrast and target-size guidance, *Refactoring UI* on hierarchy and spacing, and public teardowns of Linear, Raycast and Stripe Dashboard as tool-interface benchmarks.
+
+方法借鉴的是原则，不是皮相：Dieter Rams 的十条原则、Apple HIG 的清晰/退让/纵深、WCAG 的对比度与触控尺寸要求、*Refactoring UI* 的层级与留白，以及 Linear、Raycast、Stripe Dashboard 作为工具型界面的公开拆解。
 
 ## License
 
