@@ -1,7 +1,8 @@
-<h1 align="center">
-  <img src="docs/logo.svg" width="60" height="60" alt="KB-Designer logo" align="middle">
-  KB-Designer
-</h1>
+<p align="center">
+  <img src="docs/logo.svg" width="104" height="104" alt="KB-Designer logo">
+</p>
+
+<h1 align="center">KB-Designer</h1>
 
 <p align="center">
   <b>给 AI 用的知识库看板设计技能：有方法，有门槛，能验收。</b><br>
