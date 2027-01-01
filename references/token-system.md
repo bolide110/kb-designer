@@ -27,9 +27,9 @@
 ## 3. 交付前检查
 
 ```bash
-node scripts/theme_parity.mjs --preview <示例目录> --width 1600
-node scripts/theme_motif_audit.mjs --preview <示例目录>
-node scripts/excellence_audit.mjs --preview <示例目录> --width 1440
+node Skills/kb-designer/scripts/theme_parity.mjs --preview <示例目录> --width 1600
+node Skills/kb-designer/scripts/theme_motif_audit.mjs --preview <示例目录>
+node Skills/kb-designer/scripts/excellence_audit.mjs --preview <示例目录> --width 1440
 ```
 要求：主题布局差异 0；母题通过；C9 两项全绿（语义 token 全量、核心 5 个 token 双值）。
 

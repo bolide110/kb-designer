@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // 主题母题一致性检查 v1.0（2026-12-30）
-// 用法：node scripts/theme_motif_audit.mjs --preview <示例目录>
-// 检查：是否声明主题母题与动效语汇、是否有 >=3 个内联 SVG 母题资产、主背景是否真的引用母题、是否残留通用点阵/极光类占位纹理、是否支持 reduced-motion。
+// 用法：node Skills/kb-designer/scripts/theme_motif_audit.mjs --preview <示例目录>
+// 检查（v1.1，2027-01-01 改判据）：主行从「母题资产 >=3 个、背景引用 >=2 处」改为「准度」：母题层数 <=2 且 >=1、纹样单元可辨尺寸 >=6px、主背景引用母题 >=1 处；另保留主题母题/动效语汇声明、通用点阵占位纹、reduced-motion、@keyframes 与 A17 图表/侧栏规则。
 // 退出码：0 通过，1 红项，2 用法错。
 import * as fs from 'node:fs';
 import * as path from 'node:path';
@@ -21,9 +21,23 @@ if (!name) reds.push('未声明 --motif-name（主题母题）');
 if (!motion) reds.push('未声明 --motif-motion（动效语汇）');
 const motifTokens = [...css.matchAll(/--motif-[a-z0-9-]+\s*:\s*url\("data:image\/svg\+xml/g)].map(m => m[0]);
 const uniqueMotifTokens = new Set(motifTokens.map(x => x.match(/--motif-[a-z0-9-]+/)[0]));
-if (uniqueMotifTokens.size < 3) reds.push(`内联 SVG 母题资产 ${uniqueMotifTokens.size} 个，少于 3 个`);
+// v1.1 准度判据（2027-01-01）：层数 <=2 且 >=1，不再按数量奖励堆层
+const MOTIF_LAYER_MAX = 2;
+/* v1.2（2027-01-01）：层数改为「同一元素背景栈里同时出现的母题数」的最大值。
+   旧口径数的是「库存里有几个 --motif-* 资产」，把库存当层数：囤 4 个母题但每次只用 1 个也会判红，
+   囤 1 个却在 4 处叠着用反而通过——判据与要防的堆层问题脱钩。库存只作记录，不作层数。 */
+const motifUseBlocks = [...css.matchAll(/\{([^}]*var\(--motif-[a-z0-9-]+\)[^}]*)\}/g)].map(m => m[1]);
+const layersPerBlock = motifUseBlocks.map(b => new Set([...b.matchAll(/var\((--motif-[a-z0-9-]+)\)/g)].map(x => x[1])).size);
+const realLayers = layersPerBlock.length ? Math.max(...layersPerBlock) : 0;
+if (uniqueMotifTokens.size < 1) reds.push('未定义任何 --motif-* 内联 SVG 母题资产');
+else if (realLayers > MOTIF_LAYER_MAX) reds.push(`母题层数 ${realLayers} 层（同一元素同时叠用），超过上限 ${MOTIF_LAYER_MAX}（一层材质 + 一层主纹）；库存 ${uniqueMotifTokens.size} 个仅作记录`);
 const appUses = (css.match(/\.app(?:::before|::after)?\{[^}]*var\(--motif-/g) || []).length;
-if (appUses < 2) reds.push(`主背景对母题资产的引用 ${appUses} 处，少于 2 处`);
+if (appUses < 1) reds.push('主背景没有引用任何母题资产');
+// 单元可辨尺寸：background-size 的 px 值不得 < 6px（缩得太小会糊成黑块）
+const motifBlocks = [...css.matchAll(/\{([^}]*var\(--motif-[a-z0-9-]+\)[^}]*)\}/g)].map(m => m[1]);
+const bgSizes = motifBlocks.flatMap(b => [...b.matchAll(/background-size\s*:\s*([^;}]+)/g)].map(m => m[1]));
+const tinyTile = bgSizes.find(v => /(?:^|\s)(\d+(?:\.\d+)?)px/.test(v) && parseFloat(v.match(/(\d+(?:\.\d+)?)px/)[1]) < 6);
+if (tinyTile) reds.push(`纹样平铺单元小于 6px 可辨尺寸：background-size:${tinyTile.trim()}`);
 if (/radial-gradient\(circle at 1px 1px/.test(css)) reds.push('仍在使用通用点阵底纹（radial-gradient(circle at 1px 1px)），主题纹样须来自母题');
 if (!/prefers-reduced-motion/.test(css)) reds.push('缺少 prefers-reduced-motion 停动效规则');
 if (!/@keyframes\s+[\w-]+/.test(css)) reds.push('没有任何 @keyframes 动效');
@@ -40,6 +54,6 @@ if (sideArtHtml) {
 }
 const saCss = (css.match(/\.side-art svg\{([^}]*)\}/) || [])[1] || '';
 if (/max-width\s*:/.test(saCss)) reds.push('侧栏装饰 SVG 禁止 max-width 限宽，须 width:100% 铺满（A17）');
-console.log(JSON.stringify({ preview: path.resolve(preview), motifName: name || null, motifMotion: motion || null, motifAssets: [...uniqueMotifTokens], appMotifRefs: appUses, reds }, null, 2));
+console.log(JSON.stringify({ preview: path.resolve(preview), motifName: name || null, motifMotion: motion || null, motifLayers: uniqueMotifTokens.size, motifLayerLimit: MOTIF_LAYER_MAX, motifAssets: [...uniqueMotifTokens], appMotifRefs: appUses, manualChecks: ['对比：满页<=3% / 条带4-6% / 小块10-18%', '覆盖：8-15%', '单一形语言'], reds }, null, 2));
 if (reds.length) { console.log('RED 项 ' + reds.length); reds.forEach(r => console.log('  - ' + r)); process.exit(1); }
-console.log('通过：A12 主题母题一致（母题、动效语汇、背景引用与 reduced-motion 齐备）');
+console.log('通过：A12 主题母题准度达标（层数<=2 且 >=1、单元>=6px、动效语汇、背景引用与 reduced-motion 齐备；对比/覆盖/形语言请按 manualChecks 人工核对）');

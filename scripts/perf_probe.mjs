@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // 低端设备/弱网性能实测（Chrome CDP：CPU 降速 + 网络限速 + LCP/CLS/TBT/资源量）
-// 用法：node scripts/perf_probe.mjs --url http://127.0.0.1:8787/ --width 390 --cpu 4 --net 1.6 --latency 150
-//       node scripts/perf_probe.mjs --file /abs/page.html
+// 用法：node Skills/kb-designer/scripts/perf_probe.mjs --url http://127.0.0.1:8787/ --width 390 --cpu 4 --net 1.6 --latency 150
+//       node Skills/kb-designer/scripts/perf_probe.mjs --file /abs/page.html
 // 预算（硬门/软门）：LCP≤2.5s 硬、CLS≤0.10 硬、TBT≤200ms 硬、传输≤1.5MB 软；超预算退出 1。
 // 边界：这是 Chrome 模拟降速，不等同低端真机；真机未测仍标未验证。
 import { spawn } from 'node:child_process';

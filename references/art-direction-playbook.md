@@ -1,6 +1,6 @@
 # AI 自选审美方向作业手册（Art Direction Playbook）
 
-> 2026-12-30｜配合 `SKILL.md` v1.1.x 的 Art Direction Loop 与 `dashboard-quality-rubric.md` D 段使用。
+> 2026-12-30｜连横域｜配合 `SKILL.md` v1.1.x 的 Art Direction Loop 与 `dashboard-quality-rubric.md` D 段使用。
 > 目的：用户不需要懂设计，AI 不能把“选风格/选配色/选布局”推给用户；AI 自己完成参考拆解、设计意图、三方向、独立盲评和截图找茬。
 
 ## 一、为什么以前的改法不够
@@ -72,7 +72,7 @@
 5. `05_截图找茬.md`
 
 交付前跑：
-`python3 scripts/art_direction_check.py <方向包目录>`
+`python3 知识库架构管理员_连横/Skills/kb-designer/scripts/art_direction_check.py <方向包目录>`
 缺项或空项直接打回，不能进入实现或交付。
 
 ## 三、01_参考拆解卡模板
@@ -101,7 +101,7 @@
 - 表面层次：底、井、卡片、浮层各承担什么，不许超过 3 套阴影配方。
 - 色彩角色：1 个强调色 + 语义色；强调色只出现在哪些角色上。
 - 动效策略：1 个签名动效 + 交互反馈时长，`prefers-reduced-motion` 全停。
-- 禁止项：至少 3 条本轮明确不做什么（例：不加深色大横带、不混用直角圆角、不用大色块凑面积）。
+- 禁止项：至少写 3 条本轮明确不做什么（本库自定基线，例：不加深色大横带、不混用直角圆角、不用大色块凑面积）。
 - 一句话：第一眼先看 ______，下一步做 ______。
 
 ## 五、03_三方向对比模板
@@ -188,7 +188,7 @@
 
 ## 十一、十六边形能力模型与参考库（v1.1.3）
 
-1. 能力盘点按 16 个设计维度自评：目标无一项低于 2，核心 12 项至少 3；每轮升级后重打分，不靠单项高分掩盖短板。
+1. 能力盘点见 `references/design-capability-16.md`：16 个维度，目标无一项低于 2，核心 12 项至少 3；每轮升级后重打分，不靠单项高分掩盖短板。
 2. 参考库见 `references/reference-library.md`：Apple HIG 的层次/分组/安全区、Rams 的克制与诚实、Refactoring UI 的层级与约束、Linear/Raycast/Stripe 的工具界面手法，以及 Taste Skill/Vercel 的硬规则；每次至少取 3 个写拆解卡。
 3. 静态代码闸门：`python3 scripts/frontend_review.py <html> [files]`。硬项（`transition: all`、禁用缩放、div/span onclick、img 缺 alt、无 focus-visible）不过不得交付；WARN 项记入交付说明。
 4. 无障碍数字：焦点环至少 2px 且相邻对比 ≥3:1；普通文字 4.5:1；触控目标最小 24×24、主按钮目标 44×44；320px 宽不得横向滚动；支持 reduced-motion。
@@ -207,7 +207,7 @@
 
 v14.4 的教训：只加“点阵 + 对角斜纹 + 同心圆 + 流光”会像通用科技皮肤，用户一眼判“不像中式主题”。细节丰富化不等于加纹理，所有背景、暗纹、装饰、动效必须从同一个主题母题里长出来。
 
-1. **先立母题三件套**：`--motif-name`（母题名）、`--motif-motion`（动效语汇）、≥3 个内联 SVG 母题资产（`--motif-paper` / `--motif-mountain` / `--motif-cloud` / `--motif-fret` 等），并在 `.app` / 侧栏 / 面板真实引用；用 `scripts/theme_motif_audit.mjs` 卡住“通用点阵/极光/无母题资产”。
+1. **先立母题两件套加层数上限**：`--motif-name`（母题名）、`--motif-motion`（动效语汇），母题层数按 1–2 层组织（一层材质、一层点题，不按资产数量堆层），内联 SVG 母题资产（`--motif-paper` / `--motif-mountain` / `--motif-cloud` / `--motif-fret` 等），并在 `.app` / 侧栏 / 面板真实引用；用 `scripts/theme_motif_audit.mjs` 卡住“通用点阵/极光/无母题资产”。
 2. **新中式最小母题集**：宣纸纤维 + 纸面颗粒（底）、远山淡墨（页面底部，兼填空白）、祥云线稿（顶栏/焦点卡/Hero 中段）、回纹（小尺寸点缀，不做大水印遮正文）、竹石与朱砂小印（侧栏下半部留白区）。
 3. **动效也按母题命名和设计**：墨晕慢移（36/44s 不规则形变+旋转）、笔锋扫过（数据顶边 11s）、云气漂流（32s 小位移）、竹影微动（15s ±0.8°）、印章呼吸（3.6s）；签名动效仍是图表条 800ms 生长；全部进 reduced-motion。
 4. **留白不等于塞满**：页面空白优先用“主题场景”承接（侧栏竹石/远山/宣纸纹），其次压紧无效间距（模块间距 12px、数据面板 padding 14px、KPI 最小高度 68px）；全页预览按内容实际高度出图，不留固定 1760 的假空白；面板内大块空白用低对比祥云/水波，不让装饰压住数字。
@@ -232,7 +232,7 @@ v14.4 的教训：只加“点阵 + 对角斜纹 + 同心圆 + 流光”会像�
 - 交付前跑 `visual_audit.mjs`，`holdRowsHidden > 0` 打回；`grid_alignment.mjs` 核同排顶底差 0。
 ## 十七、首屏信息预算（v1.1.10，用户指出 13 寸屏问题）
 
-- 13 寸笔记本（1440×900 左右）首屏不能只看到顶栏、Hero 和一整块数据总览；先量任务区起始位，超过 630px 就说明数据总览占得太高。
+- 常见笔记本窗口（约 1440×900）首屏不能只看到顶栏、Hero 和一整块数据总览。先量任务区起始位，与按 `references/layout-derivation.md` D5 倒推出的上限比；超上限说明数据总览占得太高。具体数值写进项目取值表，不写在本文件。
 - 数据总览桌面改横向仪表条：左侧四格 KPI 2×2（已定稿/并发占用/进行中/已归档），中间任务状态分布，右侧近四周新建，标题与副标题同一行；高度从 368px 压到 179px，仍保留首屏通栏主位与全部数字。
 - 顺带压系统状态条 56→50、Hero/焦点卡内边距和快捷输入 40→36、模块间距 16→12；不删字段、不改配色、不改双栏结构。
 - 验收：`visual_audit.mjs` 的 `dataPanelH ≤220`、`taskPanelTop ≤630`；1440×900 截图必须看到至少 2 条任务与 3 只持仓。
@@ -242,18 +242,18 @@ v14.4 的教训：只加“点阵 + 对角斜纹 + 同心圆 + 流光”会像�
 - 用户说“浅色有点粉”时，不是把饱和度调低，而是换色相：主底从暖米色拉到中性宣纸（G≥R，R−B≤6），主强调色从橙红系换到黛青（例 `#2E5A66`），朱砂 `#A8471F` 只留在侧栏印章与涨色，不再铺焦点卡/按钮。
 - 大面积柔色卡（此刻焦点）是“粉感”的主要来源：`--accent-soft` 改成冷调浅青（例 `#E2ECEB`，R−B=-9），不能用浅桃/浅杏色。
 - 母题 SVG 里的主色也要跟着 token 换：远山圆日、回纹线、纸纹笔画都从朱砂改成黛青，避免换色只换 CSS 变量、背景暗纹仍是旧橙色。
-- 每轮用户指出的细节都记到项目的错题本，写清“现象—根因—改法—闸门”，未补闸门的标“待自动化”，不靠记性。
+- 每轮用户指出的细节都记到 `references/detail-fix-ledger.md`，写清“现象—根因—改法—闸门”，未补闸门的标“待自动化”，不靠记性。
 
 ## 第十九节 数据格式与交互细节（v15.2–v15.5）
 - 金额、浮盈、持仓数等带符号数字统一千分位：`−28,521` 不能写成 `−28521`；同一页「总资产 126,575」与「浮动盈亏 −28,521」格式必须一致。
 - 负号统一用标准减号 `−`（U+2212），不要同一页有的地方 ASCII `-` 有的地方 `−`。
 - 被 `line-clamp` 或 `text-overflow` 截断的标题/记录/图表元素，补 `title` 给桌面悬停全文；图表周柱也补「日期 + 条数」。
 - 可点击行用 `tabindex="0"` + `role="button"` + Enter/Space，抽屉 `role="dialog" aria-modal="true"`，打开聚焦关闭键、Tab 圈在抽屉内、Esc 关闭并恢复焦点；toast 操作用真 `<button>`；补 `prefers-reduced-motion` 关动效。
-- 预览副本与桌面实时版共用一份 HTML：启动先探 `/api/health`，通了切实时接口并 30 秒轮询，没通就保留内嵌快照；写操作（派活/改状态/放弃/日记/外部工具/重采）按 `LIVE` 分支走 POST。
+- 预览副本与桌面实时版共用一份 HTML：启动先探 `/api/health`，通了切实时接口并 30 秒轮询，没通就保留内嵌快照；写操作（派活/改状态/放弃/日记/DeepSeek/重采）按 `LIVE` 分支走 POST。
 
 ## 第二十节 十六项优秀线补齐策略（v1.2.0）
 
-> 目标不是再加装饰，而是把原来 2 分的 C7/C9/C10/C11/C13 补到“有策略、有闸门、有实测、可交接”。细则见原研究笔记、`icon-system.md`、`token-system.md`、`delivery-checklist.md`。
+> 目标不是再加装饰，而是把原来 2 分的 C7/C9/C10/C11/C13 补到“有策略、有闸门、有实测、可交接”。细则见 `strategy-research-20261230.md`、`icon-system.md`、`token-system.md`、`delivery-checklist.md`。
 
 1. **图标（C7）**：全站线性图标统一 `viewBox 0 0 24 24`、`stroke-width:1.6`、`round` 端点、`fill:none`、`currentColor`、显示 16px；纯图标按钮 36×36（手机 44）必须有 `aria-label` + `title`；装饰 SVG 加 `aria-hidden`；不用 emoji 当功能图标。新图标先登记规格再用。
 2. **动效（C8）**：交互反馈 120–200ms、入场 250–400ms、退场 200ms、签名动效 400–800ms；同屏只留一个强签名，其余低频内敛；只动 `transform/opacity`，禁 `transition:all`，`prefers-reduced-motion` 全停；动效名必须来自母题（墨晕/笔锋/云气/竹影/印章）。`excellence_audit` C8 五项判定：无布局属性关键帧、`transition:all` 0、有 reduced-motion、动画名 1–12 个、keyframes ≥8 组（≥8 是下限闸门，不是目标值；签名动效设计目标仍为 10 组量级）。
@@ -261,20 +261,20 @@ v14.4 的教训：只加“点阵 + 对角斜纹 + 同心圆 + 流光”会像�
 4. **无障碍（C10）**：模态五件事（焦点移入/圈定/Esc 关/焦点返回/背景不可交互）；可见控件都有可访问名称；标题不跳级；main/nav 地标；动态区域 `aria-live`；focus-visible 2px 不被粘性头尾遮；行/按钮键盘 Enter/Space 可达；手机命中区 ≥44px。脚本通过不等于全部无障碍，读屏器人工抽查留作下轮增强。
 5. **性能预算（C11）**：LCP ≤2500ms、CLS ≤0.1、主题切换增量 CLS ≤0.01、DOM ≤1500、长任务 ≤200ms、单页传输 ≤600KB；动画只动合成属性，所有图表容器给稳定高度，主题切换不改布局几何。
 6. **视觉回归（C12/C15）**：同视口/主题/数据快照下用 `screenshot_diff.py baseline current --out diff.png`（默认阈值 0.2% 为 AI 自跑演练设定、未经用户签收；同版动效噪声约 0.04%，只改强调色约 0.64%）；基线必须先人工评审；有意改动先看图再接受新基线；预览与桌面同源 HTML 时用文件 sha 相同作最强还原证据，仍要跑桌面真实链路。
-7. **参考研究（C13）**：每轮 01 卡至少 3 标杆 × 3 条可执行特征 + 1 条不抄什么；来源只存链接与拆解，不存未授权截图；观察项先记录，用户选择后才升级为 rubric。
+7. **参考研究（C13）**：每轮 01 卡至少 3 个标杆 × 3 条可执行特征 + 1 条不抄什么（本库自定基线）；来源只存链接与拆解，不存未授权截图；观察项先记录，用户选择后才升级为 rubric。
 8. **盲评与交付（C14/C16）**：三方向匿名 A/B/C，按六维评分 + 业务适配/可读性优先，落选各一句理由；交付先给结论与实测值，写清“内部优秀线≠Apple 级”、同模型评审限制、备份与回滚路径，不凭记忆报数。
 
 ### 本知识库常驻闸门命令
 
 ```bash
-node scripts/visual_audit.mjs --preview <示例目录> --width 1440
-node scripts/theme_parity.mjs --preview <示例目录> --width 1600
-node scripts/theme_motif_audit.mjs --preview <示例目录>
-node scripts/grid_alignment.mjs --preview <示例目录>
-node scripts/excellence_audit.mjs --preview <示例目录> --width 1440
-node scripts/excellence_audit.mjs --preview <示例目录> --width 390 --height 844
-node scripts/excellence_audit.mjs --url http://127.0.0.1:8787/ --width 1440   # 审实时桌面页（服务在跑时）
-python3 scripts/screenshot_diff.py <baseline.png> <current.png> --out diff.png  # 默认阈值 0.2%，可加 --threshold
+node Skills/kb-designer/scripts/visual_audit.mjs --preview <示例目录> --width 1440
+node Skills/kb-designer/scripts/theme_parity.mjs --preview <示例目录> --width 1600
+node Skills/kb-designer/scripts/theme_motif_audit.mjs --preview <示例目录>
+node Skills/kb-designer/scripts/grid_alignment.mjs --preview <示例目录>
+node Skills/kb-designer/scripts/excellence_audit.mjs --preview <示例目录> --width 1440
+node Skills/kb-designer/scripts/excellence_audit.mjs --preview <示例目录> --width 390 --height 844
+node Skills/kb-designer/scripts/excellence_audit.mjs --url http://127.0.0.1:8787/ --width 1440   # 审实时桌面页（服务在跑时）
+python3 Skills/kb-designer/scripts/screenshot_diff.py <baseline.png> <current.png> --out diff.png  # 默认阈值 0.2%，可加 --threshold
 ```
 
 任何一项 RED 不得替换桌面原件；桌面原件只能经 `flow_gate.py` 的 TG 工单改，交付后更新基线。

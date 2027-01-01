@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // 无障碍自动实测（axe-core 4.10.2 + 键盘焦点走查 + Accessibility 树）
-// 用法：node scripts/a11y_audit.mjs --url http://127.0.0.1:8787/ [--width 1440]
-//       node scripts/a11y_audit.mjs --file /abs/path/page.html
+// 用法：node Skills/kb-designer/scripts/a11y_audit.mjs --url http://127.0.0.1:8787/ [--width 1440]
+//       node Skills/kb-designer/scripts/a11y_audit.mjs --file /abs/path/page.html
 // 输出：axe violations + Tab 顺序/焦点可见性；有 critical/serious 或焦点不可见退出 1。
 // 边界：不是真实读屏器（VoiceOver/NVDA）听读测试；真实读屏器行为仍需人工或真机确认。
 import { spawn } from 'node:child_process';

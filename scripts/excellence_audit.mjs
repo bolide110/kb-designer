@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // 十六边形「优秀线」补充审计：C4 去粉、C7 图标、C8 动效、C9 token、C10 无障碍静态项、C11 性能预算。
-// 用法：node scripts/excellence_audit.mjs --preview <示例目录> [--width 1440]；或 --url http://127.0.0.1:8787/ 审实时桌面页
+// 用法：node Skills/kb-designer/scripts/excellence_audit.mjs --preview <示例目录> [--width 1440]；或 --url http://127.0.0.1:8787/ 审实时桌面页
 // 输出 JSON；有 RED 项时退出码 1。它不替代 visual_audit / theme_* / 人工看图。
 import { spawn } from 'node:child_process';
 import * as fs from 'node:fs';

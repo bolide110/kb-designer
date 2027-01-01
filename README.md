@@ -11,8 +11,8 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-2E5D50"></a>
-  <img alt="Checks: 15" src="https://img.shields.io/badge/checks-15-2C6E8F">
-  <img alt="Status: v1.3.20-public" src="https://img.shields.io/badge/status-v1.3.20--public-6B5CA5">
+  <img alt="Checks: 20" src="https://img.shields.io/badge/checks-20-2C6E8F">
+  <img alt="Status: v1.4.1-public" src="https://img.shields.io/badge/status-v1.4.1--public-6B5CA5">
   <a href="https://github.com/bolide110/kb-designer/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/bolide110/kb-designer?color=A66A22"></a>
   <a href="https://github.com/bolide110/kb-designer/forks"><img alt="Forks" src="https://img.shields.io/github/forks/bolide110/kb-designer?color=6E6A2F"></a>
 </p>
@@ -23,7 +23,7 @@
 
 | Light | Dark |
 | --- | --- |
-| ![Light preview](docs/preview-light-v1518.jpg) | ![Dark preview](docs/preview-dark.png) |
+| ![Light preview](docs/preview-light-v1519.jpg) | ![Dark preview](docs/preview-dark-v1519.jpg) |
 
 Demo dashboard with fictional data. Work areas are named by function (知识管理 / 投资理财 / 副业经营 / 资料调研 / 工具研究 / 行业观察 / 生活记录), and both themes keep identical layout geometry.
 
@@ -57,21 +57,21 @@ Demo dashboard with fictional data. Work areas are named by function (知识管�
 
 ### 03 · The Art Direction Loop · AI 自选审美方向
 
-**English.** Good taste is not delegated to the user; it is decomposed into six repeatable moves. (1) **Reference teardown** — at least three benchmarks, three executable traits each; borrow method, not skin. (2) **Intent card** — core task, single visual protagonist, how secondary information recedes, density, surface layering, color roles, motion policy, explicit prohibitions. (3) **Three directions, sketches before code** — distinct options shown as key-screen visuals, never patched onto old CSS. (4) **Blind review** — the person who writes the code does not score it; candidates are rated on hierarchy, readability, restraint, consistency, anti-template character and domain fit, with ties broken by fit and readability rather than flash. (5) **Freeze, then implement** — design tokens and a key screen first, then code, then two rounds of screenshot-versus-reference critique. (6) **Honest record** — what was chosen, what was rejected, which metrics passed, what is still missing.
+**English.** Good taste is not delegated to the user; it is decomposed into six repeatable moves. (1) **Reference teardown** — at least three benchmarks, three executable traits each; borrow method, not skin. (2) **Intent card** — core task, single visual protagonist, how secondary information recedes, density, surface layering, color roles, motion policy, explicit prohibitions. (3) **Three directions, sketches before code** — distinct options shown as key-screen visuals, never patched onto old CSS. (4) **Blind review** — the person who writes the code does not score it; candidates are rated on hierarchy, readability, restraint, consistency, anti-template character and domain fit, with ties broken by fit and readability rather than flash. (5) **Freeze, then implement** — design tokens and a key screen first, then follow the P1–P8 production procedure: grayscale skeleton, measure the big blocks, change one variable class per pass, refine element by element, lock references, clear content, apply color in four batches, then verify interaction and narrow states. (6) **Honest record** — what was chosen, what was rejected, which metrics passed, what is still missing.
 
-**中文。** 好品味不该甩给用户，而该拆成六个能重复的动作。① **读参考**：至少找三个标杆，每个只提炼三条可执行特征，借方法不抄皮。② **写意图卡**：核心任务、唯一的视觉主角、次要信息如何退后、密度、表面层次、色彩角色、动效策略、明确禁止项。③ **先图后码出三方向**：差异清楚的方案先给关键屏视觉稿，不在旧 CSS 上打补丁。④ **独立盲评**：写代码的人不自评；按层级、可读性、克制、一致性、反模板识别度、业务适配六项打分，分数接近时按业务适配和可读性选，不按花哨程度选。⑤ **冻结再实现**：先定设计 token 和关键屏示例，再改代码，至少做两轮“真实截图 vs 参考产品”的找茬。⑥ **诚实记录**：选了哪个、淘汰了哪两个、哪些指标过了、离目标还差什么，都写清楚。
+**中文。** 好品味不该甩给用户，而该拆成六个能重复的动作。① **读参考**：至少找三个标杆，每个只提炼三条可执行特征，借方法不抄皮。② **写意图卡**：核心任务、唯一的视觉主角、次要信息如何退后、密度、表面层次、色彩角色、动效策略、明确禁止项。③ **先图后码出三方向**：差异清楚的方案先给关键屏视觉稿，不在旧 CSS 上打补丁。④ **独立盲评**：写代码的人不自评；按层级、可读性、克制、一致性、反模板识别度、业务适配六项打分，分数接近时按业务适配和可读性选，不按花哨程度选。⑤ **冻结再实现**：先定设计 token 和关键屏示例，再按 P1–P8 工序推进——灰度骨架、大块量测、一次只改一类变量、逐元素加密、角标锁定、内容退场、四批上色、交互与窄态验收。⑥ **诚实记录**：选了哪个、淘汰了哪两个、哪些指标过了、离目标还差什么，都写清楚。
 
 ### 04 · Gates before taste · 先定门槛，先量再改
 
-**English.** A design claim that cannot be checked is an opinion. We turn as many decisions as possible into numbers: contrast ≥ 4.5:1, 10px minimum visible type, no more than five radius roles, zero geometry drift between themes, shared baselines across panels in a row, minimum control heights, LCP and CLS budgets, zero horizontal overflow. When a hard gate fails, the build goes back — it is not waved through with "this looks better now". Fifteen local scripts cover visual audit, theme parity, grid alignment, motif consistency, accessibility with axe-core, performance probing, privacy scanning, PDF checks, static frontend review, sanitized export and visual regression.
+**English.** A design claim that cannot be checked is an opinion. We turn as many decisions as possible into numbers: contrast ≥ 4.5:1, 10px minimum visible type, no more than five radius roles, zero geometry drift between themes, shared baselines across panels in a row, minimum control heights, LCP and CLS budgets, zero horizontal overflow. When a hard gate fails, the build goes back — it is not waved through with "this looks better now". Twenty local scripts cover visual audit, theme parity, grid alignment, layout rhythm, axis lines, color budget, stage diff, motif consistency, accessibility with axe-core, performance probing, privacy scanning, PDF checks, static frontend review, sanitized export and visual regression — and `sixpack.sh` runs the core dashboard checks in one command instead of relying on memory.
 
-**中文。** 一条没法核对的“设计判断”就只是个人意见。能落成数字的坚决落成数字：对比度 ≥4.5:1、可见文字最小 10px、圆角角色不超过 5 种、浅深主题几何差为 0、同排面板顶底共线、控件最小高度、LCP/CLS 预算、横向溢出为 0。硬门没过就打回，不拿“我觉得顺眼多了”放行。15 个本地脚本覆盖视觉量测、主题一致性、栅格对齐、母题一致性、无障碍（axe-core）、性能探测、隐私扫描、PDF 检查、静态前端审查、脱敏导出和视觉回归。
+**中文。** 一条没法核对的“设计判断”就只是个人意见。能落成数字的坚决落成数字：对比度 ≥4.5:1、可见文字最小 10px、圆角角色不超过 5 种、浅深主题几何差为 0、同排面板顶底共线、控件最小高度、LCP/CLS 预算、横向溢出为 0。硬门没过就打回，不拿“我觉得顺眼多了”放行。20 个本地脚本覆盖视觉量测、主题一致性、栅格对齐、布局节奏、轴线、色预算、灰度/成稿结构差、母题一致性、无障碍（axe-core）、性能探测、隐私扫描、PDF 检查、静态前端审查、脱敏导出和视觉回归；`sixpack.sh` 用一条命令跑完看板核心六件套，不再靠记性逐项回想。
 
 ### 05 · Motifs from one root · 母题同源，反模板反水印
 
-**English.** A theme is not a texture pack. Declare the motif and motion vocabulary first; keep at least three decorative assets from the same source; layer ornament by role — material, space, accent, scene, edge — with a clean material layer, a single accent motif per screen, and nothing covering content. Generic dot grids, aurora sweeps and full-page watermark patterns are rejected as foreign to the theme. The same discipline applies to charts: non-zero bars take theme semantic colors with visible progression, never neutral gray; height must stay proportional at every viewport.
+**English.** A theme is not a texture pack. Declare the motif and motion vocabulary first; keep decorative layers disciplined — one or two layers (a material layer and a main motif layer, with at most one point accent) — with motif units readable at 6px or larger and a background that actually references the declared motif. Generic dot grids, aurora sweeps and full-page watermark patterns are rejected as foreign to the theme. The same discipline applies to charts: non-zero bars take theme semantic colors with visible progression, never neutral gray; height must stay proportional at every viewport.
 
-**中文。** 主题不是贴图。先声明母题与动效语汇，背景和装饰至少三个资产同源；纹路按职责分层——材质、空间、点题、场景、边饰——材质层保持干净，点题层每屏只出现一处，且不压在内容上。通用点阵、极光扫光和满屏水印式纹样一律打回。图表同理：非零柱子用主题语义色并体现深浅递进，不用无彩灰色；任何视口下柱高都要与数值成比例。
+**中文。** 主题不是贴图。先声明母题与动效语汇；装饰层数保持克制（1–2 层：一层材质、一层主纹，至多一处点题），纹样单元 ≥6px 可辨，主背景真实引用声明的母题。通用点阵、极光扫光和满屏水印式纹样一律打回。图表同理：非零柱子用主题语义色并体现深浅递进，不用无彩灰色；任何视口下柱高都要与数值成比例。
 
 ### 06 · The builder does not certify the build · 执行者不自评
 
@@ -91,19 +91,19 @@ Demo dashboard with fictional data. Work areas are named by function (知识管�
 
 | 内容 | 说明 |
 | --- | --- |
-| `SKILL.md` | 主技能：需求调研卡、风格选项、Art Direction Loop、工作流程、硬门摘要、页面类型边界 |
-| `references/` | 11 份参考件：方向手册、口令词表、项目设计规则、12 类页面起手式、图标系统、Token 系统、母题分层、专业交付十二关、交付清单、证据模板、参考库 |
-| `scripts/` | 15 个 Node / Python 检查脚本（见下） |
+| `SKILL.md` | 主技能：需求调研卡、风格选项、Art Direction Loop、D1–D18 布局推导、P1–P8 工序硬门、工作流程、硬门摘要、十二关与页面类型边界 |
+| `references/` | 18 份参考件：方向手册、口令词表、项目设计规则、12 类页面起手式、布局推导 D1–D18、P1–P8 工序、C-01…C-19 构件规范、十二关、交付清单、证据模板、图标/Token/母题规范、细节错题本、能力盘点与参考库 |
+| `scripts/` | 20 个 Node / Python / Shell 检查脚本（见下） |
 | `demo/index.html` | 脱敏演示工作台：虚构数据、七个职能域、浅色/深色共布局 |
-| `docs/preview-light-v1518.jpg` · `docs/preview-dark.png` | 上图两张演示截图（1440×900） |
+| `docs/preview-light-v1519.jpg` · `docs/preview-dark-v1519.jpg` | 上图两张演示截图（1440×900，取自 v15.19 归档看板） |
 
 **Scripts**
 
-- **Dashboard QA** — `visual_audit.mjs`、`excellence_audit.mjs`、`theme_parity.mjs`、`grid_alignment.mjs`、`theme_motif_audit.mjs`、`topbar_consistency.mjs`
+- **Dashboard QA** — `visual_audit.mjs`、`excellence_audit.mjs`、`theme_parity.mjs`、`grid_alignment.mjs`、`layout_rhythm_audit.mjs`、`theme_motif_audit.mjs`、`topbar_consistency.mjs`、`axis_lines.mjs`、`color_budget.py`、`stage_diff.py`
 - **Accessibility & performance** — `a11y_audit.mjs`（内置 axe-core）、`perf_probe.mjs`
 - **HTML / print / PDF** — `frontend_review.py`、`preflight_check.py`、`pdf_gate.py`
 - **Privacy & sanitizing** — `privacy_scan.py`、`export_sanitized.py`
-- **Process & regression** — `art_direction_check.py`、`screenshot_diff.py`
+- **Process & regression** — `art_direction_check.py`、`screenshot_diff.py`、`sixpack.sh`
 
 ---
 
@@ -117,10 +117,13 @@ cp -r kb-designer ~/.claude/skills/kb-designer
 # 1) 看板/工作台：多宽度视觉量测
 node scripts/visual_audit.mjs --preview ./demo
 
-# 2) 普通 HTML / 打印件：静态快扫
+# 2) 看板核心六件套：一条命令跑完核心硬门
+bash scripts/sixpack.sh ./demo http://127.0.0.1:8787
+
+# 3) 普通 HTML / 打印件：静态快扫
 python3 scripts/frontend_review.py ./demo/index.html
 
-# 3) 对外发送前：先用脱敏导出 + 隐私扫描
+# 4) 对外发送前：先用脱敏导出 + 隐私扫描
 python3 scripts/export_sanitized.py ./dashboard.html -o ./demo-public.html
 python3 scripts/privacy_scan.py ./demo-public.html
 ```

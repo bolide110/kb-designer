@@ -24,7 +24,7 @@
 1. 新图标先按 24 网格、1.6 描边、round 端点画，`fill="none"` + `stroke="currentColor"`。
 2. 图标按钮写 `aria-label`；装饰图形写 `aria-hidden="true"`。
 3. 交付前跑：
-   `node scripts/excellence_audit.mjs --preview <示例目录> --width 1440`
+   `node Skills/kb-designer/scripts/excellence_audit.mjs --preview <示例目录> --width 1440`
    要求 C7 四项全绿：24×24 viewBox、统一描边、图标按钮有名称、按钮/导航无 emoji。
 4. 视觉复核：16px 下不糊、不抢文字；图标与文字视觉中线对齐（非盒中线）。
 

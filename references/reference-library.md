@@ -43,4 +43,4 @@
 | Token 三层 | primitive→semantic→component；主题只换 semantic；组件不写裸 hex | `token-system.md`；excellence_audit C9 | https://w3c.github.io/cg-reports/design-tokens/CG-FINAL-format-20251028/ ; https://adamarant.com/en/blog/design-token-naming-conventions-a-3-tier-system-that-scales ; https://jubayer910.hashnode.dev/design-tokens-in-2026-from-figma-variables-to-code |
 | 视觉回归 | 基线记录环境/视口/主题/数据快照；同环境对比；人工确认再接受新基线 | `scripts/screenshot_diff.py`；C12/C15 | https://pixso.cn/designskills/design-visual-regression-qa/ ; https://www.qawolf.com/blog/visual-regression-testing ; https://www.browserstack.com/percy/visual-regression-testing |
 
-完整拆解与可执行规则见原研究笔记（本仓未收录）。
+完整拆解与可执行规则：`strategy-research-20261230.md`。

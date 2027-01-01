@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // 知识库设计师视觉门槛量测 v1.10（2026-12-30，控件高度阈值按视口宽度：桌面 32px / 手机 44px；font-size:0 节点单列不计入字号档位；v1.7 数字字体族统一；v1.8 任务流转五阶段轨道；v1.9 持仓列表不静默截断；v1.10 首屏数据总览高度与任务区起始位预算）
 // 用法（在知识库根目录执行）：
-//   node scripts/visual_audit.mjs --preview <示例目录> [--width 1600] [--json /path/out.json]
+//   node 知识库架构管理员_连横/Skills/kb-designer/scripts/visual_audit.mjs --preview <示例目录> [--width 1600] [--json /path/out.json]
 // 覆盖：A2 文字对比度（正文 4.5:1 / 大字 3:1；大字=≥24px 常规或 ≥18.66px 粗体；按实际纯色底）、A3 字号档位与 <10px（font-size:0 节点单列 zeroFontNodes）、A4 可见圆角（四角、含百分比与 pill 999）、A5 仅深色 .card 单层阴影、A7 可点控件高度（按视口宽度：390/430 按 44px，其余按 32px；浅/深两主题；以语义选择器为准）、横向溢出。
 // 不覆盖：A1 色彩气质、A2 ink4 是否用于有效信息、渐变/图片底上的对比度、A6 间距/对齐、A8 动效叙事、A7 无 ARIA/onclick 的 div 点击绑定、B 类 1–10 项；这些仍须人工看图、board_selfcheck 与录屏判断。
 // 控件的私有类名（.btn/.sel/.seg span/.dm/.diary/.gild/.go/.rld）只作 controlsPrivate 观察列，不参与 minControl 判定。

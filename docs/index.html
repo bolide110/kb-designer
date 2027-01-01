@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <link rel="icon" href="data:,">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>个人知识库看板 · v15</title>
+<title>小包拯知识库看板 · v15</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{height:100%}
@@ -41,20 +41,20 @@ body.dark{
   --down:#74C6A4; --down-soft:rgba(116,198,164,.12);
   --shadow:none;
 }
-[data-dom="知识管理"]{--dc:#2E5D50}
-[data-dom="资料调研"]{--dc:#2C6E8F}
-[data-dom="行业观察"]{--dc:#6B5CA5}
-[data-dom="工具研究"]{--dc:#8B5E3C}
-[data-dom="生活记录"]{--dc:#9E4A5E}
-[data-dom="副业经营"]{--dc:#A66A22}
-[data-dom="投资理财"]{--dc:#6E6A2F}
-body.dark [data-dom="知识管理"]{--dc:#7EC0A9}
-body.dark [data-dom="资料调研"]{--dc:#78B5D6}
-body.dark [data-dom="行业观察"]{--dc:#B3A4E8}
-body.dark [data-dom="工具研究"]{--dc:#D3A277}
-body.dark [data-dom="生活记录"]{--dc:#E093A6}
-body.dark [data-dom="副业经营"]{--dc:#E0AC6A}
-body.dark [data-dom="投资理财"]{--dc:#C9C47B}
+[data-dom="连横"]{--dc:#2E5D50}
+[data-dom="即答"]{--dc:#2C6E8F}
+[data-dom="观界"]{--dc:#6B5CA5}
+[data-dom="深研"]{--dc:#8B5E3C}
+[data-dom="书生"]{--dc:#9E4A5E}
+[data-dom="生财"]{--dc:#A66A22}
+[data-dom="金准"]{--dc:#6E6A2F}
+body.dark [data-dom="连横"]{--dc:#7EC0A9}
+body.dark [data-dom="即答"]{--dc:#78B5D6}
+body.dark [data-dom="观界"]{--dc:#B3A4E8}
+body.dark [data-dom="深研"]{--dc:#D3A277}
+body.dark [data-dom="书生"]{--dc:#E093A6}
+body.dark [data-dom="生财"]{--dc:#E0AC6A}
+body.dark [data-dom="金准"]{--dc:#C9C47B}
 
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 button,input{font:inherit}
@@ -77,7 +77,7 @@ button{cursor:pointer}
 .nav-item.active em{color:var(--accent)}
 .side-label{margin:22px 8px 8px;font-size:11px;letter-spacing:1.1px;color:var(--faint);font-weight:600}
 .dom-list{display:flex;flex-direction:column;gap:1px}
-.dom{height:32px;border:1px solid transparent;background:transparent;display:flex;align-items:center;gap:9px;padding:0 10px;border-radius:12px;font-size:12px;color:var(--muted);text-align:left;width:100%}
+.dom{height:32px;border:1px solid transparent;background:transparent;display:flex;align-items:center;gap:9px;padding:0 10px;border-radius:12px;font-size:13px;color:var(--muted);text-align:left;width:100%}
 .dom:hover{background:var(--surface2);color:var(--ink)}
 .dom.on{background:var(--surface);color:var(--ink);font-weight:650;border-color:var(--line)}
 .dom .d{width:7px;height:7px;border-radius:999px;background:var(--dc);flex:none}
@@ -100,7 +100,7 @@ button{cursor:pointer}
 .mh-right{display:flex;align-items:center;gap:8px;flex:none}
 .srch{height:36px;display:flex;align-items:center;gap:8px;padding:0 13px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);width:236px}
 .srch svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;flex:none}
-.srch input{border:0;background:transparent;outline:2px solid transparent;font-size:12px;color:var(--ink);width:100%;min-width:0;height:32px}
+.srch input{border:0;background:transparent;outline:2px solid transparent;font-size:13px;color:var(--ink);width:100%;min-width:0;height:32px}
 .srch input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:999px}
 .srch input::placeholder{color:var(--faint)}
 .icon-btn{width:36px;height:36px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);display:grid;place-items:center}
@@ -117,11 +117,11 @@ body.dark #themeBtn .moon{display:block}
 
 /* ---------- Hero：资产概览 + 此刻焦点 ---------- */
 .hero{display:grid;grid-template-columns:minmax(0,1.58fr) minmax(0,1fr);gap:16px}
-.hero-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px 20px;display:grid;grid-template-columns:minmax(0,1fr) 200px auto;gap:20px;align-items:center;position:relative;overflow:hidden}
+.hero-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:15px 20px;display:grid;grid-template-columns:minmax(0,1fr) 200px auto;gap:20px;align-items:center;position:relative;overflow:hidden}
 .hero-card::before{content:"";position:absolute;left:0;top:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent),transparent 78%)}
 .eyebrow{font-size:11px;letter-spacing:1px;color:var(--faint);font-weight:600}
 .acct-hero{min-width:0}
-.hero-num{font-family:'Copperplate','Bodoni 72','Didot',serif;font-variant-numeric:tabular-nums lining-nums;font-size:50px;line-height:1;letter-spacing:.8px;font-weight:400;color:var(--ink);margin-top:4px}
+.hero-num{font-family:inherit;font-variant-numeric:tabular-nums lining-nums;font-size:50px;line-height:1;letter-spacing:.8px;font-weight:400;color:var(--ink);margin-top:4px}
 .hero-sub{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-top:6px;font-size:11px;color:var(--muted)}
 .delta{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:999px;font-size:11px;font-weight:650}
 .delta.up{color:var(--up);background:var(--up-soft)}
@@ -145,9 +145,9 @@ body.dark #themeBtn .moon{display:block}
 .kpi b.up{color:var(--up)}
 .kpi b.down{color:var(--down)}
 
-.focus-card{background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:16px;padding:15px 20px;display:flex;flex-direction:column;min-width:0}
+.focus-card{background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:12px;padding:15px 20px;display:flex;flex-direction:column;min-width:0}
 .focus-card h2{font-size:22px;line-height:1.2;font-weight:650;letter-spacing:-.2px;color:var(--ink);margin-top:5px}
-.focus-card p{font-size:12px;line-height:1.55;color:var(--muted);margin-top:4px;max-width:340px}
+.focus-card p{font-size:13px;line-height:1.55;color:var(--muted);margin-top:4px;max-width:340px}
 .quick-row{display:flex;gap:8px;margin-top:10px}
 .quick-row input{flex:1;min-width:0;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--surface);padding:0 13px;font-size:13px;color:var(--ink)}
 .quick-row input::placeholder{color:var(--faint)}
@@ -160,12 +160,12 @@ body.dark .btn.primary{color:#1A120B}
 /* ---------- 主体网格 ---------- */
 .grid{display:grid;grid-template-columns:minmax(0,1fr) 348px;gap:16px;margin-top:16px;align-items:start}
 .col{display:flex;flex-direction:column;gap:16px;min-width:0}
-.panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px 18px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:15px 18px}
 .panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
 .panel-head h3{font-size:15px;font-weight:650;letter-spacing:.1px;white-space:nowrap}
 .pmeta{font-size:11px;color:var(--faint);white-space:nowrap}
 .tabs{display:flex;gap:3px;background:var(--surface2);padding:3px;border-radius:999px}
-.tab{height:32px;border:0;background:transparent;border-radius:999px;padding:0 12px;font-size:12px;color:var(--muted);white-space:nowrap}
+.tab{height:32px;border:0;background:transparent;border-radius:999px;padding:0 12px;font-size:13px;color:var(--muted);white-space:nowrap}
 .tab em{font-style:normal;font-size:11px;color:var(--faint);margin-left:2px}
 .tab.active{background:var(--surface);color:var(--ink);font-weight:650}
 .tab.active em{color:var(--accent)}
@@ -196,9 +196,9 @@ body.dark .btn.primary{color:#1A120B}
 .pill.done{color:var(--ok);background:var(--ok-soft)}
 .pill.arch{color:var(--muted);background:var(--surface2)}
 .pill.doing{color:var(--accent);background:var(--accent-soft)}
-.empty{font-size:12px;color:var(--muted);padding:26px 4px;text-align:center;border:1px dashed var(--line);border-radius:12px}
+.empty{font-size:13px;color:var(--muted);padding:26px 4px;text-align:center;border:1px dashed var(--line);border-radius:12px}
 
-.feed-row{display:grid;grid-template-columns:64px 16px minmax(0,1fr) auto;gap:9px;align-items:center;padding:8px 0;border-top:1px solid var(--line2);font-size:12px}
+.feed-row{display:grid;grid-template-columns:64px 16px minmax(0,1fr) auto;gap:9px;align-items:center;padding:8px 0;border-top:1px solid var(--line2);font-size:13px}
 .feed-row:first-child{border-top:0;padding-top:0}
 .feed-row .ft{font-size:11px;color:var(--faint);white-space:nowrap}
 .feed-row .fd{width:7px;height:7px;border-radius:999px;background:var(--dc);justify-self:center}
@@ -213,18 +213,18 @@ body.dark .btn.primary{color:#1A120B}
 .quote .qc{display:block;font-size:11px;font-weight:650;margin-left:0;margin-top:1px}
 .qc.up{color:var(--up)}
 .qc.down{color:var(--down)}
-.hold-row{display:grid;grid-template-columns:minmax(0,1fr) 76px 58px;gap:8px;align-items:center;padding:5px 0;border-top:1px solid var(--line2);font-size:12px}
+.hold-row{display:grid;grid-template-columns:minmax(0,1fr) 76px 58px;gap:8px;align-items:center;padding:5px 0;border-top:1px solid var(--line2);font-size:13px}
 .hold-row:first-child{border-top:0;padding-top:0}
 .hold-name{min-width:0}
 .hold-name b{display:block;font-size:13px;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hold-name span{display:block;font-size:11px;color:var(--faint);margin-top:1px}
 .hold-bar{height:4px;border-radius:999px;background:var(--surface3);position:relative;overflow:hidden}
 .hold-bar i{position:absolute;left:0;top:0;bottom:0;border-radius:999px;background:var(--pine)}
-.hold-num{text-align:right;white-space:nowrap;font-size:12px;font-weight:650}
+.hold-num{text-align:right;white-space:nowrap;font-size:13px;font-weight:650}
 .hold-num.up{color:var(--up)}
 .hold-num.down{color:var(--down)}
 .hold-num span{display:block;font-size:11px;color:var(--faint);font-weight:500;margin-top:1px}
-.link{height:32px;border:0;background:transparent;color:var(--accent);font-size:12px;font-weight:650;padding:0 2px;display:inline-flex;align-items:center;gap:4px}
+.link{height:32px;border:0;background:transparent;color:var(--accent);font-size:13px;font-weight:650;padding:0 2px;display:inline-flex;align-items:center;gap:4px}
 .link.full{width:100%;justify-content:flex-end;margin-top:6px;border-top:1px solid var(--line2);padding-top:8px;height:36px}
 .out4{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .out4>div{background:var(--surface2);border:1px solid var(--line2);border-radius:12px;padding:10px 11px;min-height:70px;display:flex;flex-direction:column;justify-content:space-between}
@@ -232,7 +232,7 @@ body.dark .btn.primary{color:#1A120B}
 .out4 .ov{font-size:22px;line-height:1.1;font-weight:650;color:var(--ink);letter-spacing:-.5px}
 .out4 .ov em{font-style:normal;font-size:inherit;color:inherit;font-weight:inherit;margin-left:2px;letter-spacing:inherit}
 .brief-h{font-size:15px;line-height:1.45;font-weight:650;color:var(--ink);margin-bottom:6px}
-.brief-p{font-size:12px;line-height:1.65;color:var(--muted);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.brief-p{font-size:13px;line-height:1.65;color:var(--muted);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
 .brief-warn{display:flex;gap:8px;align-items:flex-start;padding:9px 11px;border-radius:12px;background:var(--warn-soft);color:var(--warn);font-size:11px;line-height:1.5;margin-bottom:12px}
 
 /* ---------- 窄屏 ---------- */
@@ -287,7 +287,7 @@ body.dark .btn.primary{color:#1A120B}
 .sys-pill:hover{border-color:var(--line-strong);background:var(--surface2)}
 .sys-pill .sp-top{display:flex;align-items:center;gap:6px;min-width:0}
 .sys-pill .sp-k{font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.sys-pill .sp-v{margin-left:auto;font-size:12px;color:var(--ink);font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sys-pill .sp-v{margin-left:auto;font-size:13px;color:var(--ink);font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sys-pill .sp-bar{height:3px;border-radius:999px;background:var(--surface3);overflow:hidden;margin-top:5px}
 .sys-pill .sp-bar i{display:block;height:100%;border-radius:999px;background:var(--accent)}
 .sys-pill.warn .sp-bar i{background:var(--warn)}
@@ -295,12 +295,12 @@ body.dark .btn.primary{color:#1A120B}
 .sys-pill.ok .sp-bar i{background:var(--ok)}
 .theme-menu{position:absolute;right:88px;top:42px;z-index:30;width:148px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:5px;display:none}
 .theme-menu.on{display:block}
-.theme-menu button{width:100%;height:36px;border:0;background:transparent;border-radius:999px;padding:0 10px;display:flex;align-items:center;gap:7px;font-size:12px;color:var(--muted);text-align:left}
+.theme-menu button{width:100%;height:36px;border:0;background:transparent;border-radius:999px;padding:0 10px;display:flex;align-items:center;gap:7px;font-size:13px;color:var(--muted);text-align:left}
 .theme-menu button:hover{background:var(--surface2);color:var(--ink)}
 .theme-menu button.on{background:var(--surface2);color:var(--ink);font-weight:650}
 .theme-menu em{margin-left:auto;font-style:normal;font-size:11px;color:var(--accent)}
 .cmd-opts{display:flex;align-items:center;gap:8px;margin-top:8px;flex-wrap:wrap}
-.cmd-select{height:36px;border-radius:999px;border:1px solid var(--line);background-color:var(--surface);color:var(--ink2);font-size:12px;padding:0 26px 0 12px;max-width:96px;-webkit-appearance:none;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 15px) 50%,calc(100% - 11px) 50%;background-size:4px 4px,4px 4px;background-repeat:no-repeat}
+.cmd-select{height:36px;border-radius:999px;border:1px solid var(--line);background-color:var(--surface);color:var(--ink2);font-size:13px;padding:0 26px 0 12px;max-width:96px;-webkit-appearance:none;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 15px) 50%,calc(100% - 11px) 50%;background-size:4px 4px,4px 4px;background-repeat:no-repeat}
 .seg{display:inline-flex;align-items:center;gap:2px;padding:2px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
 .seg-btn{height:32px;border:0;background:transparent;border-radius:999px;padding:0 11px;font-size:11px;color:var(--muted)}
 .seg-btn:hover{color:var(--ink)}
@@ -319,14 +319,14 @@ body.dark .btn.primary{color:#1A120B}
 .task-row{cursor:pointer}
 .task-row:hover .task-title{color:var(--accent)}
 .task-side{flex-direction:row;align-items:center;gap:8px}
-.task-adv{width:32px;height:32px;border-radius:999px;border:1px solid var(--line);background:var(--surface2);color:var(--muted);display:grid;place-items:center;font-size:15px;line-height:1;flex:none}
+.task-adv{width:auto;min-width:54px;height:32px;padding:0 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface2);color:var(--ink2);display:grid;place-items:center;font-size:11px;font-weight:650;line-height:1;white-space:nowrap;flex:none}
 .task-adv:hover{color:var(--accent);border-color:var(--accent-line)}
-.task-adv.accept{width:auto;min-width:54px;padding:0 11px;font-size:11px;font-weight:650;color:var(--ok);border-color:var(--ok);background:var(--ok-soft)}
+.task-adv.accept{color:var(--ok);border-color:var(--ok);background:var(--ok-soft)}
 .task-adv.accept:hover{color:var(--ok);border-color:var(--ok);filter:brightness(1.06)}
-.bulk-bar{display:none;align-items:center;justify-content:space-between;gap:10px;margin:8px 0 2px;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:var(--surface2);font-size:12px;color:var(--muted)}
+.bulk-bar{display:none;align-items:center;justify-content:space-between;gap:10px;margin:8px 0 12px;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:var(--surface2);font-size:13px;color:var(--muted)}
 .bulk-bar.on{display:flex}
 .bulk-hint{min-width:0;line-height:1.4}
-.bulk-accept{height:32px;padding:0 12px;font-size:12px;border-radius:999px}
+.bulk-accept{height:32px;padding:0 12px;font-size:13px;border-radius:999px}
 .bulk-accept.arm{background:var(--warn);border-color:var(--warn);color:#FFF9F1}
 body.dark .bulk-accept.arm{color:#1A120B}
 @media(max-width:640px){.bulk-bar{flex-wrap:wrap;gap:8px}.bulk-accept{width:100%}}
@@ -343,7 +343,7 @@ body.dark .bulk-accept.arm{color:#1A120B}
 /* 抽屉、弹层与说明件 */
 .mask{position:fixed;inset:0;background:rgba(14,11,8,.38);z-index:40;opacity:0;visibility:hidden;transition:opacity .18s,visibility .18s}
 .mask.on{opacity:1;visibility:visible}
-.drawer{position:fixed;top:0;right:0;bottom:0;width:min(960px,82vw);z-index:50;background:var(--surface);border-left:1px solid var(--line);border-radius:16px 0 0 16px;display:flex;flex-direction:column;transform:translateX(102%);visibility:hidden;transition:transform .2s ease,visibility .2s}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(960px,82vw);z-index:50;background:var(--surface);border-left:1px solid var(--line);border-radius:12px 0 0 16px;display:flex;flex-direction:column;transform:translateX(102%);visibility:hidden;transition:transform .2s ease,visibility .2s}
 .drawer.on{transform:translateX(0);visibility:visible}
 .drawer.diary{width:min(960px,82vw)}
 .drawer-head{height:64px;flex:none;display:flex;align-items:center;gap:12px;padding:0 18px 0 22px;border-bottom:1px solid var(--line)}
@@ -357,17 +357,17 @@ body.dark .bulk-accept.arm{color:#1A120B}
 .drawer-body::-webkit-scrollbar-thumb{background:var(--line-strong);border-radius:999px}
 .dr-h{font-size:15px;font-weight:650;color:var(--ink);margin:18px 0 8px}
 .dr-h:first-child{margin-top:0}
-.dr-p{font-size:12px;line-height:1.7;color:var(--ink2);margin:6px 0}
-.dr-kv{display:grid;grid-template-columns:86px minmax(0,1fr);gap:7px 10px;font-size:12px;margin:6px 0 12px}
+.dr-p{font-size:13px;line-height:1.7;color:var(--ink2);margin:6px 0}
+.dr-kv{display:grid;grid-template-columns:86px minmax(0,1fr);gap:7px 10px;font-size:13px;margin:6px 0 12px}
 .dr-kv span:nth-child(odd){color:var(--faint)}
 .dr-kv span:nth-child(even){color:var(--ink2);word-break:break-word}
 .dr-desc{border:1px solid var(--line2);background:var(--surface2);border-radius:12px;padding:12px 13px;margin:6px 0 12px}
-.dr-desc .rc{margin-top:7px;font-size:12px;line-height:1.65}
+.dr-desc .rc{margin-top:7px;font-size:13px;line-height:1.65}
 .dr-desc .rc:first-child{margin-top:0}
 .dr-desc .rc b{color:var(--ink);font-weight:650}
 .dr-tip{padding:9px 11px;border-radius:12px;background:var(--warn-soft);color:var(--warn);font-size:11px;line-height:1.55;margin:8px 0}
 .dr-tbl-wrap{overflow-x:auto;border:1px solid var(--line2);border-radius:12px}
-.dr-tbl{width:100%;border-collapse:collapse;font-size:12px;min-width:520px}
+.dr-tbl{width:100%;border-collapse:collapse;font-size:13px;min-width:520px}
 .dr-tbl th{font-size:11px;color:var(--faint);font-weight:500;text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
 .dr-tbl td{padding:9px 8px;border-bottom:1px solid var(--line2);white-space:nowrap}
 .dr-tbl tr:last-child td{border-bottom:0}
@@ -383,23 +383,27 @@ body.dark .bulk-accept.arm{color:#1A120B}
 .dr-cell b.down{color:var(--down)}
 .dr-cell b.total{color:var(--accent)}
 .stb{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 6px}
-.stb button{height:34px;border:1px solid var(--line);background:var(--surface2);border-radius:999px;padding:0 12px;font-size:12px;color:var(--muted)}
+.stb button{height:34px;border:1px solid var(--line);background:var(--surface2);border-radius:999px;padding:0 12px;font-size:13px;color:var(--muted)}
 .stb button:hover{color:var(--ink);border-color:var(--line-strong)}
 .stb button.on{background:var(--accent);border-color:var(--accent);color:#FFF9F1;font-weight:650}
 body.dark .stb button.on{color:#1A120B}
 .dr-hint{font-size:11px;color:var(--muted);margin-bottom:10px}
 .abn{border:1px solid var(--line2);border-radius:12px;padding:12px;background:var(--surface2)}
 .abn-row{display:flex;gap:8px;flex-wrap:wrap}
-.abn input{flex:1;min-width:170px;height:38px;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:0 11px;font-size:12px;color:var(--ink)}
-.abn button{height:38px;border-radius:12px;border:1px solid var(--line-strong);background:transparent;color:var(--up);padding:0 13px;font-size:12px;font-weight:650}
+.abn input{flex:1;min-width:170px;height:38px;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:0 11px;font-size:13px;color:var(--ink)}
+.abn button{height:38px;border-radius:12px;border:1px solid var(--line-strong);background:transparent;color:var(--up);padding:0 13px;font-size:13px;font-weight:650}
 .abn .hint{font-size:11px;color:var(--muted);line-height:1.6;margin-top:8px}
-.dr-empty{font-size:12px;color:var(--muted);padding:24px 4px;text-align:center;border:1px dashed var(--line);border-radius:12px}
+.dr-empty{font-size:13px;color:var(--muted);padding:24px 4px;text-align:center;border:1px dashed var(--line);border-radius:12px}
 .dwr{background:var(--surface2);border:1px solid var(--line2);border-radius:12px;padding:11px;margin-bottom:12px}
-.dwr textarea{width:100%;min-height:92px;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:10px 11px;font-size:13px;line-height:1.6;color:var(--ink);resize:vertical}
+.dwr textarea{width:100%;min-height:clamp(240px,42vh,420px);border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px 16px;font-size:14px;line-height:1.85;color:var(--ink);resize:vertical;overflow-y:auto}
 .dwr-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px}
 .dwr-foot span{font-size:11px;color:var(--muted)}
 .dwr-foot .btn{height:36px;padding:0 14px}
-.md{font-size:12px;line-height:1.75;color:var(--ink2)}
+.diary-bar{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 12px;padding:8px 10px;border:1px solid var(--line2);border-radius:12px;background:var(--surface2)}
+.diary-bar label{font-size:11px;color:var(--muted)}
+.diary-bar select{height:30px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:13px;padding:0 10px}
+.diary-bar .diary-write-note{font-size:11px;color:var(--faint)}
+.md{font-size:13px;line-height:1.75;color:var(--ink2)}
 .md h3{font-size:13px;color:var(--ink);font-weight:650;margin:14px 0 5px}
 .md p{margin:5px 0}
 .md li{margin:4px 0 4px 16px}
@@ -410,23 +414,23 @@ body.dark .stb button.on{color:#1A120B}
 .ord-h b{font-size:13px;color:var(--ink)}
 .ord-h em{font-style:normal;font-size:11px;color:var(--faint)}
 .tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:11px;font-weight:650;margin-left:auto}
-.ord .kv{display:grid;grid-template-columns:78px minmax(0,1fr);gap:4px 8px;font-size:12px;margin-top:7px}
+.ord .kv{display:grid;grid-template-columns:78px minmax(0,1fr);gap:4px 8px;font-size:13px;margin-top:7px}
 .ord .kv .k{color:var(--faint)}
 .ord .on{font-size:11px;color:var(--muted);line-height:1.65;margin-top:7px;border-top:1px solid var(--line2);padding-top:7px}
-.ord .tiers{width:100%;border-collapse:collapse;font-size:12px;margin-top:6px}
+.ord .tiers{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}
 .ord .tiers td{padding:4px 4px;border-top:1px solid var(--line2)}
 .ord .tiers td:first-child{color:var(--ink);font-weight:600}
 .nt{border:1px solid var(--line2);border-radius:12px;padding:10px 12px;margin:8px 0}
-.nt b{font-size:12px;color:var(--ink)}
+.nt b{font-size:13px;color:var(--ink)}
 .nt em{font-style:normal;font-size:11px;color:var(--faint);margin-left:6px}
-.nt div{font-size:12px;color:var(--muted);line-height:1.65;margin-top:5px}
+.nt div{font-size:13px;color:var(--muted);line-height:1.65;margin-top:5px}
 .brief-item{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid var(--line2)}
 .brief-item:first-child{border-top:0}
 .brief-item b{font-size:11px;color:var(--accent);font-weight:650}
 .brief-item .bt{font-size:13px;font-weight:650;color:var(--ink)}
-.brief-item .bf{font-size:12px;line-height:1.65;color:var(--muted);margin-top:4px}
+.brief-item .bf{font-size:13px;line-height:1.65;color:var(--muted);margin-top:4px}
 .watch-list{border:1px solid var(--line2);border-radius:12px;padding:10px 12px;background:var(--surface2)}
-.watch-list div{font-size:12px;color:var(--muted);line-height:1.65;margin-top:5px}
+.watch-list div{font-size:13px;color:var(--muted);line-height:1.65;margin-top:5px}
 .watch-list div:first-child{margin-top:0}
 .dr-flow-row{display:grid;grid-template-columns:60px minmax(0,1fr) 28px 38px;align-items:center;gap:8px;margin:7px 0;font-size:11px;color:var(--muted)}
 .dr-flow-row .bar{height:6px;border-radius:999px;background:var(--surface3);overflow:hidden}
@@ -441,20 +445,20 @@ body.dark .stb button.on{color:#1A120B}
 .dr-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:8px 0 4px}
 .dr-metric{border:1px solid var(--line2);border-radius:12px;background:var(--surface2);padding:11px 12px;min-width:0}
 .dr-metric .mk{display:block;font-size:11px;color:var(--muted)}
-.dr-metric .mv{display:block;font-size:20px;line-height:1.2;font-weight:650;color:var(--ink);margin-top:5px;font-variant-numeric:tabular-nums lining-nums}
+.dr-metric .mv{display:block;font-size:22px;line-height:1.2;font-weight:650;color:var(--ink);margin-top:5px;font-variant-numeric:tabular-nums lining-nums}
 .dr-metric .mh{display:block;font-size:11px;color:var(--faint);margin-top:5px;line-height:1.4}
 .dr-stack{display:flex;height:14px;border-radius:999px;overflow:hidden;background:var(--surface3);border:1px solid var(--line2);margin:8px 0 10px}
 .dr-stack i{display:block;height:100%;min-width:2px}
 .dr-dist-list{display:flex;flex-direction:column;gap:7px}
-.dr-dist-row{display:grid;grid-template-columns:10px 54px minmax(0,1fr) 32px 38px;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+.dr-dist-row{display:grid;grid-template-columns:10px 54px minmax(0,1fr) 32px 38px;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
 .dr-dist-row .dr-dot{width:8px;height:8px;border-radius:999px;display:block}
 .dr-dist-row .bar{height:7px;border-radius:999px;background:var(--surface3);overflow:hidden}
 .dr-dist-row .bar i{display:block;height:100%;border-radius:999px}
-.dr-dist-row b{font-size:12px;color:var(--ink);text-align:right;font-variant-numeric:tabular-nums lining-nums}
+.dr-dist-row b{font-size:13px;color:var(--ink);text-align:right;font-variant-numeric:tabular-nums lining-nums}
 .dr-dist-row em{font-style:normal;font-size:11px;color:var(--faint);text-align:right;font-variant-numeric:tabular-nums lining-nums}
 .dr-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:8px 0 4px}
 .dr-card{border:1px solid var(--line2);border-radius:12px;background:var(--surface2);padding:11px 12px;min-width:0}
-.dr-card h4{margin:0;font-size:12px;color:var(--ink);font-weight:650}
+.dr-card h4{margin:0;font-size:13px;color:var(--ink);font-weight:650}
 .dr-card-sub{font-size:11px;color:var(--faint);margin:3px 0 9px;line-height:1.4}
 .dr-mini{display:grid;grid-template-columns:minmax(54px,auto) minmax(0,1fr) 26px;align-items:center;gap:7px;margin:6px 0;font-size:11px;color:var(--muted)}
 .dr-mini .bar{height:6px;border-radius:999px;background:var(--surface3);overflow:hidden}
@@ -467,7 +471,7 @@ body.dark .stb button.on{color:#1A120B}
 .dr-week-row .bar{height:7px;border-radius:999px;background:var(--surface3);overflow:hidden}
 .dr-week-row .bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent-2),var(--accent));opacity:.55}
 .dr-week-row.cur .bar i{opacity:1}
-.dr-week-row b{font-size:12px;color:var(--ink);text-align:right;font-variant-numeric:tabular-nums lining-nums}
+.dr-week-row b{font-size:13px;color:var(--ink);text-align:right;font-variant-numeric:tabular-nums lining-nums}
 .dr-week-row em{font-style:normal;font-size:11px;color:var(--faint);text-align:right;white-space:nowrap}
 .dr-week-row.cur em{color:var(--accent);font-weight:650}
 .dr-note{font-size:11px;color:var(--faint);margin-top:6px;line-height:1.5}
@@ -477,13 +481,13 @@ body.dark .stb button.on{color:#1A120B}
 .dr-dyn-item b{font-size:18px;color:var(--ink);font-weight:650;font-variant-numeric:tabular-nums lining-nums}
 .dr-dyn-item em{font-style:normal;font-size:11px;color:var(--faint);margin-left:3px}
 .dr-recent{border:1px solid var(--line2);border-radius:12px;background:var(--surface2);padding:2px 12px}
-.dr-recent-row{display:grid;grid-template-columns:84px minmax(0,1fr) 50px;gap:9px;align-items:center;padding:9px 0;border-top:1px solid var(--line2);font-size:12px}
+.dr-recent-row{display:grid;grid-template-columns:84px minmax(0,1fr) 50px;gap:9px;align-items:center;padding:9px 0;border-top:1px solid var(--line2);font-size:13px}
 .dr-recent-row:first-child{border-top:0}
 .dr-recent-t{font-size:11px;color:var(--faint);white-space:nowrap;font-variant-numeric:tabular-nums lining-nums}
-.dr-recent-row b{display:block;font-size:12px;color:var(--ink);font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dr-recent-row b{display:block;font-size:13px;color:var(--ink);font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .dr-recent-row span:not(.dr-recent-t){display:block;font-size:11px;color:var(--muted);margin-top:2px}
 .dr-recent-row em{font-style:normal;font-size:11px;color:var(--accent);text-align:right;white-space:nowrap}
-.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,14px);z-index:70;background:var(--ink);color:var(--bg);padding:11px 16px;border-radius:999px;font-size:12px;display:flex;align-items:center;gap:12px;opacity:0;visibility:hidden;transition:opacity .16s,transform .16s,visibility .16s;max-width:min(520px,calc(100vw - 32px))}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,14px);z-index:70;background:var(--ink);color:var(--bg);padding:11px 16px;border-radius:999px;font-size:13px;display:flex;align-items:center;gap:12px;opacity:0;visibility:hidden;transition:opacity .16s,transform .16s,visibility .16s;max-width:min(520px,calc(100vw - 32px))}
 .toast.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
 .toast .undo{color:var(--accent-2);font-weight:650;cursor:pointer;white-space:nowrap;padding:6px 2px}
 body.dark .toast .undo{color:var(--accent-2)}
@@ -491,7 +495,7 @@ body.dark .toast .undo{color:var(--accent-2)}
 @media(max-width:980px){
   .mobile-tools{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px;margin-bottom:2px;scrollbar-width:none}
   .mobile-tools::-webkit-scrollbar{display:none}
-  .m-dom{height:36px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);padding:0 12px;font-size:12px;white-space:nowrap;flex:none}
+  .m-dom{height:36px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);padding:0 12px;font-size:13px;white-space:nowrap;flex:none}
   .m-dom.on{border-color:var(--accent-line);color:var(--accent);background:var(--accent-soft);font-weight:650}
   .m-diary{color:var(--accent);border-color:var(--accent-line)}
   .sys-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -516,7 +520,7 @@ body.dark .toast .undo{color:var(--accent-2)}
 @media(max-width:430px){
   .diary-entry,.seg-btn,.task-adv,.theme-menu button,.stb button,.drawer-close,.abn button,.gild-row .btn,.dwr-foot .btn{min-height:44px;height:44px}
   .seg-btn{min-width:44px}
-  .task-adv{min-width:44px;width:44px}
+  .task-adv{min-width:44px;width:auto;padding:0 12px}
   .drawer-close{min-width:44px;width:44px}
   .abn input,.gild-input,.cmd-select{min-height:44px;height:44px}
   .sys-pill{min-height:56px;height:56px}
@@ -524,7 +528,7 @@ body.dark .toast .undo{color:var(--accent-2)}
 }.dom-row{display:flex;align-items:center;gap:2px}
 .dom-row .dom{flex:1;min-width:0;width:auto}
 .ds-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.ds-row input{flex:1;min-width:170px;height:38px;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:0 11px;font-size:12px;color:var(--ink)}
+.ds-row input{flex:1;min-width:170px;height:38px;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:0 11px;font-size:13px;color:var(--ink)}
 .ds-row .btn{height:38px;padding:0 14px}
 @media(max-width:430px){.ds-row input,.ds-row .btn{min-height:44px;height:44px}.diary-entry{min-height:44px;height:44px}.srch,.srch input{height:44px}}
 
@@ -537,7 +541,7 @@ body.dark .toast .undo{color:var(--accent-2)}
 .data-panel .out4>div{min-height:78px;padding:12px 14px}
 .data-charts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:14px}
 .chart-box{border:1px solid var(--line2);background:var(--surface2);border-radius:12px;padding:12px 14px;min-width:0}
-.chart-title{font-size:12px;font-weight:650;color:var(--muted);margin-bottom:8px}
+.chart-title{font-size:13px;font-weight:650;color:var(--muted);margin-bottom:8px}
 .data-panel .flow-list{min-height:118px;display:flex;flex-direction:column;justify-content:center}
 .data-panel .dr-flow-row{margin:7px 0}
 .data-panel .dr-week{height:112px;margin:0}
@@ -571,7 +575,7 @@ body.dark .toast .undo{color:var(--accent-2)}
   .data-panel .out-links{width:100%;justify-content:space-between;flex-wrap:nowrap}
   .data-panel .out-links .link{white-space:nowrap;flex:none}
 }
-/* 生活记录日记入口：从工作域行里移出，放到列表下方单独一行，保证 0 待办上下对齐 */
+/* 书生日记入口：从工作域行里移出，放到列表下方单独一行，保证 0 待办上下对齐 */
 .diary-entry{width:100%;height:32px;margin-top:8px;padding:0 10px;border:0;border-top:1px solid var(--line2);border-radius:0;background:transparent;display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--muted);font-size:11px;font-weight:500;white-space:nowrap}
 .diary-entry:hover{color:var(--accent)}
 .diary-entry span:last-child{color:var(--faint)}
@@ -650,8 +654,8 @@ body.dark .app::before{mix-blend-mode:screen;opacity:.55}
 .side-art .diary-tag .tag-rope.r1{left:13px;transform:rotate(14deg)}
 .side-art .diary-tag .tag-rope.r2{right:13px;transform:rotate(-14deg)}
 .side-art .diary-tag .tag-nail{position:absolute;top:-19px;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#b9a081,#45301f 72%);box-shadow:0 0 0 2px rgba(54,35,20,.18)}
-.side-art .diary-tag .tag-text{writing-mode:vertical-rl;text-orientation:upright;font-size:16px;font-weight:700;letter-spacing:5px;line-height:1;text-shadow:0 1px 0 rgba(66,40,22,.62),0 -1px 0 rgba(255,255,255,.1)}
-.side-art .diary-tag .tag-dot{width:8px;height:8px;transform:rotate(45deg);border-radius:1px;background:linear-gradient(135deg,#c05b47,#9d4231);opacity:.9;box-shadow:0 0 0 1px rgba(255,224,190,.2),inset 0 1px 0 rgba(255,255,255,.18)}
+.side-art .diary-tag .tag-text{writing-mode:vertical-rl;text-orientation:upright;font-size:15px;font-weight:700;letter-spacing:5px;line-height:1;text-shadow:0 1px 0 rgba(66,40,22,.62),0 -1px 0 rgba(255,255,255,.1)}
+.side-art .diary-tag .tag-dot{width:8px;height:8px;transform:rotate(45deg);border-radius:3px;background:linear-gradient(135deg,#c05b47,#9d4231);opacity:.9;box-shadow:0 0 0 1px rgba(255,224,190,.2),inset 0 1px 0 rgba(255,255,255,.18)}
 .side-art .diary-tag:hover,.side-art .diary-tag:focus-visible{animation-play-state:paused;transform:rotate(-.7deg) translateY(2px);filter:brightness(1.06) saturate(1.04);box-shadow:inset 0 1px 0 rgba(255,232,196,.35),inset 0 -2px 0 rgba(35,19,9,.3),0 16px 24px -11px rgba(24,34,27,.7),0 0 0 3px var(--accent-soft);outline:none}
 .side-foot{margin-top:0;padding:12px 10px 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:7px;font-size:11px;color:var(--muted)}
 
@@ -751,6 +755,7 @@ body.dark .sys-pill{box-shadow:0 1px 0 var(--sheen) inset,0 12px 26px -22px rgba
   box-shadow:0 1px 0 var(--sheen) inset;
 }
 .dr-flow-row .bar i{transform-origin:left center;animation:inkStrokeX .8s cubic-bezier(.16,.84,.24,1) both}
+body.bg-quiet .dr-flow-row .bar i,body.bg-quiet .dr-wcol .wt i{animation:none!important;transform:none!important;opacity:1}
 .dr-flow-row:nth-child(2) .bar i{animation-delay:.08s}
 .dr-flow-row:nth-child(3) .bar i{animation-delay:.16s}
 .dr-flow-row:nth-child(4) .bar i{animation-delay:.24s}
@@ -882,7 +887,7 @@ body.dark .tab.active{box-shadow:0 1px 0 var(--sheen) inset,0 4px 14px -8px rgba
 .btn:active,.theme-btn:active,.drawer-close:active,.tab:active{transform:translateY(1px)}
 .nav-item:active,.dom:active,.seg-btn:active{background:var(--surface2)}
 .task-adv:active{transform:scale(.94)}
-.task-row:focus-visible,.hold-row:focus-visible,.feed-row:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:10px}
+.task-row:focus-visible,.hold-row:focus-visible,.feed-row:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:12px}
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
   .sheet,.drawer,.mask{transition:none!important}
@@ -892,7 +897,7 @@ body.dark .tab.active{box-shadow:0 1px 0 var(--sheen) inset,0 4px 14px -8px rgba
 /* v15.2 无障碍与 CLS 修正（预览） */
 .task-row{grid-template-columns:minmax(0,1fr) auto}
 .task-open{display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;align-items:start;width:100%;min-width:0;padding:0;border:0;background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer}
-.task-open:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:10px}
+.task-open:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:12px}
 #sysStrip{min-height:50px}
 @media(max-width:980px){#sysStrip{min-height:110px}}
 @media(max-width:640px){.task-row{grid-template-columns:minmax(0,1fr);gap:9px}.task-open{grid-template-columns:18px minmax(0,1fr);gap:9px}.task-side{grid-column:1}#sysStrip{min-height:120px}}
@@ -931,13 +936,129 @@ body.dark .app::before{background-image:none}
   .hero-card{grid-template-columns:minmax(0,1fr) 200px;grid-template-rows:1fr auto;column-gap:20px;row-gap:10px}
   .acct-kpis{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-left:0;border-top:1px solid var(--line);padding:10px 0 0}
 }
-.side-art .diary-tag{right:10px;top:26px;width:66px;height:160px;padding:14px 0 12px;gap:6px}
-.side-art .diary-tag .tag-rope{top:-17px;width:1.8px;height:19px}
-.side-art .diary-tag .tag-rope.r1{left:17px}
-.side-art .diary-tag .tag-rope.r2{right:17px}
-.side-art .diary-tag .tag-nail{top:-21px;width:7px;height:7px;margin-left:-3.5px}
-.side-art .diary-tag .tag-text{font-size:20px;letter-spacing:6px}
-.side-art .diary-tag .tag-dot{width:10px;height:10px}
+.side-art .diary-tag{right:14px;top:34px;width:46px;height:124px;padding:11px 0 9px;gap:5px}
+.side-art .diary-tag .tag-rope{top:-15px;width:1.6px;height:17px}
+.side-art .diary-tag .tag-rope.r1{left:12px}
+.side-art .diary-tag .tag-rope.r2{right:12px}
+.side-art .diary-tag .tag-nail{top:-19px;width:6px;height:6px;margin-left:-3px}
+@font-face{font-family:'Rilu Libian';src:url(data:font/woff2;base64,d09GMgABAAAAAAcgAA0AAAAADAwAAAbRAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAVBEICo44inIBNgIkAwwLDAAEIAWEWAcgFyQYDBtbCRHVpG4pPhJyMry2lKaJFoMDZ4/EByxmPjx/8899aIKqSZGTq/HD5qBODZx5DSWyMzqDvTd+kY5zJyav9UqWbAUGggKR2/ElS/7XoXFqp3BmLRU0FPGIZD7tm7WUCtIKBlujUGJU+3XgIzymc77xe+i2GWAWK6x4Tt8AijSSCRkW1qhHPYBphYYaJfmVJxwwpJIgwBr0s+eFGYExAkv55/+7YEJWwJgMoG0nz6gWafAZUAAYAO6gYetb7IGIAD5pRI0zWzQSrS2WTqCAhqdq0PrRS2EQiPz/z2gDWPLTzsDSOuq4ABAXaM3vpUEzjNypoK3l5uIY1+NbUgmwY52Ydk6sY+W0tRKL+2fLgAPgYimBzds9kBCSGdBqkcwMNMVl848HNYjFtibglAWZE9OrGFPa36TdrkvjWDyKppyZ/34YF/Fmb7T8pKmHmrNFuQlAAUiMXUpdKipaTbCZqxhjbqP1ZL3A1zmy+QBRPWSqsqEn2FQPafS2573tNDVVia4RVdFa/3Zm9Icp5otzrW8qdb9BCHTCTr8x5ntfoK6zNbY2AUVI3dldjyfgonhhbnTHlSqxmaKUHlpPzCNMXRz6Qik1wZgTYhfveuspMK7c9nhkQWJBQlpWmnoIPd6bFDsHB04YYmxvp7/WbRS93VI1ttEXY1du/jH3MELwHWRbWxYL3dlTF0sbRa8RdMRvX1yl0p6efw+VUpnGUSXcOA/O1iwWzHSGu1rroe+LZZSkBly4ktsIIXI/CJS63k4HGxHiBZCWgaQ02zWPcCyEL4Jg7UlIevV4b5EEoEDzD0nDAJmbm5qA7PALFhdX+2nsh+cacmcWE87Uk3ixH3cpzTapjdo9EFoGlHnU/Srb8MVGoEqkZRHkIZAkALibyeXp9jPStttpFsbZZlylnbjCeur+2pZFiNWackRnHNMbfZH0+CNpTGojUN2cfgzXKhv6fOkhOK44Ihelj8B6kngJT67vu8q8PrfTvyxcLN+wcPqWLgfa2BBnLw+ugCdw5RbNWkF4kTG29iGhAVY+w693qdLEiU9sczt2fPy+fj9/7z1bp6mvMay4NyTXytrJ1dnaN3ACm7Zjp+vb83GaFw52O0SXn15ZVxMKGcfZteOAATHxAc4pO2t8xbU+Lu0GyEgbhj7qldz9xOHgCxM+iR7aLnARTBLt2zrGXdkirGemashXOCxZJvbhjYpaWOdpsqq26rNiffo7gWu4zKbZU+3t89fiJUHGQ2PUv/ST62U2FZwDxELmQW6vnHJrcCcTQwpJC2TEPqmSOTrJ/ZjdyKthfUJ7ZgYPPMhLrvuwsRtMhYIBZB4n7JOPrnaTZJP4o5nIqQCOlcN/wYRqUk9XcDqHdoj1YiX7ipOljaxZwyxmnR0cOsvn7kzyVum4DlrS3fb4Y8+S/DeUzdqLW/4XZSsWDpkmCpSM/vy549yyVU15d3yZa5v1D/k9eVL/iC0bo5SJXQbvAzlmPWtW2qJ7sx6t2u3bN27MmMllmdr5nA1PV3ssxKt/cayKaU0NkeWIenXsVJc38cuhaaGiHiBUW7oHp2Oa8FDEQqGYqCE1Hvi4aFjR8AQvyaskvR7lZEAAjE7uESuF7jldMMB7y4MaHydorJ87mW0PG5AlEpKBpsFnfTjeRGyfWQ6DketNqcB9sDZ87vUx0YYVfr9CewhHsTurQ/uOf9OwyCiBBiIqrNPITn1bp9wbYafyM+qjaK8flx5NLHKP9zKTRRsfblogP2Gkh1i+ZCroz6Miv5hVZkM0dwE/PLhUM8XIDS2c5BuzYMzDj18CGA9vTyarU+diqoq0ZwwMgdbS3lrqfwGmS57lla19Jb+zcxXsIwtdTxlxYGHiw42jDx7fd3Q4a6IbSJXNNklx9aAV019cerjxoIHoYPuhUQfiDwAAAUCAjaW3HGudcr5aF+gXAHB2c9AFAHhenb0X2v8n6HXUOwA2oGyrmPB/awCbkI4aWXNA4IPQ6IuFEkJjpu9gsRnsFAL/mi36gQZhbABMAkYYgSsmMQqOWMJo6LCJMQglYCycSSjjIJzwmRWGkJJ+Z2aZy/aVCAYfXPDARUKGVGKhGM0woR2a0Asy1R5dZaoQLeDbHkXoiQ5oQFE7Y0EzhTYZmmhiCPUtiYjPadAF9SgJhlAPbXqpTmjRRjMtOo+hwZc0oBuQBTRaMLdoC7RwTowCNNihK4fE1EJrWDAie/wcD+lIBBf14KEBfKQjgo9I6Im0I0+YzNmcb7YQRbYEfhJaXZdoOTJMLXTJYIJMA9papFojGH5X48VHaFRB/3+AO36eOIMq+7sCJ+gX4GMCXfZFBaHrp2IdTuEI) format('woff2');font-weight:400;font-style:normal}
+.side-art .diary-tag .tag-text{font-family:'Rilu Libian','隶变-简','Libian SC',serif;font-weight:400;font-size:22px;letter-spacing:2px}
+.side-art .diary-tag .tag-dot{width:8px;height:8px}
+
+/* v15.19 到期提醒：任务卡提醒日期、顶部提醒条、到期日弹层 */
+.task-due{display:inline-flex;align-items:center;height:20px;padding:0 7px;border-radius:999px;font-size:11px;font-weight:600;line-height:1;letter-spacing:.1px}
+.task-due.far{color:var(--muted);background:var(--surface2);border:1px solid var(--line2)}
+.task-due.soon{color:var(--warn);background:var(--warn-soft)}
+.task-due.today{color:var(--up);background:var(--up-soft)}
+.task-due.over{color:var(--surface);background:var(--up)}
+.reminder-strip{display:flex;align-items:center;gap:10px;min-width:0;padding:9px 12px;margin-bottom:12px;border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:inset 3px 0 0 var(--warn)}
+.reminder-strip[hidden]{display:none}
+.reminder-badge{flex:none;display:inline-flex;align-items:center;justify-content:center;height:24px;padding:0 8px;border-radius:8px;font-size:11px;font-weight:650;color:var(--warn);background:var(--warn-soft)}
+.reminder-sum{flex:none;font-size:13px;font-weight:600;color:var(--ink2);white-space:nowrap}
+.reminder-items{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0;flex:1}
+.reminder-item{display:inline-flex;align-items:center;gap:6px;min-width:0;max-width:100%;height:28px;padding:0 9px;border:1px solid var(--line2);border-radius:9px;background:var(--surface2);color:var(--ink2);font-size:13px}
+.reminder-item:hover{border-color:var(--line-strong);color:var(--ink)}
+.reminder-item .rt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:320px}
+.reminder-item .rw{flex:none;font-size:11px;font-weight:600;color:var(--warn)}
+.reminder-item .rw.today,.reminder-item .rw.over{color:var(--up)}
+.due-edit{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0 4px}
+.due-edit input[type="date"]{height:36px;min-width:150px;padding:0 10px;border:1px solid var(--line);border-radius:12px;background:var(--surface2);color:var(--ink);font-size:13px}
+.due-edit .btn{height:36px;padding:0 14px;border-radius:12px;font-size:13px}
+.due-edit .due-clear{height:36px;padding:0 6px;color:var(--muted);font-size:13px;border:0;background:transparent}
+.due-edit .due-clear:hover{color:var(--accent)}
+.due-mask{position:fixed;inset:0;z-index:65;background:rgba(12,14,12,.42);display:flex;align-items:center;justify-content:center;padding:20px}
+.due-mask[hidden]{display:none}
+.due-dialog{width:min(460px,calc(100vw - 32px));max-height:min(70vh,560px);display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);box-shadow:0 24px 60px -20px rgba(0,0,0,.35)}
+.due-dialog-head{display:flex;align-items:flex-start;gap:12px;padding:20px 20px 10px}
+.due-dialog-head>div{flex:1;min-width:0}
+.due-dialog-head h3{font-size:15px;font-weight:650;line-height:1.35}
+.due-dialog-head p{margin-top:4px;font-size:13px;color:var(--muted)}
+.due-dialog-close{width:32px;height:32px;border:0;border-radius:12px;background:transparent;color:var(--muted);font-size:22px;line-height:1;flex:none}
+.due-dialog-close:hover{background:var(--surface2);color:var(--ink)}
+.due-dialog-body{overflow:auto;padding:4px 20px 8px;display:flex;flex-direction:column;gap:8px}
+.due-pop-item{display:flex;align-items:center;gap:10px;width:100%;padding:11px 12px;border:1px solid var(--line2);border-radius:12px;background:var(--surface2);color:var(--ink);text-align:left}
+.due-pop-item:hover{border-color:var(--line-strong)}
+.due-pop-title{flex:1;min-width:0;font-size:13px;line-height:1.45;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+.due-pop-when{flex:none;font-size:11px;font-weight:650;color:var(--up);white-space:nowrap}
+.due-dialog-foot{display:flex;justify-content:flex-end;padding:10px 20px 18px}
+@media(max-width:640px){
+  .reminder-strip{align-items:flex-start;flex-wrap:wrap;padding:10px 12px}
+  .reminder-items{flex-basis:100%}
+  .reminder-item .rt{max-width:calc(100vw - 150px)}
+  .due-edit input[type="date"]{flex:1;min-width:0;height:44px;min-height:44px}
+  .due-edit .btn,.due-edit .due-clear{height:44px;min-height:44px}
+  .due-edit .due-clear{min-width:44px}
+}
+
+/* ===== v15.4（2027-01-01）按 kb-designer v1.4.0 复核整改：只动判据不达标处，不动结构骨架 ===== */
+/* R5 层级（C-14）：页标题 22 独一档；焦点卡属「区」级，与数据总览/任务流水同级同字号 15 */
+.focus-card h2{font-size:15px;letter-spacing:0}
+/* R6 数据柱单色（C-07 硬指标不用品牌渐变），周与周之间用明度分层 */
+.dr-wcol .wt i{background:var(--accent);opacity:.55}
+.dr-wcol:nth-child(2) .wt i{opacity:.7}
+.dr-wcol:nth-child(3) .wt i{opacity:.85}
+.dr-wcol.cur .wt i,.dr-wcol.peak .wt i{background:var(--accent);opacity:1}
+/* R7 一容器分栏（C-04）：四格合成一块，1px 竖线分隔，不再是四张独立卡 */
+.data-panel .out4{grid-template-columns:repeat(2,minmax(0,1fr));background:var(--surface2);border:1px solid var(--line2);border-radius:12px;gap:0;padding:0;overflow:hidden}
+.data-panel .out4>div{background:transparent;border:0;border-radius:0;box-shadow:none;padding:12px 14px}
+.data-panel .out4>div:nth-child(even){border-left:1px solid var(--line2)}
+.data-panel .out4>div:nth-child(n+3){border-top:1px solid var(--line2)}
+@media(max-width:640px){ .data-panel .out4>div{padding:10px 12px} }
+/* R1（TG-20270101-002）窄屏系统条：≤430 两列时「标签＋数值」一行放不下，改上下两行，不用省略号遮盖 */
+@media(max-width:419px){
+  .sys-strip{gap:8px}
+  .sys-pill{height:auto;min-height:74px;padding:9px 11px}
+  .sys-pill .sp-top{flex-direction:column;align-items:flex-start;gap:2px}
+  .sys-pill .sp-k,.sys-pill .sp-v{width:100%;overflow:visible;text-overflow:clip;white-space:nowrap}
+  .sys-pill .sp-v{margin-left:0;font-size:13px}
+  .sys-pill .sp-bar{margin-top:6px}
+}
+/* R8 选中态只留底床（C-10：不许左侧色条、不许加粗） */
+.nav-item.active,.dom.on{font-weight:400}
+.nav-item.active::before{display:none}
+.nav-item.active{color:var(--ink)}
+.nav-item.active em{color:var(--accent);font-weight:500}
+/* G4 抽屉：日记抽屉要比其它抽屉宽 */
+@media(min-width:641px){ .drawer.diary{width:min(1120px,88vw)} }
+/* G3 悬停气泡（C-12）：黑底白字，贴元素顶，不越出容器 */
+.kb-tip{position:fixed;z-index:96;transform:translate(-50%,-100%);background:#1b241f;color:#fff;font-size:11px;line-height:1.35;padding:5px 8px;border-radius:6px;pointer-events:none;opacity:0;transition:opacity .12s ease;max-width:260px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:0 8px 20px -12px rgba(0,0,0,.7)}
+.kb-tip.on{opacity:1}
+.kb-tip::after{content:"";position:absolute;left:var(--tip-ax,50%);bottom:-3px;width:7px;height:7px;background:#1b241f;transform:translateX(-50%) rotate(45deg);border-radius:3px}
+
+/* ===== TG-20270101-003 六件套红项整改 ===== */
+/* R1 柱体明度分层：不被 body.bg-quiet 的收尾规则抹平 */
+.dr-wcol .wt i{min-height:3px}
+body.bg-quiet .dr-wcol:nth-child(1) .wt i{opacity:.55!important}
+body.bg-quiet .dr-wcol:nth-child(2) .wt i{opacity:.70!important}
+body.bg-quiet .dr-wcol:nth-child(3) .wt i{opacity:.85!important}
+body.bg-quiet .dr-wcol.cur .wt i{opacity:1!important}
+body.bg-quiet .dr-wcol.peak .wt i{opacity:1!important}
+/* R5 同类卡内边距同值；主区左栏距回到 24px 轴线 */
+.panel,.hero-card,.focus-card{padding:12px 16px}
+.scroll{padding:14px 24px 16px}
+@media(max-width:980px){ .scroll{padding:16px} }
+@media(max-width:640px){ .scroll{padding:14px} .panel,.hero-card,.focus-card{padding:10px 12px} }
+/* R6 母题收层：只留一层底材质（宣纸纹）+ 一层主纹（远山），去掉两团氛围光 */
+.app{background-image:linear-gradient(180deg,var(--surface-top) 0%,var(--bg) 42%,var(--bg) 100%)}
+
+/* TG-20270101-004 · C10 连接状态条 / 列表展开按钮（只做状态，不动几何） */
+/* 连接条做成浮层：错误/加载态不得把任务区顶出首屏预算（A15 ≤630） */
+.conn-bar{position:fixed;left:24px;bottom:18px;z-index:60;display:flex;align-items:center;gap:8px;
+  max-width:min(560px,calc(100vw - 40px));padding:8px 10px 8px 12px;font-size:13px;line-height:1.4;
+  color:var(--ink2);background:var(--surface);border:1px solid var(--line-strong);border-radius:12px;
+  box-shadow:0 6px 20px rgba(0,0,0,.10)}
+.conn-bar[hidden]{display:none}
+@media (max-width:430px){.conn-bar{left:16px;right:16px;bottom:76px;max-width:none}}
+.conn-bar .cb-dot{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none;opacity:.7}
+.conn-bar.loading .cb-dot{animation:cbPulse 1.1s ease-in-out infinite}
+@keyframes cbPulse{0%,100%{opacity:.28}50%{opacity:.9}}
+.conn-bar.err .cb-dot{background:#B04A38;opacity:1;animation:none}
+.conn-bar .cb-retry{margin-left:auto;min-height:32px;flex:none}
+@media (max-width:430px){.conn-bar .cb-retry{min-height:44px}}
+.task-more{display:block;width:100%;margin:12px 0 0;padding:11px 12px;min-height:44px;font:inherit;font-size:13px;color:var(--accent);background:transparent;border:1px dashed var(--line-strong);border-radius:12px;cursor:pointer;text-align:center}
+.task-more:hover{background:var(--accent-soft)}
+.empty.err{color:#9A3B2E}
+html[data-theme="dark"] .empty.err{color:#E9A066}
 </style>
 </head>
 <body class="light">
@@ -945,7 +1066,7 @@ body.dark .app::before{background-image:none}
   <aside class="side">
     <div class="brand">
       <div class="logo">包</div>
-      <div><b>个人知识库</b><span>知识库工作台</span></div>
+      <div><b>小包拯</b><span>知识库工作台</span></div>
     </div>
     <div class="side-date">2026 年 12 月 30 日 · 周三</div>
     <nav class="nav" aria-label="主导航">
@@ -973,7 +1094,7 @@ body.dark .app::before{background-image:none}
         <span class="tag-rope r1" aria-hidden="true"></span>
         <span class="tag-rope r2" aria-hidden="true"></span>
         <span class="tag-nail" aria-hidden="true"></span>
-        <span class="tag-text">写日记</span>
+        <span class="tag-text">日录</span>
         <span class="tag-dot" aria-hidden="true"></span>
       </button>
       <svg viewBox="0 0 240 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
@@ -1014,8 +1135,8 @@ body.dark .app::before{background-image:none}
       </svg>
     </div>
     <div class="side-foot">
-      <div class="sysline"><span class="dot ok"></span><span>助手额度正常（演示）</span></div>
-      <div class="sysline"><span class="dot warn"></span><span>助手额度已用尽</span></div>
+      <div class="sysline"><span class="dot ok"></span><span>Codex 额度正常（演示）</span></div>
+      <div class="sysline"><span class="dot warn"></span><span>Codex 额度已用尽</span></div>
       <div class="dim">数据更新 12-29 21:11</div>
     </div>
   </aside>
@@ -1048,9 +1169,11 @@ body.dark .app::before{background-image:none}
       </div>
     </header>
 
+    <div class="conn-bar" id="connBar" hidden role="status" aria-live="polite"><span class="cb-dot"></span><span class="cb-txt" id="connTxt"></span><button type="button" class="btn cb-retry" id="connRetry" hidden>重试</button></div>
     <div class="scroll">
       <div class="mobile-tools" id="mobileTools"></div>
-      <section class="sys-strip" id="sysStrip" aria-label="系统状态"></section>
+      <section class="sys-strip" id="sysStrip" data-baseline="sys-strip" aria-label="系统状态"></section>
+      <section class="reminder-strip" id="reminderStrip" hidden aria-label="到期提醒"></section>
 
       <section class="hero">
         <article class="acct hero-card">
@@ -1064,7 +1187,7 @@ body.dark .app::before{background-image:none}
             <div class="g-track"><i id="utilBar" style="width:35.0%"></i></div>
             <div class="g-foot"><span>累计收益 <b class="up" id="pnlPct">+5.00%</b></span><span>现金占比 <b id="cashPct">65.0%</b></span></div>
           </div>
-          <div class="acct-kpis">
+          <div class="acct-kpis" data-baseline="acct-kpi">
             <div class="kpi"><span>累计盈亏</span><b class="up" id="pnlNum">+500</b></div>
             <div class="kpi"><span>当日收益</span><b id="todayNum">—</b></div>
             <div class="kpi"><span>持仓只数</span><b>2 只</b></div>
@@ -1083,12 +1206,12 @@ body.dark .app::before{background-image:none}
           <div class="cmd-opts">
             <select class="cmd-select" id="cmdDom" aria-label="派给哪个域"></select>
             <div class="seg" id="modelSeg" aria-label="执行模型">
-              <button type="button" class="seg-btn on" data-model="doubao">助手A</button>
-              <button type="button" class="seg-btn" data-model="codex">助手B</button>
+              <button type="button" class="seg-btn on" data-model="doubao">豆包</button>
+              <button type="button" class="seg-btn" data-model="codex">Codex</button>
             </div>
             <span class="cmd-hint" id="cmdHint">并发 0 / 5</span>
           </div>
-          <div class="quota-row"><span class="dot ok"></span><span>助手额度充足（演示数据），可派给助手A或 助手B。</span></div>
+          <div class="quota-row"><span class="dot ok"></span><span>Codex 额度充足（演示数据），可派给豆包或 Codex。</span></div>
         </article>
       </section>
 
@@ -1097,7 +1220,7 @@ body.dark .app::before{background-image:none}
           <div class="pt-title"><h3>数据总览</h3><span class="pmeta">任务状态与近四周新建任务 · 知识库任务台账</span></div>
           <div class="out-links"><span class="pmeta" id="outTs">截至 07:18</span><button class="link" id="outMoreBtn" type="button">详细分布 →</button></div>
         </div>
-        <div class="out4" id="out4">
+        <div class="out4" id="out4" data-baseline="data-out4">
           <div><span class="ok">已定稿</span><span class="ov">10</span></div>
           <div><span class="ok">并发占用</span><span class="ov">0<em>/ 5</em></span></div>
           <div><span class="ok">进行中</span><span class="ov">0</span></div>
@@ -1105,7 +1228,7 @@ body.dark .app::before{background-image:none}
         </div>
         <div class="data-charts">
           <div class="chart-box"><div class="chart-title">任务状态分布</div><div class="flow-list" id="flowBars"></div></div>
-          <div class="chart-box"><div class="chart-title">近四周新建任务</div><div class="dr-week" id="weekBars"></div></div>
+          <div class="chart-box"><div class="chart-title">近四周新建任务</div><div class="dr-week" id="weekBars" data-baseline="week-bars"></div></div>
         </div>
       </section>
 
@@ -1159,9 +1282,20 @@ body.dark .app::before{background-image:none}
   </div>
   <div class="drawer-body" id="drB"></div>
 </aside>
+
+<div class="due-mask" id="dueMask" hidden>
+  <div class="due-dialog" role="dialog" aria-modal="true" aria-labelledby="dueDialogTitle" aria-describedby="dueDialogDesc">
+    <div class="due-dialog-head">
+      <div><h3 id="dueDialogTitle">今天有任务到期</h3><p id="dueDialogDesc">打开看板时提醒一次，处理完可到任务里清除提醒日期。</p></div>
+      <button type="button" class="due-dialog-close" id="dueDialogClose" aria-label="关闭提醒">×</button>
+    </div>
+    <div class="due-dialog-body" id="dueDialogBody"></div>
+    <div class="due-dialog-foot"><button type="button" class="btn primary" id="dueDialogOk">知道了</button></div>
+  </div>
+</div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script id="app-data" type="application/json">{"status":{"generated_at":"2026-01-02 09:00","market":{"at":"09:00","day":"2026010209","items":[{"name":"示例指数 A","price":1000.0,"chg":0.42,"at":"09:00"},{"name":"示例指数 B","price":2000.0,"chg":-0.18,"at":"09:00"},{"name":"示例指数 C","price":3000.0,"chg":0.05,"at":"09:00"},{"name":"示例商品 D","price":400.0,"chg":-0.31,"at":"09:00"}],"note":null},"holdings":{"at":"2026-01-02 09:00","kind":"演示数据 · 不含真实持仓","quote_at":"2026010209 09:00","rows":[{"name":"示例成长 ETF","code":"000001","pos":2000.0,"price":1.2,"cost":1.0,"mkt":2400.0,"w":0.24,"target":0.25,"gap":0.01,"pnl_pct":0.2,"pnl":400.0,"order":"","order_raw":"","conditions":[],"price_src":"行情","chg":0.42,"today":10.0},{"name":"示例稳健 ETF","code":"000002","pos":1000.0,"price":1.1,"cost":1.0,"mkt":1100.0,"w":0.11,"target":0.1,"gap":-0.01,"pnl_pct":0.1,"pnl":100.0,"order":"","order_raw":"","conditions":[],"price_src":"行情","chg":0.18,"today":2.0}],"plan":[],"sum":{"total":10000,"mkt":3500,"cost":3000,"pnl":500,"today":12,"cash":6500,"util":35.0}},"automations":{"status":"ok","items":[]},"codex":{"auth_mode":"demo","plan":null,"refreshed":"2026-01-02 09:00","note":"演示数据"},"domains":[{"key":"知识管理","dir":"示例目录/知识管理","last_md":"示例.md","file":"示例.md","days":0.0,"note":null},{"key":"投资理财","dir":"示例目录/投资理财","last_md":"示例.md","file":"示例.md","days":0.0,"note":null},{"key":"副业经营","dir":"示例目录/副业经营","last_md":"示例.md","file":"示例.md","days":0.0,"note":null},{"key":"资料调研","dir":"示例目录/资料调研","last_md":"示例.md","file":"示例.md","days":0.0,"note":null},{"key":"工具研究","dir":"示例目录/工具研究","last_md":"示例.md","file":"示例.md","days":0.0,"note":null},{"key":"行业观察","dir":"示例目录/行业观察","last_md":"示例.md","file":"示例.md","days":0.0,"note":null},{"key":"生活记录","dir":"示例目录/生活记录","last_md":"示例.md","file":"示例.md","days":0.0,"note":null}],"ledger":{"path":"示例台账","at":"2026-01-02 09:00","next":"示例事项"},"quota":{"codex":{"limit_reached":false,"used_pct":42,"reset_at":"2026-01-03 09:00","note":"演示数据"},"doubao":{"used_pct":28}},"queue":{"status":"ok","note":"演示数据"},"kb_partial":false,"kb_at":"2026-01-02 09:00","warnings":[],"served_at":"2026-01-02 09:00","age_sec":0,"data_age_min":0},"tasks":[{"id":"demo-1","created":"2025-12-10 09:00","dom":"知识管理","text":"示例任务：整理本周会议纪要","state":"done","note":"","updated":"2026-01-01 10:00","desc":"用于演示的任务卡片，不代表任何真实事项。","meta":"演示","source":"demo","kb_key":"","model":"doubao","done_at":"2026-01-01 10:00"},{"id":"demo-2","created":"2025-12-17 11:00","dom":"副业经营","text":"示例任务：核对月度账单模板","state":"doing","note":"","updated":"2026-01-02 08:30","desc":"用于演示的任务卡片，不代表任何真实事项。","meta":"演示","source":"demo","kb_key":"","model":"doubao","done_at":""},{"id":"demo-3","created":"2025-12-24 08:40","dom":"工具研究","text":"示例任务：补充竞品资料清单","state":"done","note":"","updated":"2026-01-02 08:55","desc":"用于演示的任务卡片，不代表任何真实事项。","meta":"演示","source":"demo","kb_key":"","model":"doubao","done_at":"2026-01-02 08:55"},{"id":"demo-4","created":"2025-12-31 14:20","dom":"资料调研","text":"示例任务：整理常见问题答复口径","state":"done","note":"","updated":"2026-01-01 16:10","desc":"用于演示的任务卡片，不代表任何真实事项。","meta":"演示","source":"demo","kb_key":"","model":"doubao","done_at":"2026-01-01 16:10"}],"brief":{"items":[{"date":"2026-01-02","md":"# 示例每日简报\n\n这是一份脱敏演示简报，不包含任何真实内容。\n\n- 今日重点：演示任务流转\n- 明日提醒：演示简报打开\n","path":"示例目录/示例简报.md","mtime":"2026-01-02 09:00","size":0}],"root":"示例目录/每日简报","pipe":{"auto":"on","last_at":"2026-01-02 09:00","verdict":"ok","reason":"演示数据"}},"backlog":{"知识管理":{"domain":"知识管理","open":0,"oldest_open_sec":null,"oldest_text":"","mtime":"2026-01-02 09:00","bytes":0,"exists":true},"投资理财":{"domain":"投资理财","open":0,"oldest_open_sec":null,"oldest_text":"","mtime":"2026-01-02 09:00","bytes":0,"exists":true},"副业经营":{"domain":"副业经营","open":0,"oldest_open_sec":null,"oldest_text":"","mtime":"2026-01-02 09:00","bytes":0,"exists":true},"资料调研":{"domain":"资料调研","open":0,"oldest_open_sec":null,"oldest_text":"","mtime":"2026-01-02 09:00","bytes":0,"exists":true},"工具研究":{"domain":"工具研究","open":0,"oldest_open_sec":null,"oldest_text":"","mtime":"2026-01-02 09:00","bytes":0,"exists":true},"行业观察":{"domain":"行业观察","open":0,"oldest_open_sec":null,"oldest_text":"","mtime":"2026-01-02 09:00","bytes":0,"exists":true},"生活记录":{"domain":"生活记录","open":0,"oldest_open_sec":null,"oldest_text":"","mtime":"2026-01-02 09:00","bytes":0,"exists":true}},"deepseek":{"connected":false,"tail":"","msg":"演示数据","balance":{"available":false,"total":"0","currency":"CNY"}},"diary":{"name":"示例日记","mtime":"2026-01-02 09:00","size":0,"md":"这是一份脱敏后的演示日记，不包含任何个人记录。\n"}}</script>
+<script id="app-data" type="application/json">{"status":{"generated_at":"2026-01-02 09:00","market":{"at":"09:00","day":"2026010209","items":[{"name":"示例指数 A","price":1000.0,"chg":0.42,"at":"09:00"},{"name":"示例指数 B","price":2000.0,"chg":-0.18,"at":"09:00"},{"name":"示例指数 C","price":3000.0,"chg":0.05,"at":"09:00"},{"name":"示例商品 D","price":400.0,"chg":-0.31,"at":"09:00"}],"note":null},"holdings":{"at":"2026-01-02 09:00","kind":"演示数据 · 不含真实持仓","quote_at":"2026010209 09:00","rows":[{"name":"示例成长 ETF","code":"000001","pos":2000.0,"price":1.2,"cost":1.0,"mkt":2400.0,"w":0.24,"target":0.25,"gap":0.01,"pnl_pct":0.2,"pnl":400.0,"order":"","order_raw":"","conditions":[],"price_src":"行情","chg":0.42,"today":10.0},{"name":"示例稳健 ETF","code":"000002","pos":1000.0,"price":1.1,"cost":1.0,"mkt":1100.0,"w":0.11,"target":0.1,"gap":-0.01,"pnl_pct":0.1,"pnl":100.0,"order":"","order_raw":"","conditions":[],"price_src":"行情","chg":0.18,"today":2.0}],"plan":[],"sum":{"total":10000,"mkt":3500,"cost":3000,"pnl":500,"today":12,"cash":6500,"util":35.0}},"automations":{"status":"ok","items":[]},"codex":{"auth_mode":"demo","plan":null,"refreshed":"2026-01-02 09:00","note":"演示数据"},"domains":[{"key":"连横","dir":"示例目录/连横","last_md":"示例.md","file":"示例.md","days":0.0,"note":null},{"key":"书生","dir":"示例目录/书生","last_md":"示例.md","file":"示例.md","days":0.0,"note":null},{"key":"生财","dir":"示例目录/生财","last_md":"示例.md","file":"示例.md","days":0.0,"note":null},{"key":"金准","dir":"示例目录/金准","last_md":"示例.md","file":"示例.md","days":0.0,"note":null},{"key":"即答","dir":"示例目录/即答","last_md":"示例.md","file":"示例.md","days":0.0,"note":null},{"key":"深研","dir":"示例目录/深研","last_md":"示例.md","file":"示例.md","days":0.0,"note":null},{"key":"观界","dir":"示例目录/观界","last_md":"示例.md","file":"示例.md","days":0.0,"note":null}],"ledger":{"path":"示例台账","at":"2026-01-02 09:00","next":"示例事项"},"quota":{"codex":{"limit_reached":false,"used_pct":42,"reset_at":"2026-01-03 09:00","note":"演示数据"},"doubao":{"used_pct":28}},"queue":{"status":"ok","note":"演示数据"},"kb_partial":false,"kb_at":"2026-01-02 09:00","warnings":[],"served_at":"2026-01-02 09:00","age_sec":0,"data_age_min":0},"tasks":[{"id":"demo-1","created":"2025-12-10 09:00","dom":"连横","text":"示例任务：整理本周会议纪要","state":"done","note":"","updated":"2026-01-01 10:00","desc":"用于演示的任务卡片，不代表任何真实事项。","meta":"演示","source":"demo","kb_key":"","model":"doubao","done_at":"2026-01-01 10:00"},{"id":"demo-2","created":"2025-12-17 11:00","dom":"书生","text":"示例任务：核对月度账单模板","state":"doing","note":"","updated":"2026-01-02 08:30","desc":"用于演示的任务卡片，不代表任何真实事项。","meta":"演示","source":"demo","kb_key":"","model":"doubao","done_at":""},{"id":"demo-3","created":"2025-12-24 08:40","dom":"深研","text":"示例任务：补充竞品资料清单","state":"done","note":"","updated":"2026-01-02 08:55","desc":"用于演示的任务卡片，不代表任何真实事项。","meta":"演示","source":"demo","kb_key":"","model":"doubao","done_at":"2026-01-02 08:55"},{"id":"demo-4","created":"2025-12-31 14:20","dom":"即答","text":"示例任务：整理常见问题答复口径","state":"done","note":"","updated":"2026-01-01 16:10","desc":"用于演示的任务卡片，不代表任何真实事项。","meta":"演示","source":"demo","kb_key":"","model":"doubao","done_at":"2026-01-01 16:10"}],"brief":{"items":[{"date":"2026-01-02","md":"# 示例每日简报\n\n这是一份脱敏演示简报，不包含任何真实内容。\n\n- 今日重点：演示任务流转\n- 明日提醒：演示简报打开\n","path":"示例目录/示例简报.md","mtime":"2026-01-02 09:00","size":0}],"root":"示例目录/每日简报","pipe":{"auto":"on","last_at":"2026-01-02 09:00","verdict":"ok","reason":"演示数据"}},"backlog":{"连横":{"domain":"连横","open":0,"oldest_open_sec":null,"oldest_text":"","mtime":"2026-01-02 09:00","bytes":0,"exists":true},"书生":{"domain":"书生","open":0,"oldest_open_sec":null,"oldest_text":"","mtime":"2026-01-02 09:00","bytes":0,"exists":true},"生财":{"domain":"生财","open":0,"oldest_open_sec":null,"oldest_text":"","mtime":"2026-01-02 09:00","bytes":0,"exists":true},"金准":{"domain":"金准","open":0,"oldest_open_sec":null,"oldest_text":"","mtime":"2026-01-02 09:00","bytes":0,"exists":true},"即答":{"domain":"即答","open":0,"oldest_open_sec":null,"oldest_text":"","mtime":"2026-01-02 09:00","bytes":0,"exists":true},"深研":{"domain":"深研","open":0,"oldest_open_sec":null,"oldest_text":"","mtime":"2026-01-02 09:00","bytes":0,"exists":true},"观界":{"domain":"观界","open":0,"oldest_open_sec":null,"oldest_text":"","mtime":"2026-01-02 09:00","bytes":0,"exists":true}},"deepseek":{"connected":false,"tail":"","msg":"演示数据","balance":{"available":false,"total":"0","currency":"CNY"}},"diary":{"name":"示例日记","mtime":"2026-01-02 09:00","size":0,"md":"这是一份脱敏后的演示日记，不包含任何个人记录。\n"}}</script>
 <script>
 (function(){
   'use strict';
@@ -1169,6 +1303,8 @@ body.dark .app::before{background-image:none}
   var S = DATA.status || {}, T = (DATA.tasks || []).slice(), BR = DATA.brief || { items: [] }, BK = DATA.backlog || {};
   var DS = DATA.deepseek || { connected:false };
   var DIARY = DATA.diary || null;
+  var DIARY_ITEMS = DATA.diary ? [DATA.diary] : [];
+  var DIARY_VIEW_MONTH = '';
   var LIVE = false;
   var $ = function(s, r){ return (r || document).querySelector(s); };
   var $$ = function(s, r){ return [].slice.call((r || document).querySelectorAll(s)); };
@@ -1181,7 +1317,7 @@ body.dark .app::before{background-image:none}
   var LABEL = {}; COLS.forEach(function(c){ LABEL[c[0]] = c[1]; });
   var SHORT = { idea:'立项', doing:'进行中', testing:'待验收', done:'已完成', archived:'已归档' };
   var domainKeys = (S.domains || []).map(function(d){ return d.key; });
-  var SEL = { dom: '知识管理', model: 'doubao' };
+  var SEL = { dom: '连横', model: 'doubao' };
   var state = { tab: (T.some(function(t){ return (t.state || 'idea') === 'testing'; }) ? 'testing' : 'done'), dom: null, q: '', gildOpen: false };
   var sum = (S.holdings && S.holdings.sum) || {};
   var bitem = (BR.items || [])[0] || {};
@@ -1243,7 +1379,120 @@ body.dark .app::before{background-image:none}
     return fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body || {}) })
       .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return { status: r.status, body: j }; }); });
   }
+  function ymdLocal(d){
+    var m = d.getMonth() + 1, day = d.getDate();
+    return d.getFullYear() + '-' + (m < 10 ? '0' : '') + m + '-' + (day < 10 ? '0' : '') + day;
+  }
+  function dueDateInfo(t){
+    var ds = String((t && t.due) || '').trim();
+    var m = ds.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    if(!m) return null;
+    var due = Date.UTC(+m[1], +m[2] - 1, +m[3]);
+    var n = new Date();
+    var today = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate());
+    return { date: ds, days: Math.round((due - today) / 86400000) };
+  }
+  function dueWhen(di, shortLabel){
+    if(di.days === 0) return '今天到期';
+    if(di.days < 0) return (shortLabel ? '过期 ' : '已过期 ') + (-di.days) + ' 天';
+    return '还有 ' + di.days + ' 天';
+  }
+  function dueChipHtml(t){
+    if(!t || t.state === 'done' || t.state === 'archived') return '';
+    var di = dueDateInfo(t); if(!di) return '';
+    var cls = 'far', txt = '提醒 ' + di.date.slice(5);
+    if(di.days < 0){ cls = 'over'; txt = dueWhen(di, true); }
+    else if(di.days === 0){ cls = 'today'; txt = '今天到期'; }
+    else if(di.days <= 3){ cls = 'soon'; txt = dueWhen(di, false); }
+    return '<span class="task-due ' + cls + '" title="提醒日期 ' + esc(di.date) + '">' + esc(txt) + '</span>';
+  }
+  function activeDueTasks(){
+    var out = [];
+    T.forEach(function(t){
+      if(t.state === 'done' || t.state === 'archived') return;
+      var di = dueDateInfo(t);
+      if(di) out.push({ t: t, di: di });
+    });
+    return out.sort(function(a,b){ return a.di.days - b.di.days || String(a.di.date).localeCompare(String(b.di.date)); });
+  }
+  function closeDueDialog(){
+    var m = $('#dueMask'); if(m) m.hidden = true;
+  }
+  function showDueDialog(items){
+    var body = $('#dueDialogBody'); if(!body) return;
+    body.innerHTML = items.map(function(x){
+      var t = x.t, di = x.di, cls = di.days === 0 ? 'today' : 'over';
+      return '<button type="button" class="due-pop-item" data-id="' + esc(t.id) + '"><span class="due-pop-title">' + esc(t.text) + '</span><span class="due-pop-when ' + cls + '">' + esc(dueWhen(di, false)) + '</span></button>';
+    }).join('');
+    $$('.due-pop-item', body).forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var id = btn.getAttribute('data-id');
+        var t = T.filter(function(x){ return x.id === id; })[0];
+        closeDueDialog();
+        if(t) drTask(t);
+      });
+    });
+    var m = $('#dueMask'); if(m) m.hidden = false;
+    var ok = $('#dueDialogOk'); if(ok) setTimeout(function(){ try{ ok.focus(); }catch(e){} }, 30);
+  }
+  function renderReminders(){
+    var all = activeDueTasks();
+    var soon = all.filter(function(x){ return x.di.days <= 3; });
+    var strip = $('#reminderStrip');
+    if(strip){
+      if(!soon.length){ strip.hidden = true; strip.innerHTML = ''; }
+      else {
+        var nToday = soon.filter(function(x){ return x.di.days === 0; }).length;
+        var nOver = soon.filter(function(x){ return x.di.days < 0; }).length;
+        var nNear = soon.filter(function(x){ return x.di.days > 0; }).length;
+        var bits = [];
+        if(nToday) bits.push('今天有 ' + nToday + ' 项到期');
+        if(nOver) bits.push('有 ' + nOver + ' 项已过期');
+        if(nNear) bits.push(nNear + ' 项将在 3 天内到期');
+        strip.innerHTML = '<span class="reminder-badge">提醒</span><span class="reminder-sum">' + esc(bits.join(' · ')) + '</span>' +
+          '<div class="reminder-items">' + soon.map(function(x){
+            var cls = x.di.days === 0 ? 'today' : (x.di.days < 0 ? 'over' : '');
+            return '<button type="button" class="reminder-item" data-id="' + esc(x.t.id) + '"><span class="rt">' + esc(x.t.text) + '</span><span class="rw ' + cls + '">' + esc(dueWhen(x.di, false)) + '</span></button>';
+          }).join('') + '</div>';
+        strip.hidden = false;
+        $$('.reminder-item', strip).forEach(function(btn){
+          btn.addEventListener('click', function(){
+            var id = btn.getAttribute('data-id');
+            var t = T.filter(function(x){ return x.id === id; })[0];
+            if(t) drTask(t);
+          });
+        });
+      }
+    }
+    var dueNow = all.filter(function(x){ return x.di.days <= 0; });
+    if(!dueNow.length) return;
+    var today = ymdLocal(new Date()), seen = window.__duePromptSeen || '';
+    try{ seen = seen || localStorage.getItem('kb.v14.duePrompt') || ''; }catch(e){}
+    if(seen !== today){
+      window.__duePromptSeen = today;
+      try{ localStorage.setItem('kb.v14.duePrompt', today); }catch(e){}
+      showDueDialog(dueNow);
+    }
+  }
+  function liveSig(){
+    var s = {};
+    for(var k in S) s[k] = S[k];
+    delete s.age_sec; delete s.data_age_min; delete s.warming; delete s.served_at;
+    var tt = T.map(function(x){ var c = {}; for(var k in x) if(k !== 'updated') c[k] = x[k]; return c; });
+    return JSON.stringify([s, tt, BR, BK, DIARY_ITEMS, DS]);
+  }
+  var LAST_LIVE_SIG = null;
+  function connBar(mode, text){
+    var bar = $('#connBar'), txt = $('#connTxt'), btn = $('#connRetry');
+    if(!bar) return;
+    if(!mode){ bar.hidden = true; bar.className = 'conn-bar'; bar.classList.add('conn-bar'); bar.classList.remove('loading'); bar.classList.remove('err'); if(txt) txt.textContent=''; if(btn) btn.hidden = true; return; }
+    bar.hidden = false; bar.className = 'conn-bar' + (mode === 'loading' ? ' loading' : (mode === 'err' ? ' err' : ''));
+    if(txt) txt.textContent = text || '';
+    if(btn) btn.hidden = (mode !== 'err');
+  }
   function refreshLive(silent){
+    if(!silent) connBar('loading', '正在读取本机数据…');
+    var oldSig = LAST_LIVE_SIG || liveSig();
     return Promise.all([
       fetch('/api/status', { cache: 'no-store' }).then(function(r){ return r.json(); }),
       fetch('/api/tasks', { cache: 'no-store' }).then(function(r){ return r.json(); }),
@@ -1253,19 +1502,28 @@ body.dark .app::before{background-image:none}
       fetch('/api/deepseek/status', { cache: 'no-store' }).then(function(r){ return r.json(); }).catch(function(){ return null; })
     ]).then(function(a){
       var warming = !!(a[0] && a[0].warming);
-      if(a[0] && !warming) S = a[0];
+      if(a[0] && a[0].generated_at) S = a[0];
       if(Array.isArray(a[1])) T = a[1];
       else if(a[1] && Array.isArray(a[1].tasks)) T = a[1].tasks;
       if(!window.__tabInit){ window.__tabInit = true; if(!state.q && T.some(function(t){ return t.state === 'testing'; })) state.tab = 'testing'; }
       if(a[2]) BR = a[2];
       if(a[3]) BK = a[3];
-      if(a[4] && a[4].items) DIARY = a[4].items[0] || null;
+      if(a[4] && a[4].items){ DIARY_ITEMS = a[4].items || []; DIARY = DIARY_ITEMS[0] || null; }
       if(a[5] && typeof a[5] === 'object') DS = a[5];
-      renderAll();
+      var newSig = liveSig();
+      if(!(silent && LAST_LIVE_SIG && oldSig === newSig)){
+        renderAll();
+        LAST_LIVE_SIG = newSig;
+      }
+      window.__liveErr = null;
+      connBar(null);
       if(warming) setTimeout(function(){ if(LIVE) refreshLive(true); }, 2500);
       return true;
-    }).catch(function(){
+    }).catch(function(e){
+      window.__liveErr = (e && e.message) || '服务没响应';
+      connBar('err', '没连上本机服务 · ' + window.__liveErr + ' · 下面显示的是上次读到的数据');
       if(!silent) toast('没连上本机服务，稍后再试', { linger: 5000 });
+      else { var tb = $('#taskList'); if(tb && !T.length) renderTasks(); }
       return false;
     });
   }
@@ -1290,9 +1548,10 @@ body.dark .app::before{background-image:none}
   }
   function setTheme(m){
     try { localStorage.setItem(THEME_KEY, m); } catch(e){}
-    // 主题色挂在 CSS 变量上，主区带模糊背景层；部分机器切换时只重绘侧栏、主区留旧色。
-    // 存好偏好后整页重载一次，保证浅色/深色一次切干净。
-    location.reload();
+    applyTheme();
+    var label = m === 'auto' ? ('自动（现在' + (sysIsDark() ? '深色' : '浅色') + '）') : (m === 'light' ? '浅色' : '深色');
+    toast('外观已设为：' + label);
+    setTimeout(function(){ location.reload(); }, 120);
   }
 
   /* ---------- 抽屉 ---------- */
@@ -1342,12 +1601,12 @@ body.dark .app::before{background-image:none}
       return '<button type="button" class="sys-pill ' + cls + '" data-sys="' + k + '"><span class="sp-top"><span class="sp-k">' + label + '</span><span class="sp-v">' + esc(val) + '</span></span><span class="sp-bar"><i style="width:' + bar + '%"></i></span></button>';
     };
     var el = $('#sysStrip');
-    el.innerHTML = pill('codex', cCls, '助手额度', cVal, cBar) + pill('brief', bCls, '每日简报', bVal, bBar) + pill('kb', 'ok', '知识库快照', kVal, 100) + pill('deepseek', dCls, '模型 余额', dVal, dBar);
+    el.innerHTML = pill('codex', cCls, 'CODEX 额度', cVal, cBar) + pill('brief', bCls, '每日简报', bVal, bBar) + pill('kb', 'ok', '知识库快照', kVal, 100) + pill('deepseek', dCls, 'DeepSeek 余额', dVal, dBar);
     $('.sys-pill[data-sys="deepseek"]', el).id = 'dsConn';
     $$('.sys-pill', el).forEach(function(b){ b.addEventListener('click', function(){
       var k = b.getAttribute('data-sys');
       if(k === 'brief') drBrief();
-      else if(k === 'deepseek') dr模型();
+      else if(k === 'deepseek') drDeepSeek();
       else drStatus(k);
     }); });
     var dim = $('.side-foot .dim');
@@ -1359,7 +1618,7 @@ body.dark .app::before{background-image:none}
     domList.innerHTML = domainKeys.map(function(k){
       var open = (BK[k] && BK[k].open) || 0;
       var on = state.dom === k ? ' on' : '';
-      var cnt = open ? (open + ' 待办') : '0';
+      var cnt = String(open);   /* C-11：同页计数写法统一，只显示数字，0 走 .zero 淡显 */
       return '<div class="dom-row"><button type="button" class="dom' + on + '" data-key="' + esc(k) + '" aria-label="' + esc(k) + '，' + open + ' 条待办"><span class="d"></span><span>' + esc(k) + '</span><span class="c' + (open ? '' : ' zero') + '">' + cnt + '</span></button></div>';
     }).join('');
     $$('.dom', domList).forEach(function(b){ b.addEventListener('click', function(){ setDom(b.getAttribute('data-key')); }); });
@@ -1398,7 +1657,7 @@ body.dark .app::before{background-image:none}
       b.classList.toggle('on', b.getAttribute('data-model') === SEL.model);
       if(b.getAttribute('data-model') === 'codex'){
         b.classList.toggle('dead', !!q.limit_reached);
-        b.title = q.limit_reached ? '助手额度已用尽，仍可选中，待办会先落下' : '由 助手B 执行';
+        b.title = q.limit_reached ? 'Codex 额度已用尽，仍可选中，待办会先落下' : '由 Codex 执行';
       }
     });
   }
@@ -1435,7 +1694,7 @@ body.dark .app::before{background-image:none}
     var stamp = nowStr();
     var t = {
       id: 'demo' + Math.random().toString(16).slice(2, 10),
-      created: stamp, updated: stamp, dom: dom || '知识管理', text: text,
+      created: stamp, updated: stamp, dom: dom || '连横', text: text,
       state: 'idea', meta: meta || '看板任务', model: model || 'doubao', source: 'manual',
       desc: '背景：示例预览中派出的新任务。目标：' + text + ' 进展：已落到「立项」状态。下一步：推进状态并按流程执行。卡点：暂无。',
       note: note || '示例预览 · 未写入真实台账'
@@ -1505,17 +1764,19 @@ body.dark .app::before{background-image:none}
     var st = t.state || 'idea';
     var date = (t.updated || t.created || '').slice(5, 16);
     var nx = nextState(st);
-    var adv = nx ? '<button type="button" class="task-adv' + (st === 'testing' ? ' accept' : '') + '" data-adv="' + nx + '" title="' + (st === 'testing' ? '验收通过，移到「已完成」' : '推进到「' + LABEL[nx] + '」') + '" aria-label="' + (st === 'testing' ? '验收通过' : '推进到' + LABEL[nx]) + '">' + (st === 'testing' ? '验收' : '›') + '</button>' : '';
+    var advText = st === 'testing' ? '验收通过' : (st === 'done' ? '归档' : '推进到' + SHORT[nx]);
+    var advTitle = st === 'testing' ? '验收通过，移到「已完成」' : (st === 'done' ? '归档到「已归档」' : '推进到「' + LABEL[nx] + '」');
+    var adv = nx ? '<button type="button" class="task-adv' + (st === 'testing' ? ' accept' : '') + '" data-adv="' + nx + '" title="' + advTitle + '" aria-label="' + advTitle + '">' + advText + '</button>' : '';
     var meta = t.meta || '看板任务';
-    var mdl = t.model === 'codex' ? '助手B' : (t.model === 'doubao' ? '助手A' : '');
-    var metas = '<span class="dom-tag">' + esc(t.dom || '知识管理') + '</span>' +
+    var mdl = t.model === 'codex' ? 'Codex' : (t.model === 'doubao' ? '豆包' : '');
+    var metas = '<span class="dom-tag">' + esc(t.dom || '连横') + '</span>' +
       (mdl ? '<span class="sep">·</span><span>' + esc(mdl) + '</span>' : '');
-    return '<div class="task-row" data-id="' + esc(t.id) + '" data-dom="' + esc(t.dom || '知识管理') + '">' +
+    return '<div class="task-row" data-id="' + esc(t.id) + '" data-dom="' + esc(t.dom || '连横') + '">' +
       '<button type="button" class="task-open" aria-label="查看任务：' + esc(t.text) + '">' +
       '<div class="task-mark" aria-hidden="true"><i></i></div>' +
       '<div class="task-main"><div class="task-title" title="' + esc(t.text) + '">' + esc(t.text) + '</div>' +
       taskStageHtml(st) +
-      '<div class="task-meta">' + metas + '</div></div></button>' +
+      '<div class="task-meta">' + metas + dueChipHtml(t) + '</div></div></button>' +
       '<div class="task-side"><span class="pill src" title="来源：' + esc(meta) + '">' + esc(meta) + '</span><span class="tdate">' + esc(date || '--') + '</span>' + adv + '</div></div>';
   }
   function gildHtml(){
@@ -1534,7 +1795,7 @@ body.dark .app::before{background-image:none}
     } else {
       list = T.filter(function(t){ return (t.state || 'idea') === state.tab; });
     }
-    if(state.dom) list = list.filter(function(t){ return (t.dom || '知识管理') === state.dom; });
+    if(state.dom) list = list.filter(function(t){ return (t.dom || '连横') === state.dom; });
     list = list.slice().sort(function(a,b){ return tsOf(b.updated || b.created) - tsOf(a.updated || a.created); });
 
     var bulkEl = $('#bulkBar');
@@ -1585,14 +1846,31 @@ body.dark .app::before{background-image:none}
       }
     }
     var el = $('#taskList'), showGild = state.gildOpen && state.tab === 'idea' && !state.q;
+    /* C11：默认最多渲染 12 行，其余收在「展开全部」后面；切换标签/搜索/域自动收回 */
+    var visKey = state.tab + '|' + state.q + '|' + (state.dom || '');
+    if(window.__visKey !== visKey){ window.__visKey = visKey; state.expandAll = false; }
+    var VIS_DEFAULT = 12;
+    var visN = state.expandAll ? list.length : Math.min(list.length, VIS_DEFAULT);
     var html = '';
     if(showGild) html += gildHtml();
     if(!list.length){
-      if(!showGild) html = '<div class="empty">' + (state.q ? '没有搜到符合条件的任务' : '没有符合条件的任务') + '</div>';
+      if(!showGild){
+        /* C10：读不到数据 ≠ 没有任务，两种空态必须分开说 */
+        if(window.__liveErr){
+          html = '<div class="empty err">数据没读上来：' + esc(window.__liveErr) + '<br>点上方「重试」重新读取，或稍等后台自动再试。</div>';
+        } else {
+          html = '<div class="empty">' + (state.q ? '没有搜到符合条件的任务' : '没有符合条件的任务') + '</div>';
+        }
+      }
     } else {
-      html += list.map(taskRowHtml).join('');
+      html += list.slice(0, visN).map(taskRowHtml).join('');
+      if(list.length > visN){
+        html += '<button type="button" class="task-more" id="taskMore">展开全部 ' + list.length + ' 条（还有 ' + (list.length - visN) + ' 条）</button>';
+      }
     }
     el.innerHTML = html;
+    var moreBtn = $('#taskMore');
+    if(moreBtn) moreBtn.addEventListener('click', function(){ state.expandAll = true; renderTasks(); });
 
     $$('.task-row', el).forEach(function(row){
       var openRow = function(e){
@@ -1715,11 +1993,11 @@ body.dark .app::before{background-image:none}
       var md8 = String(mk.day);
       mkT = md8.slice(0, 4) + '-' + md8.slice(4, 6) + '-' + md8.slice(6, 8) + ' ' + mkT;
     }
-    if(mk.at) acts.push({ t: mkT, dm: '投资理财', mdl: '采集器', tx: '行情抓取', sub: (h.rows || []).length + ' 只持仓' + (mk.items && mk.items[0] ? ' · ' + mk.items[0].name + ' ' + num(mk.items[0].price, 2) : ''), rs: '已完成' });
-    if(h.at) acts.push({ t: h.at, dm: '投资理财', mdl: '采集器', tx: '持仓表读取', sub: num((h.sum || {}).mkt) + ' · ' + (h.rows || []).length + ' 只', rs: '已完成' });
-    if(bitem) acts.push({ t: bitem.mtime, dm: '知识管理', mdl: '助手B', tx: '每日简报生成', sub: parseBrief(bitem.md).topics.length + ' 个主题', rs: '已完成' });
+    if(mk.at) acts.push({ t: mkT, dm: '金准', mdl: '采集器', tx: '行情抓取', sub: (h.rows || []).length + ' 只持仓' + (mk.items && mk.items[0] ? ' · ' + mk.items[0].name + ' ' + num(mk.items[0].price, 2) : ''), rs: '已完成' });
+    if(h.at) acts.push({ t: h.at, dm: '金准', mdl: '采集器', tx: '持仓表读取', sub: num((h.sum || {}).mkt) + ' · ' + (h.rows || []).length + ' 只', rs: '已完成' });
+    if(bitem) acts.push({ t: bitem.mtime, dm: '连横', mdl: 'Codex', tx: '每日简报生成', sub: parseBrief(bitem.md).topics.length + ' 个主题', rs: '已完成' });
     T.forEach(function(t){
-      acts.push({ t: t.updated || t.created || '', dm: t.dom || '知识管理', mdl: t.model === 'codex' ? '助手B' : (t.model === 'doubao' ? '助手A' : '—'), tx: t.text, sub: '', rs: LABEL[t.state || 'idea'] });
+      acts.push({ t: t.updated || t.created || '', dm: t.dom || '连横', mdl: t.model === 'codex' ? 'Codex' : (t.model === 'doubao' ? '豆包' : '—'), tx: t.text, sub: '', rs: LABEL[t.state || 'idea'] });
     });
     return acts.filter(function(a){ return a.t; }).sort(function(a,b){ return tsOf(b.t) - tsOf(a.t); });
   }
@@ -1752,12 +2030,14 @@ body.dark .app::before{background-image:none}
     if(fb){
       var FC = { idea: 'var(--muted)', doing: 'var(--accent)', testing: 'var(--warn)', done: 'var(--ok)', archived: 'var(--faint)' };
       var mx = Math.max.apply(null, COLS.map(function(x){ return c[x[0]] || 0; }).concat([1]));
-      if(total){
+      var fsig = JSON.stringify([total, COLS.map(function(x){ return c[x[0]] || 0; })]);
+      if(fsig === window.__flowSig){} else if(total){
+        window.__flowSig = fsig;
         fb.innerHTML = COLS.map(function(x){
           var n = c[x[0]] || 0, p = total ? Math.round(n / total * 100) : 0;
           return '<div class="dr-flow-row' + (n ? '' : ' zero') + '" title="' + esc(SHORT[x[0]]) + ' ' + n + ' 条 · ' + p + '%"><span>' + esc(SHORT[x[0]]) + '</span>' + (n ? '<div class="bar"><i style="width:' + Math.max(8, Math.round(n / mx * 100)) + '%;background:' + FC[x[0]] + '"></i></div>' : '<div class="bar zero"></div>') + '<b>' + n + '</b><em>' + p + '%</em></div>';
         }).join('');
-      } else fb.innerHTML = '<div class="dr-empty">暂无任务</div>';
+      } else { window.__flowSig = fsig; fb.innerHTML = '<div class="dr-empty">暂无任务</div>'; }
     }
     var wb = $('#weekBars');
     if(wb){
@@ -1774,12 +2054,16 @@ body.dark .app::before{background-image:none}
       });
       var wl = function(d){ return ('0' + (d.getMonth() + 1)).slice(-2) + '/' + ('0' + d.getDate()).slice(-2); };
       var wmx = Math.max.apply(null, wk.concat([1]));
+      var wsig = JSON.stringify([wk, wkStarts.map(function(d){ return d.toDateString(); }), wmx]);
+      if(wsig === window.__weekSig){} else {
+      window.__weekSig = wsig;
       wb.innerHTML = wk.map(function(n, i){
         var d = wkStarts[i], e1 = new Date(d); e1.setDate(e1.getDate() + 6);
         var lbl = i === 3 ? '本周' : wl(d);
         var tip = i === 3 ? '本周（' + wl(d) + '–' + wl(e1) + '）当周新建 ' + n + ' 条' : wl(d) + ' 当周新建 ' + n + ' 条';
-        return '<div class="dr-wcol' + (i === 3 ? ' cur' : '') + (n ? '' : ' zero') + '" title="' + tip + '"><span class="wn">' + n + '</span><div class="wt">' + (n ? '<i style="height:' + Math.max(10, Math.round(n / wmx * 100)) + '%"></i>' : '') + '</div><span class="wl">' + lbl + '</span></div>';
+        return '<div class="dr-wcol' + (i === 3 ? ' cur' : '') + (n ? '' : ' zero') + '" title="' + tip + '"><span class="wn">' + n + '</span><div class="wt">' + (n ? '<i style="height:' + Math.max(2, Math.round(n / wmx * 100)) + '%"></i>' : '') + '</div><span class="wl">' + lbl + '</span></div>';
       }).join('');
+      }
     }
   }
   function renderHoldings(){
@@ -1855,18 +2139,19 @@ body.dark .app::before{background-image:none}
     var warnEl = $('#briefWarn'), titleEl = $('#briefTitle'), sumEl = $('#briefSum'), dateEl = $('#briefDate');
     if(!bitem || !bitem.date){
       warnEl.innerHTML = '<span class="dot warn"></span><span>今天还没有简报</span>'; warnEl.style.display = 'flex';
-      dateEl.textContent = '未生成'; titleEl.textContent = '今天还没有简报'; sumEl.textContent = '等待每日简报落盘。';
+      dateEl.textContent = '未生成'; titleEl.textContent = '今天还没有简报'; sumEl.textContent = '等待每日简报落盘。'; sumEl.title = sumEl.textContent;
       return;
     }
     var p = parseBrief(bitem.md);
     var td = todayStr(), isToday = String(bitem.date) === td;
     var pipe = BR.pipe || {};
-    var warnTxt = '今天（' + td.slice(5) + '）还没生成' + (pipe.reason ? ' · 上游：' + pipe.reason : ' · 助手B 每天 08:00 出稿、看板 08:30 摘取') + ' · 下面是最近一份 ' + String(bitem.date).slice(5);
+    var warnTxt = '今天（' + td.slice(5) + '）还没生成' + (pipe.reason ? ' · 上游：' + pipe.reason : ' · Codex 每天 08:00 出稿、看板 08:30 摘取') + ' · 下面是最近一份 ' + String(bitem.date).slice(5);
     if(isToday){ warnEl.style.display = 'none'; }
     else { warnEl.innerHTML = '<span class="dot warn"></span><span>' + esc(warnTxt) + '</span>'; warnEl.style.display = 'flex'; }
     dateEl.textContent = bitem.date.slice(5) + ' ' + (bitem.mtime ? String(bitem.mtime).slice(6) : '');
     titleEl.textContent = (p.items[0] && p.items[0].title) || p.title || '每日兴趣简报';
     sumEl.textContent = (p.items[0] && p.items[0].fact) || (p.topics[0] ? '主题：' + p.topics.join('、') : '暂无摘要');
+    sumEl.title = sumEl.textContent;   /* A18-5：卡内 3 行是显式摘要（带省略号），全文在 hover 与「打开全文」里可取 */
     var more = (p.total && p.total > p.items.length) ? ' · 共 ' + p.total + ' 条' : '';
     var btn = $('#briefOpenBtn'); if(btn) btn.textContent = '打开全文' + (p.items.length ? '（' + p.items.length + ' 条速览' + more + '）' : '') + ' →';
   }
@@ -1927,7 +2212,7 @@ body.dark .app::before{background-image:none}
   }
   function drTask(t){
     if(!t) return;
-    var mdl = t.model === 'codex' ? '助手B' : (t.model === 'doubao' ? '助手A' : '未指定');
+    var mdl = t.model === 'codex' ? 'Codex' : (t.model === 'doubao' ? '豆包' : '未指定');
     var html = '<div class="dr-h">任务</div><div class="dr-desc" style="font-size:13px;color:var(--ink)">' + esc(t.text) + '</div>';
     var desc = (t.desc || '').trim();
     var dparts = desc ? desc.split(/(?=背景：|目标：|进展：|下一步：|卡点：)/).map(function(s){ return s.trim(); }).filter(Boolean) : [];
@@ -1946,6 +2231,11 @@ body.dark .app::before{background-image:none}
       '<span>建立时间</span><span>' + esc(t.created || '—') + '</span>' +
       '<span>更新时间</span><span>' + esc(t.updated || '—') + '</span>' +
       '<span>任务编号</span><span>' + esc(t.id) + '</span></div>';
+    html += '<div class="dr-h">提醒日期</div><div class="due-edit">' +
+      '<input type="date" id="dueDate" value="' + esc(t.due || '') + '" aria-label="提醒日期">' +
+      '<button type="button" class="btn primary" id="dueSave">保存</button>' +
+      (t.due ? '<button type="button" class="due-clear" id="dueClear">清除</button>' : '') +
+      '</div><div class="dr-hint" id="dueHint">到期前 3 天显示在看板顶部，到期当天打开看板弹出一次提醒。</div>';
     if(t.why) html += '<div class="dr-tip">这条在等你批：' + esc(t.why) + '</div>';
     if(t.note) html += '<div class="dr-h">执行回执</div><div class="dr-desc"><div class="rc">' + esc(t.note) + '</div></div>';
     html += '<div class="dr-h">改到别的状态</div><div class="stb">';
@@ -1959,6 +2249,40 @@ body.dark .app::before{background-image:none}
     }
     openDrawer('任务明细', (t.dom || '') + ' · ' + t.id, html);
     var box = $('#drB');
+    var dueSaveBtn = $('#dueSave', box);
+    if(dueSaveBtn){
+      var saveDue = function(val){
+        val = (val || '').trim();
+        if(val && !/^\d{4}-\d{2}-\d{2}$/.test(val)){
+          var dh = $('#dueHint', box); if(dh) dh.textContent = '请选择有效日期。';
+          return;
+        }
+        if(LIVE){
+          dueSaveBtn.disabled = true;
+          apiPost('/api/tasks/' + encodeURIComponent(t.id), { due: val }).then(function(res){
+            var j = res.body || {};
+            if(!j.ok) throw new Error(j.error || '写入失败');
+            if(val) t.due = val; else delete t.due;
+            t.updated = nowStr();
+            renderAll(); drTask(t);
+            toast(val ? '提醒日期已设为 ' + val : '已清除提醒日期');
+            return refreshLive(true);
+          }).catch(function(e){
+            dueSaveBtn.disabled = false;
+            var dh = $('#dueHint', box); if(dh) dh.textContent = '没保存成：' + ((e && e.message) || '服务没响应');
+          });
+          return;
+        }
+        if(val) t.due = val; else delete t.due;
+        renderAll(); drTask(t);
+        toast(val ? '提醒日期已设为 ' + val : '已清除提醒日期');
+      };
+      dueSaveBtn.addEventListener('click', function(){
+        saveDue($('#dueDate', box) ? $('#dueDate', box).value : '');
+      });
+      var dueClearBtn = $('#dueClear', box);
+      if(dueClearBtn) dueClearBtn.addEventListener('click', function(){ saveDue(''); });
+    }
     $$('.stb button', box).forEach(function(b){
       b.addEventListener('click', function(){
         var to = b.getAttribute('data-st');
@@ -2067,7 +2391,7 @@ body.dark .app::before{background-image:none}
       html += '<div class="dr-h">备注与计划 · 非挂单</div>';
       others.forEach(function(c){ html += '<div class="nt"><b>' + esc(c.name) + '</b><em>' + esc(c.code || '') + '</em><div>' + esc(c.text) + '</div></div>'; });
     }
-    html += '<div class="dr-foot">来源：投资理财持仓表 · 采集于 ' + esc(S.served_at || '—') + ' · 盈亏为浮动值，未扣费用</div>';
+    html += '<div class="dr-foot">来源：金准持仓表 · 采集于 ' + esc(S.served_at || '—') + ' · 盈亏为浮动值，未扣费用</div>';
     openDrawer('持仓明细', rows.length + ' 只 · 现金 ' + num(sm.cash), html);
   }
   function drBrief(){
@@ -2077,7 +2401,7 @@ body.dark .app::before{background-image:none}
     var html = '';
     if(bitem.date !== t){
       var pipe = BR.pipe || {};
-      html += '<div class="dr-tip">今天（' + t + '）还没生成 · 助手B 每天 08:00 出稿、看板 08:30 摘取' + (pipe.reason ? ' · 上游：' + esc(pipe.reason) : '') + ' · 下面是最近一份 ' + esc(bitem.date) + '</div>';
+      html += '<div class="dr-tip">今天（' + t + '）还没生成 · Codex 每天 08:00 出稿、看板 08:30 摘取' + (pipe.reason ? ' · 上游：' + esc(pipe.reason) : '') + ' · 下面是最近一份 ' + esc(bitem.date) + '</div>';
     }
     if(p.items.length){
       html += '<div class="dr-h">速览 · ' + p.items.length + ' 条' + (p.total > p.items.length ? '（全文共 ' + p.total + ' 条）' : '') + '</div>';
@@ -2182,7 +2506,7 @@ body.dark .app::before{background-image:none}
       return t.meta || (t.source === 'flow_gate' ? '任务闸门' : (t.source === 'kb' ? '知识库待办' : '其他'));
     });
     var modelRows = groupCount(function(t){
-      return t.model === 'doubao' ? '助手A' : (t.model === 'codex' ? '助手B' : '未标注');
+      return t.model === 'doubao' ? '豆包' : (t.model === 'codex' ? 'Codex' : '未标注');
     });
     var domRows = groupCount(function(t){ return t.dom || '未标注'; });
     html += '<div class="dr-h">来源、模型与工作域</div><div class="dr-three">' +
@@ -2215,7 +2539,7 @@ body.dark .app::before{background-image:none}
     html += '<div class="dr-h">最近完成 · 最近 ' + recent.length + ' 条</div>';
     if(recent.length){
       html += '<div class="dr-recent">' + recent.map(function(t){
-        var mdl = t.model === 'doubao' ? '助手A' : (t.model === 'codex' ? '助手B' : '未标注');
+        var mdl = t.model === 'doubao' ? '豆包' : (t.model === 'codex' ? 'Codex' : '未标注');
         return '<div class="dr-recent-row"><span class="dr-recent-t">' + esc(actWhen(t.done_at || t.updated)) + '</span><div><b>' + esc(t.text || '未命名任务') + '</b><span>' + esc((t.dom || '—') + ' · ' + mdl + ' · ' + (t.meta || '任务')) + '</span></div><em>' + esc(SHORT[t.state] || t.state || '—') + '</em></div>';
       }).join('') + '</div>';
     } else html += '<div class="dr-empty">还没有完成的任务</div>';
@@ -2227,14 +2551,14 @@ body.dark .app::before{background-image:none}
     var html = '';
     if(kind === 'codex'){
       var q = (S.quota || {}).codex || {}, d = (S.quota || {}).doubao || {};
-      html += '<div class="dr-h">助手额度</div><div class="dr-kv">' +
+      html += '<div class="dr-h">Codex 额度</div><div class="dr-kv">' +
         '<span>状态</span><span>' + (q.limit_reached ? '已用尽' : (q.used_pct != null ? '已用 ' + q.used_pct + '%' : '未取到')) + '</span>' +
         '<span>恢复时间</span><span>' + esc(q.reset_at || '—') + '</span>' +
         '<span>取数时间</span><span>' + esc(q.fetched_at || '—') + (q.stale ? '（缓存）' : '') + '</span>' +
         '<span>说明</span><span>' + esc(q.note || '—') + '</span></div>' +
-        '<div class="dr-h">助手A额度</div><div class="dr-direct dr-p">' + esc(d.note || '接口待打通') + '</div>' +
-        '<div class="dr-foot">助手额度用尽期间仍可派给 助手B，待办会先落下，恢复后再执行。</div>';
-      openDrawer('系统状态', '助手额度', html);
+        '<div class="dr-h">豆包额度</div><div class="dr-direct dr-p">' + esc(d.note || '接口待打通') + '</div>' +
+        '<div class="dr-foot">Codex 额度用尽期间仍可派给 Codex，待办会先落下，恢复后再执行。</div>';
+      openDrawer('系统状态', 'CODEX 额度', html);
     } else {
       var km = String(S.kb_at || S.generated_at || '');
       html += '<div class="dr-h">知识库快照</div><div class="dr-kv">' +
@@ -2263,35 +2587,129 @@ body.dark .app::before{background-image:none}
       '<tr><td class="nm">红涨绿跌</td><td style="white-space:normal">A 股口径，和券商软件一致</td></tr>' +
       '<tr><td class="nm">浮动盈亏</td><td style="white-space:normal">按现价算，未扣手续费和税</td></tr>' +
       '<tr><td class="nm">权重</td><td style="white-space:normal">单只市值 ÷ 持仓总市值</td></tr>' +
-      '<tr><td class="nm">目标</td><td style="white-space:normal">投资理财给的配置目标权重，作偏离参照</td></tr>' +
+      '<tr><td class="nm">目标</td><td style="white-space:normal">金准给的配置目标权重，作偏离参照</td></tr>' +
       '<tr><td class="nm">并发 5</td><td style="white-space:normal">只数进行中；待验收不占名额，满了不能再派</td></tr>' +
       '</tbody></table></div>' +
       '<div class="dr-h">边界</div><p class="dr-p">看板不做对话，也不替你删文件、发消息、下单。它负责把状态摆清楚；真正的执行在对话里，由你说一声才动。</p>' +
-      '<div class="dr-h">数据来源</div><p class="dr-p">行情与持仓来自本地采集器；任务流水来自台账 tasks.json，后台任务闸门 flow_gate 的交付记录自动同步进来；简报直接读库里的 md 原文，不另存副本；日记读生活记录域月度记录。采集失败或数据过期时，状态区会写明时间和原因，不会偷偷换成旧数。</p>' +
+      '<div class="dr-h">数据来源</div><p class="dr-p">行情与持仓来自本地采集器；任务流水来自台账 tasks.json，后台任务闸门 flow_gate 的交付记录自动同步进来；简报直接读库里的 md 原文，不另存副本；日记读书生域月度记录。采集失败或数据过期时，状态区会写明时间和原因，不会偷偷换成旧数。</p>' +
       '<div class="dr-foot">快捷键：Esc 关闭本页 · / 聚焦搜索 · 右上角刷新按钮立即重采</div>';
     openDrawer('说明', '口径与边界', html);
   }
+  var DIARY_DRAFT_KEY = 'kb.diary.draft.v1';
+  function diaryDraftLoad(){
+    try {
+      var j = JSON.parse(localStorage.getItem(DIARY_DRAFT_KEY) || 'null');
+      return (j && typeof j.text === 'string' && j.text.length) ? j : null;
+    } catch(e){ return null; }
+  }
+  function diaryDraftSave(v){
+    try {
+      if(v && String(v).length){
+        localStorage.setItem(DIARY_DRAFT_KEY, JSON.stringify({ text: String(v), at: Date.now() }));
+      } else {
+        localStorage.removeItem(DIARY_DRAFT_KEY);
+      }
+    } catch(e){}
+  }
+  function diaryDraftClear(){ try { localStorage.removeItem(DIARY_DRAFT_KEY); } catch(e){} }
+  function diaryDraftHint(restored){
+    var h = $('#draftHint'); if(!h) return;
+    h.textContent = restored ? '已恢复上次没写完的草稿 · 草稿自动保存' : '草稿自动保存 · ⌘↩ 记下 · 直接换行按 Shift↩';
+  }
+  function fitDiaryInput(){
+    var ta = $('#dwi'); if(!ta) return;
+    var maxH = Math.max(280, Math.min(window.innerHeight * 0.62, 620));
+    ta.style.height = 'auto';
+    var want = Math.max(240, ta.scrollHeight + 4);
+    ta.style.height = Math.min(want, maxH) + 'px';
+    ta.style.overflowY = want > maxH ? 'auto' : 'hidden';
+  }
+  function restoreDiaryDraft(){
+    var ta = $('#dwi'); if(!ta) return;
+    var d = diaryDraftLoad();
+    if(d && d.text){
+      ta.value = d.text;
+      diaryDraftHint(true);
+    } else {
+      diaryDraftHint(false);
+    }
+    fitDiaryInput();
+  }
+  function diaryCurrentMonth(){
+    return todayStr().slice(0, 7).replace('-', '');
+  }
+  function diaryMonthOf(item){
+    var m = String((item && item.name) || '').match(/【(\d{6})】/);
+    return m ? m[1] : '';
+  }
+  function diaryMonthLabel(key){
+    return key ? (key.slice(0, 4) + '年' + key.slice(4, 6) + '月') : '本月';
+  }
+  function diaryMonthKeys(){
+    var cur = diaryCurrentMonth(), seen = {}, keys = [cur];
+    seen[cur] = true;
+    (DIARY_ITEMS || []).forEach(function(it){
+      var k = diaryMonthOf(it);
+      if(k && !seen[k]){ seen[k] = true; keys.push(k); }
+    });
+    return keys.sort().reverse();
+  }
+  function diaryItemForMonth(key){
+    var found = null;
+    (DIARY_ITEMS || []).forEach(function(it){ if(diaryMonthOf(it) === key) found = it; });
+    if(found) return found;
+    var label = diaryMonthLabel(key);
+    return { name: '【' + key + '】日常记录.md', mtime: '—', md: '# 【' + key + '】日常记录\n\n## 记录（按日期倒序，最新在上）\n\n' + label + '还没有记录，写下今天的第一条吧。', size: 0, empty: true };
+  }
   function drDiary(){
-    var d = DIARY;
+    var keys = diaryMonthKeys();
+    if(!DIARY_VIEW_MONTH || keys.indexOf(DIARY_VIEW_MONTH) < 0) DIARY_VIEW_MONTH = diaryCurrentMonth();
+    var d = diaryItemForMonth(DIARY_VIEW_MONTH);
     var head = '<div class="dwr"><textarea id="dwi" placeholder="今天的事和想法，原样落盘，不改档案"></textarea>' +
-      '<div class="dwr-foot"><span>⌘↩ 记下 · 直接换行按 Shift↩</span><button type="button" class="btn primary" id="dws">记下</button></div></div>';
+      '<div class="dwr-foot"><span id="draftHint">草稿自动保存 · ⌘↩ 记下 · 直接换行按 Shift↩</span><button type="button" class="btn primary" id="dws">记下</button></div></div>';
+    var opts = keys.map(function(k){
+      return '<option value="' + k + '"' + (k === DIARY_VIEW_MONTH ? ' selected' : '') + '>' + diaryMonthLabel(k) + '</option>';
+    }).join('');
+    var picker = '<div class="diary-bar"><label for="dmonth">查看月份</label><select id="dmonth">' + opts + '</select><span class="diary-write-note">新日记固定写入 ' + diaryMonthLabel(diaryCurrentMonth()) + '</span></div>';
     if(!d){
-      openDrawer('日常记录', '生活记录域 · 可写', head + '<div class="dr-empty">日常记录里还没有月度文件</div>');
+      openDrawer('日常记录', '书生域 · 可写', head + picker + '<div class="dr-empty">日常记录里还没有月度文件</div>');
       bindDiary(); return;
     }
     var clean = String(d.md || '').split('\n').filter(function(ln){ return !/^\s*>/.test(ln); }).join('\n');
     var body = '<div class="md">' + mdToHtml(clean) + '</div>' +
-      '<div class="dr-foot">' + esc(d.name || '') + ' · 更新 ' + esc(d.mtime || '—') + ' · ' + String(d.md || '').length + ' 字符<br>' + (LIVE ? '写入生活记录域月度记录，原样落盘，不改档案。' : '示例预览：这里写的内容只留在当前页面，不写入真实档案；桌面版会调用 /api/diary/append 落盘。') + '</div>';
-    openDrawer('日常记录', '生活记录域 · 可写', head + body);
+      '<div class="dr-foot">' + esc(d.name || '') + ' · 更新 ' + esc(d.mtime || '—') + ' · ' + String(d.md || '').length + ' 字符<br>' + (LIVE ? '按月份归档，原样落盘，不改档案；以前的月份随时可切回来看。' : '示例预览：这里写的内容只留在当前页面，不写入真实档案；桌面版会调用 /api/diary/append 落盘。') + '</div>';
+    openDrawer('日常记录', '书生域 · 可写', head + picker + body);
     bindDiary();
   }
   function bindDiary(){
+    var sel = $('#dmonth');
+    if(sel) sel.addEventListener('change', function(){ DIARY_VIEW_MONTH = sel.value; drDiary(); });
     var btn = $('#dws'); if(!btn) return;
     btn.addEventListener('click', submitDiary);
     var ta = $('#dwi');
-    if(ta) ta.addEventListener('keydown', function(e){
-      if((e.metaKey || e.ctrlKey) && e.key === 'Enter'){ e.preventDefault(); submitDiary(); }
-    });
+    if(ta){
+      restoreDiaryDraft();
+      ta.addEventListener('input', function(){
+        diaryDraftSave(ta.value);
+        fitDiaryInput();
+        var h = $('#draftHint');
+        if(h){
+          if(ta.value){
+            var dd = new Date(), pp = function(n){ return ('0' + n).slice(-2); };
+            h.textContent = '草稿已自动保存 ' + pp(dd.getHours()) + ':' + pp(dd.getMinutes()) + ' · ⌘↩ 记下';
+          } else {
+            h.textContent = '草稿自动保存 · ⌘↩ 记下 · 直接换行按 Shift↩';
+          }
+        }
+      });
+      ta.addEventListener('keydown', function(e){
+        if((e.metaKey || e.ctrlKey) && e.key === 'Enter'){ e.preventDefault(); submitDiary(); }
+      });
+      if(!window.__diaryResizeBound){
+        window.__diaryResizeBound = true;
+        window.addEventListener('resize', function(){ if($('#dwi')) fitDiaryInput(); });
+      }
+    }
   }
   function submitDiary(){
     var ta = $('#dwi'); if(!ta) return;
@@ -2302,9 +2720,11 @@ body.dark .app::before{background-image:none}
       apiPost('/api/diary/append', { text: v }).then(function(res){
         var j = res.body || {};
         if(!j.ok) throw new Error(j.err || '没写进去');
+        diaryDraftClear();
         toast('已记到 ' + (j.date || todayStr()));
         return fetch('/api/diary', { cache: 'no-store' }).then(function(r){ return r.json(); }).then(function(d){
-          if(d && d.items) DIARY = d.items[0] || null;
+          if(d && d.items){ DIARY_ITEMS = d.items || []; DIARY = DIARY_ITEMS[0] || null; }
+          DIARY_VIEW_MONTH = diaryCurrentMonth();
           drDiary();
         });
       }).catch(function(e){
@@ -2330,22 +2750,25 @@ body.dark .app::before{background-image:none}
     DIARY.mtime = '刚刚';
     var dd = new Date(), p = function(n){ return ('0' + n).slice(-2); };
     DIARY.mtime = p(dd.getMonth() + 1) + '-' + p(dd.getDate()) + ' ' + p(dd.getHours()) + ':' + p(dd.getMinutes());
+    diaryDraftClear();
+    DIARY_ITEMS = [DIARY];
+    DIARY_VIEW_MONTH = diaryCurrentMonth();
     drDiary();
     toast('已记到 ' + today + '（示例预览，未写入真实档案）');
   }
-  function dr模型(){
+  function drDeepSeek(){
     var connected = !!(DS && DS.connected);
     var status = connected
       ? ('已配置 · key 尾号 ' + esc(DS.tail || '----') + (DS.balance ? ' · 余额 ' + esc((DS.balance.currency || 'CNY') + ' ' + DS.balance.total) : ''))
       : '未配置';
-    var html = '<div class="dr-h">模型 复核</div><div class="dr-kv">' +
+    var html = '<div class="dr-h">DeepSeek 审衡</div><div class="dr-kv">' +
       '<span>连接状态</span><span>' + status + '</span>' +
       '<span>状态说明</span><span>' + esc(DS.msg || (connected ? '已配置' : '还没存 API Key')) + '</span></div>' +
-      '<div class="dr-h">更新接口密钥</div><div class="dwr"><div class="ds-row"><input id="dsKey" type="password" placeholder="粘贴模型 API Key" autocomplete="off">' +
+      '<div class="dr-h">更新 API Key</div><div class="dwr"><div class="ds-row"><input id="dsKey" type="password" placeholder="粘贴 DeepSeek API Key" autocomplete="off">' +
       '<button type="button" class="btn primary" id="dsSave">保存并测试</button><button type="button" class="link" id="dsTest">测试连接</button></div>' +
       '<div class="dr-hint" id="dsMsg" style="margin:8px 0 0">' + (connected ? '当前已连接，可直接测试。' : '粘贴 key 后保存，系统会立即测试并保存。') + '</div></div>' +
-      '<div class="dr-foot">' + (LIVE ? '保存后写入本机配置，并立即向模型服务发一次测试请求。' : '示例预览只校验格式并展示示例余额，不调用真实模型接口；桌面版会走 /api/deepseek/key 与 /api/deepseek/test。') + '</div>';
-    openDrawer('模型 复核', '余额与连接状态', html);
+      '<div class="dr-foot">' + (LIVE ? '保存后写入本机配置，并立即向 DeepSeek 发一次测试请求。' : '示例预览只校验格式并展示示例余额，不调用真实 DeepSeek 接口；桌面版会走 /api/deepseek/key 与 /api/deepseek/test。') + '</div>';
+    openDrawer('DeepSeek 审衡', '余额与连接状态', html);
     var msg = $('#dsMsg'), inp = $('#dsKey');
     $('#dsSave').addEventListener('click', function(){
       var k = (inp.value || '').trim();
@@ -2357,14 +2780,14 @@ body.dark .app::before{background-image:none}
           if(!j.ok) throw new Error(j.err || '保存失败');
           return fetch('/api/deepseek/status', { cache: 'no-store' }).then(function(r){ return r.json(); }).then(function(d){
             if(d) DS = d;
-            renderAll(); dr模型(); toast('模型已连上');
+            renderAll(); drDeepSeek(); toast('DeepSeek 已连上');
           });
         }).catch(function(e){ msg.textContent = (e && e.message) || '保存失败'; });
         return;
       }
       if(!/^sk-[A-Za-z0-9_\-]{6,}$/.test(k)){ msg.textContent = '示例预览只校验格式：key 一般以 sk- 开头'; return; }
       DS.connected = true; DS.tail = k.slice(-4); DS.msg = '已配置'; DS.balance = DS.balance || { available: true, total: '18.79', currency: 'CNY' };
-      renderAll(); dr模型(); toast('模型已连上（示例预览，未真实调用接口）');
+      renderAll(); drDeepSeek(); toast('DeepSeek 已连上（示例预览，未真实调用接口）');
     });
     $('#dsTest').addEventListener('click', function(){
       if(!DS || !DS.connected){ msg.textContent = '还没配置 key，先粘贴保存。'; return; }
@@ -2440,24 +2863,32 @@ body.dark .app::before{background-image:none}
     if((el = kb(2))) el.textContent = ((h.rows || []).length) + ' 只';
     if((el = kb(3))){
       var qa = String(h.quote_at || '').trim(), at = String(h.at || '').trim();
-      var qd = qa.length >= 8 ? qa.slice(4,6) + '-' + qa.slice(6,8) : '';
-      var ad = at.length >= 10 ? at.slice(5,7) + '-' + at.slice(8,10) : '';
+      /* 日期有两种写法：'2026123116 20:07' 与 '2026-01-01 16:14'，一律按前三位数字组取「月-日」 */
+      var md = function(v){ var m = String(v || '').match(/(\d{4})\D*(\d{1,2})\D*(\d{1,2})/); return m ? ('0' + m[2]).slice(-2) + '-' + ('0' + m[3]).slice(-2) : ''; };
+      var hm = function(v){ var m = String(v || '').match(/(\d{1,2}):(\d{2})/); return m ? ('0' + m[1]).slice(-2) + ':' + m[2] : ''; };
+      var qd = md(qa), ad = md(at);
       if(qd || ad) el.textContent = qd || ad;
-      var qt = qa.length >= 13 ? qa.slice(4,6) + '-' + qa.slice(6,8) + ' ' + qa.slice(11) : qa;
       var parts = [];
-      if(qt) parts.push('行情 ' + qt);
-      if(at) parts.push('份额表 ' + at.slice(5,16));
+      if(qd || hm(qa)) parts.push('行情 ' + [qd, hm(qa)].filter(Boolean).join(' '));
+      if(ad || hm(at)) parts.push('份额表 ' + [ad, hm(at)].filter(Boolean).join(' '));
       el.title = parts.join(' · ') || '行情与份额表时间';
     }
   }
 
   /* ---------- 整体渲染 ---------- */
   function renderAll(){
-    renderDailyLine(); renderHero(); renderSysStrip(); renderDoms(); renderTabs(); renderTasks(); renderFeed(); renderHoldings(); renderBrief(); renderOut(); renderFocus(); renderCmdHint(); renderCmdOptions();
+    renderDailyLine(); renderHero(); renderSysStrip(); renderReminders(); renderDoms(); renderTabs(); renderTasks(); renderFeed(); renderHoldings(); renderBrief(); renderOut(); renderFocus(); renderCmdHint(); renderCmdOptions();
   }
 
   /* ---------- 静态绑定 ---------- */
   function bindStatic(){
+    var dueMask = $('#dueMask');
+    if(dueMask){
+      dueMask.addEventListener('click', function(e){ if(e.target === dueMask) closeDueDialog(); });
+      var dueOk = $('#dueDialogOk'), dueClose = $('#dueDialogClose');
+      if(dueOk) dueOk.addEventListener('click', closeDueDialog);
+      if(dueClose) dueClose.addEventListener('click', closeDueDialog);
+    }
     $('#searchInput').addEventListener('input', function(e){ state.q = e.target.value.trim(); state.gildOpen = false; renderTasks(); });
     $('#clearFilter').addEventListener('click', function(){ clearFilters(); });
     document.addEventListener('keydown', function(e){
@@ -2474,7 +2905,8 @@ body.dark .app::before{background-image:none}
         }
       }
       if(e.key === 'Escape'){
-        if($('#drawer').classList.contains('on')) closeDrawer();
+        if($('#dueMask') && !$('#dueMask').hidden) closeDueDialog();
+        else if($('#drawer').classList.contains('on')) closeDrawer();
         else if(a === $('#searchInput')){ state.q = ''; a.value = ''; a.blur(); renderTasks(); }
       }
     });
@@ -2486,7 +2918,7 @@ body.dark .app::before{background-image:none}
         var m = b.getAttribute('data-model');
         if(m === 'codex' && b.classList.contains('dead')){
           var q = (S.quota || {}).codex || {};
-          toast('助手额度已用尽' + (q.reset_at ? '，' + q.reset_at + ' 恢复' : '') + ' · 仍可选中，待办会先落下');
+          toast('Codex 额度已用尽' + (q.reset_at ? '，' + q.reset_at + ' 恢复' : '') + ' · 仍可选中，待办会先落下');
         }
         SEL.model = m;
         $$('#modelSeg .seg-btn').forEach(function(x){ x.classList.toggle('on', x === b); });
@@ -2560,13 +2992,64 @@ body.dark .app::before{background-image:none}
   applyTheme();
   bindStatic();
   renderAll();
-  fetch('/api/health', { cache: 'no-store' }).then(function(r){ return r.ok ? r.json() : null; }).then(function(h){
-    if(!h || !h.ok) return;
-    LIVE = true;
-    refreshLive(true);
-    setInterval(function(){ if(!document.hidden) refreshLive(true); }, 30000);
+  LAST_LIVE_SIG = liveSig();
+  setTimeout(function(){ document.body.classList.add('bg-quiet'); }, 1400);
+  /* C10：重试按钮常驻可用——服务没起来也要能点，点了先探活再刷新 */
+  var _cr = $('#connRetry');
+  if(_cr) _cr.addEventListener('click', function(){ _cr.disabled = true; tryLive(true).then(function(){ _cr.disabled = false; }); });
+  function tryLive(force){
+    return fetch('/api/health', { cache: 'no-store' }).then(function(r){ return r.ok ? r.json() : null; })
+      .catch(function(){ return null; })
+      .then(function(h){
+        if(!h || !h.ok){
+          window.__liveErr = '本机服务没响应';
+          connBar('err', '没连上本机服务 · 显示的是页面内嵌快照（可能不是最新）');
+          return false;
+        }
+        if(!LIVE){ LIVE = true; }
+        return refreshLive(force ? false : true);
+      });
+  }
+  tryLive(false).then(function(ok){
+    if(!ok) return;
+    setInterval(function(){ if(!document.hidden) refreshLive(true); }, 8000);
     document.addEventListener('visibilitychange', function(){ if(!document.hidden) refreshLive(true); });
+    window.addEventListener('focus', function(){ refreshLive(true); });
   }).catch(function(){});
+})();
+
+/* ===== v15.4 图表/四格悬停气泡（C-12）：接管 title 属性，改成黑底白字小气泡 ===== */
+(function(){
+  var tip = null;
+  function el(){ if(tip) return tip; tip = document.createElement('div'); tip.className = 'kb-tip'; tip.setAttribute('aria-hidden','true'); document.body.appendChild(tip); return tip; }
+  function target(node){
+    while(node && node !== document.body){
+      if(node.getAttribute && node.getAttribute('data-tip')) return node;
+      if(node.getAttribute && node.getAttribute('title') && node.closest && node.closest('.data-panel')) return node;
+      node = node.parentNode;
+    }
+    return null;
+  }
+  function show(e){
+    var t = target(e.target); if(!t) return hide();
+    if(t.getAttribute('title')){ t.setAttribute('data-tip', t.getAttribute('title')); t.removeAttribute('title'); }
+    var txt = t.getAttribute('data-tip'); if(!txt) return hide();
+    var tipEl = el(), b = t.getBoundingClientRect();
+    tipEl.textContent = txt; tipEl.classList.add('on');
+    /* 气泡不越出视口：先按元素中心定位，再按实测宽度往回收 */
+    var w = tipEl.offsetWidth, half = w / 2, cx = Math.round(b.left + b.width / 2);
+    cx = Math.max(half + 8, Math.min(window.innerWidth - half - 8, cx));
+    tipEl.style.left = cx + 'px';
+    tipEl.style.top = Math.round(b.top - 7) + 'px';
+    var ax = Math.round(b.left + b.width / 2 - (cx - half));
+    tipEl.style.setProperty('--tip-ax', Math.max(10, Math.min(w - 10, ax)) + 'px');
+  }
+  function hide(){ if(tip) tip.classList.remove('on'); }
+  document.addEventListener('mouseover', show, true);
+  document.addEventListener('mouseout', hide, true);
+  document.addEventListener('focusin', show, true);
+  document.addEventListener('focusout', hide, true);
+  window.addEventListener('scroll', hide, true);
 })();
 </script>
 </body>

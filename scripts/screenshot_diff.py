@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """视觉回归截图对比（C12/C15）。
-用法：python3 scripts/screenshot_diff.py <baseline.png> <current.png> [--out diff.png] [--threshold 0.01]
+用法：python3 Skills/kb-designer/scripts/screenshot_diff.py <baseline.png> <current.png> [--out diff.png] [--threshold 0.01]
 同一视口/主题/数据快照才可比较；返回码 1 表示差异像素比例超过阈值。默认阈值 0.2%：实测 v15 同版重截因持续动效噪声约 0.04%，只改强调色约 0.64%，1% 会漏掉后者。
 """
 import argparse

@@ -2,8 +2,8 @@
 """生成可外发的看板演示版（脱敏导出）。
 
 用法：
-    python3 scripts/export_sanitized.py \
-        "path/to/dashboard.html" \
+    python3 Skills/kb-designer/scripts/export_sanitized.py \
+        "/Users/bolide/Library/Application Support/知识工作台-r4/arch/desk5.html" \
         -o "中间产物/看板演示_脱敏版.html"
 
 做什么：
@@ -12,7 +12,7 @@
   3. 写出新文件后自动调用 privacy_scan.py 扫描，命中任何敏感项即失败退出（不产出可用外发件）。
 
 边界：
-  - 只适用于 dashboard.html 这种内嵌 app-data 的单文件看板；
+  - 只适用于 desk5.html 这种内嵌 app-data 的单文件看板；
   - 输出是可外发的演示框架，不含任何真实个人数据；需要看真实数据时请直接打开本机 127.0.0.1:8787；
   - 如页面结构改动（app-data id 改名），脚本会直接报错而不是静默输出原文件。
 """
@@ -25,7 +25,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-DOMAINS = ["知识管理", "投资理财", "副业经营", "资料调研", "工具研究", "行业观察", "生活记录"]
+DOMAINS = ["连横", "书生", "生财", "金准", "即答", "深研", "观界"]
 
 
 def demo_payload() -> dict:
@@ -89,7 +89,7 @@ def demo_payload() -> dict:
             {
                 "id": "demo-1",
                 "created": "2025-12-10 09:00",
-                "dom": "知识管理",
+                "dom": "连横",
                 "text": "示例任务：整理本周会议纪要",
                 "state": "done",
                 "note": "",
@@ -104,7 +104,7 @@ def demo_payload() -> dict:
             {
                 "id": "demo-2",
                 "created": "2025-12-17 11:00",
-                "dom": "副业经营",
+                "dom": "书生",
                 "text": "示例任务：核对月度账单模板",
                 "state": "doing",
                 "note": "",
@@ -119,7 +119,7 @@ def demo_payload() -> dict:
             {
                 "id": "demo-3",
                 "created": "2025-12-24 08:40",
-                "dom": "工具研究",
+                "dom": "深研",
                 "text": "示例任务：补充竞品资料清单",
                 "state": "done",
                 "note": "",
@@ -134,7 +134,7 @@ def demo_payload() -> dict:
             {
                 "id": "demo-4",
                 "created": "2025-12-31 14:20",
-                "dom": "资料调研",
+                "dom": "即答",
                 "text": "示例任务：整理常见问题答复口径",
                 "state": "done",
                 "note": "",
@@ -179,7 +179,7 @@ def demo_payload() -> dict:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="看板脱敏导出（生成可外发演示版）")
-    ap.add_argument("source", help="dashboard.html 路径")
+    ap.add_argument("source", help="desk5.html 路径")
     ap.add_argument("-o", "--output", required=True, help="输出 HTML 路径")
     ap.add_argument("--skip-scan", action="store_true", help="跳过隐私扫描（不建议）")
     args = ap.parse_args()
