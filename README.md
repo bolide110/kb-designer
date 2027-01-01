@@ -87,6 +87,60 @@ Demo dashboard with fictional data. Work areas are named by function (知识管�
 
 ---
 
+## 核心功能 · Core capabilities
+
+`kb-designer` is not a prompt checklist; it is an end-to-end design workflow with checkable gates. The current public release (v1.4.1) covers:
+
+**1. Intake and style directions · 需求调研与风格选项**
+
+**English.** Turns a rough brief into a lightweight intake card: audience, purpose, medium, reading distance, density, constraints, and desired/avoided feelings. Before any code, it presents 2–3 concrete style directions with palette and thumbnail, states a recommendation and reason, translates plain-language reactions into professional variables, and treats style starters only as a starting point — never a reusable template.
+
+**中文。** 把模糊需求收成一张轻量调研卡：给谁看、用来做什么、载体、阅读距离、密度、约束、想要与不要的感觉。动代码前先给 2–3 套带色板和缩略图的具体方向，标明推荐方案与理由；把用户的感觉词翻译成专业变量；十二类起手式只做起跑线，不能当模板原样套用。
+
+**2. Art direction and production procedure · 审美方向与施工工序**
+
+**English.** Reference teardown (at least three benchmarks, three executable traits each), an eight-item intent card, three directions, blind review, and a freeze before coding. New layouts then run P1–P8: grayscale skeleton → big-block measurement → one variable class per pass → element-level refinement → reference lock → content withdraw/backfill → color in four batches → interaction and narrow-state acceptance.
+
+**中文。** 先读参考拆出可执行特征，再写八项意图卡、出三方向、独立盲评，冻结后才写代码。新搭或重排结构按 P1–P8 推进：灰度骨架 → 大块量测 → 一次只改一类变量 → 逐元素加密 → 角标锁定 → 内容退场回填 → 四批上色 → 交互态与窄态验收。
+
+**3. Derived layout and component rules · 版式推导与构件规范**
+
+**English.** D1–D18 derives project-specific density, spacing bands, line heights, skeleton, radii, type scale, motif layers, decoration clearance, color budget, variable permissions, acceptance states, hierarchy roles and unit baseline from the brief — rather than copying numbers from another project. C-01…C-19 defines reusable component patterns; A18 covers line height, spacing tiers, inner padding, clipped content, decoration clearance, axis lines and text baselines.
+
+**中文。** D1–D18 从需求推导密度、间距档、行带、骨架、圆角、字号档、母题层、装饰净空、色预算、变量许可、验收态、层级角色与单位基线，不抄上一个项目的数字。C-01…C-19 沉淀常用构件规范；A18 专查行距、间距档、内边距一致、内容被裁、装饰贴字、横向轴线与文字基线。
+
+**4. Hard gates and measurable criteria · 硬门与量化验收**
+
+**English.** Machine-checkable rules cover contrast and type size, palette and color budget, radius roles, light/dark theme geometry parity, control consistency, alignment, touch targets, motion, motif layering, chart semantics, accessibility (axe-core plus focus walk), performance budgets, and visual regression. Any red hard gate returns the build; "looks better to me" does not pass.
+
+**中文。** 可机器核对的硬门覆盖对比度与字号、配色与色预算、圆角角色、浅深主题几何一致、控件家族一致、对齐、触控尺寸、动效、母题分层、图表语义、无障碍（axe-core 加焦点走查）、性能预算和视觉回归。硬门报红就打回，“我觉得顺眼多了”不能放行。
+
+**5. Twelve gates and review governance · 十二关与评审治理**
+
+**English.** G0–G12 covers intake, content architecture, rights/privacy, tokens, interaction states, accessibility, data honesty, motion, performance and cross-device behavior, print/PDF, independent review, change control, and honest handoff. Review findings use P0–P3 severity; changes must disclose scope and ripple count; the builder cannot self-certify. Delivery must state what was measured and what was not.
+
+**中文。** G0–G12 覆盖需求调研、内容架构、版权隐私、风格变量、交互状态、无障碍、数据诚信、动效纪律、性能与跨端、印刷/PDF、独立评审、变更控制和诚实交付。评审按 P0–P3 分级，动工前要报改动范围与连带处数；执行者不能自证达标，交付必须写清测了什么、没测什么。
+
+**6. Tooling and one-command gate · 工具链与一键闸门**
+
+**English.** Twenty local scripts verify dashboards, HTML/print/PDF, privacy and external delivery. `sixpack.sh` runs the core dashboard checks in one command; sanitized export replaces embedded data with fictional demo data and automatically runs privacy scan. Automated checks are explicitly treated as a subset — not a substitute for a screen reader, low-end device or user test.
+
+**中文。** 20 个本地脚本覆盖看板、HTML/打印/PDF、隐私与外发链路；`sixpack.sh` 一条命令跑完看板核心六件套；脱敏导出会把内嵌数据整段换成虚构演示数据，并自动跑隐私扫描。自动检查明确只是机器可测的子集，不等于真实读屏器、低端真机或用户测试。
+
+**7. Project memory and fix ledger · 项目记忆与错题本**
+
+**English.** Once a direction is approved, tokens, materials, motif, motion, prohibitions and trade-offs are frozen in the project's design-rules file and read at the start of every later session. Repeated mistakes accumulate in the fix ledger and feed back into the skill; project rules and generic lessons stay separate.
+
+**中文。** 方向确认后，色板、字体、材质母题、动效、禁止项和取舍理由固化进项目《设计规则》，之后每次开工先读它；用户指出的重复问题进细节错题本，再沉淀回技能规则。项目规则只管这一个项目，错题本记跨项目复用的教训，两者分开。
+
+**8. Page-type boundaries and delivery · 页面类型边界与交付**
+
+**English.** Dashboards/workbenches/back-office, general HTML/long pages, and print/PDF use different gate sets. Dashboard-only checks are not misapplied to ordinary HTML, and unverified PDF print properties are not claimed as passed. External demos use fictional data with function-based domain names and no real holdings, diary or local paths.
+
+**中文。** 看板/工作台/后台、普通 HTML 长页、打印/PDF 走不同的闸门组合：看板专用检查不误套到普通 HTML，PDF 未实测的印刷属性不能说已经通过。对外演示页使用虚构数据、按职能命名工作域，不残留真实持仓、日记或本机路径。
+
+---
+
 ## 包含什么 · What's inside
 
 | 内容 | 说明 |
